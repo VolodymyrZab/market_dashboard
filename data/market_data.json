@@ -697,10 +697,10 @@
       "industry": "Retail",
       "timing": "bmo",
       "eps_estimate": 1.1953,
-      "eps_actual": null,
+      "eps_actual": 1.23,
       "revenue_estimate": 35596188499,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 34874000000,
+      "revenue_beat": false,
       "market_cap": 39534005057.27643,
       "last_close": 66.94,
       "prev_close": 66.31,
@@ -712,6 +712,16 @@
       "week52_pos": 57.0,
       "pe_ratio": 36.7254,
       "revenue_streak": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 1.23,
+          "eps_estimate": 1.1953,
+          "surprise_pct": 2.903,
+          "beat": true,
+          "rev_beat": false,
+          "rev_actual": 34874000000,
+          "rev_estimate": 35596188499
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 1.09,
@@ -732,28 +742,24 @@
           "eps_estimate": 1.2365,
           "surprise_pct": 3.518,
           "beat": true
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 1.05,
-          "eps_estimate": 1.0641,
-          "surprise_pct": -1.3251,
-          "beat": false
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 1.23,
+          "eps_estimate": 1.1953,
+          "surprise_pct": 2.903,
+          "beat": true,
+          "rev_beat": false,
+          "rev_actual": 34874000000,
+          "rev_estimate": 35596188499
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 1.09,
           "eps_estimate": 1.0913,
           "surprise_pct": -0.1191,
-          "beat": false
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 1.58,
-          "eps_estimate": 1.6397,
-          "surprise_pct": -3.6409,
           "beat": false
         }
       ],
@@ -1036,10 +1042,10 @@
       "industry": "Retail",
       "timing": "bmo",
       "eps_estimate": 1.4569,
-      "eps_actual": null,
+      "eps_actual": 1.49,
       "revenue_estimate": 11472686703,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 11132530000,
+      "revenue_beat": false,
       "market_cap": 29412628943.582233,
       "last_close": 133.32,
       "prev_close": 134.43,
@@ -1051,6 +1057,16 @@
       "week52_pos": 57.5,
       "pe_ratio": 17.4108,
       "revenue_streak": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 1.49,
+          "eps_estimate": 1.4569,
+          "surprise_pct": 2.2719,
+          "beat": true,
+          "rev_beat": false,
+          "rev_actual": 11132530000,
+          "rev_estimate": 11472686703
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 2.23,
@@ -1071,28 +1087,24 @@
           "eps_estimate": 1.6979,
           "surprise_pct": 13.6698,
           "beat": true
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 1.28,
-          "eps_estimate": 0.9739,
-          "surprise_pct": 31.4303,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 1.49,
+          "eps_estimate": 1.4569,
+          "surprise_pct": 2.2719,
+          "beat": true,
+          "rev_beat": false,
+          "rev_actual": 11132530000,
+          "rev_estimate": 11472686703
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 2.23,
           "eps_estimate": 2.0679,
           "surprise_pct": 7.8389,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 2,
-          "eps_estimate": 1.9416,
-          "surprise_pct": 3.0078,
           "beat": true
         }
       ],
@@ -2053,10 +2065,10 @@
       "industry": "Food Products",
       "timing": "bmo",
       "eps_estimate": 0.376,
-      "eps_actual": null,
+      "eps_actual": 0.33,
       "revenue_estimate": 3159275960,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 3101940000,
+      "revenue_beat": false,
       "market_cap": 12146243237.628828,
       "last_close": 22.07,
       "prev_close": 22.2,
@@ -2068,6 +2080,16 @@
       "week52_pos": 40.7,
       "pe_ratio": 35.6502,
       "revenue_streak": [
+        {
+          "period": "2026-12-31",
+          "eps_actual": 0.33,
+          "eps_estimate": 0.376,
+          "surprise_pct": -12.234,
+          "beat": false,
+          "rev_beat": false,
+          "rev_actual": 3101940000,
+          "rev_estimate": 3159275960
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 0.37,
@@ -2088,28 +2110,24 @@
           "eps_estimate": 0.3243,
           "surprise_pct": 4.8412,
           "beat": true
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 0.32,
-          "eps_estimate": 0.3049,
-          "surprise_pct": 4.9524,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2026-12-31",
+          "eps_actual": 0.33,
+          "eps_estimate": 0.376,
+          "surprise_pct": -12.234,
+          "beat": false,
+          "rev_beat": false,
+          "rev_actual": 3101940000,
+          "rev_estimate": 3159275960
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 0.37,
           "eps_estimate": 0.3569,
           "surprise_pct": 3.6705,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 0.4,
-          "eps_estimate": 0.3602,
-          "surprise_pct": 11.0494,
           "beat": true
         }
       ],
@@ -3421,10 +3439,10 @@
       "industry": "Retail",
       "timing": "bmo",
       "eps_estimate": 0.0085,
-      "eps_actual": null,
+      "eps_actual": 0,
       "revenue_estimate": 1647332558,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 1636780000,
+      "revenue_beat": false,
       "market_cap": 7706800000.0,
       "last_close": 96.63,
       "prev_close": 99.06,
@@ -3437,6 +3455,16 @@
       "pe_ratio": 21.2608,
       "revenue_streak": [
         {
+          "period": "2027-09-30",
+          "eps_actual": 0,
+          "eps_estimate": 0.0085,
+          "surprise_pct": -100,
+          "beat": false,
+          "rev_beat": false,
+          "rev_actual": 1636780000,
+          "rev_estimate": 1647332558
+        },
+        {
           "period": "2026-09-30",
           "eps_actual": 0.95,
           "eps_estimate": 0.7873,
@@ -3448,13 +3476,6 @@
           "eps_actual": 0.6,
           "eps_estimate": 0.305,
           "surprise_pct": 96.7213,
-          "beat": true
-        },
-        {
-          "period": "2026-03-31",
-          "eps_actual": 2.77,
-          "eps_estimate": 2.5695,
-          "surprise_pct": 7.8031,
           "beat": true
         },
         {
@@ -3467,17 +3488,20 @@
       ],
       "prev_quarters": [
         {
+          "period": "2027-09-30",
+          "eps_actual": 0,
+          "eps_estimate": 0.0085,
+          "surprise_pct": -100,
+          "beat": false,
+          "rev_beat": false,
+          "rev_actual": 1636780000,
+          "rev_estimate": 1647332558
+        },
+        {
           "period": "2026-09-30",
           "eps_actual": 0.95,
           "eps_estimate": 0.7873,
           "surprise_pct": 20.6656,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 0.6,
-          "eps_estimate": 0.305,
-          "surprise_pct": 96.7213,
           "beat": true
         }
       ],
@@ -3760,10 +3784,10 @@
       "industry": "Professional Services",
       "timing": "bmo",
       "eps_estimate": 2.3959,
-      "eps_actual": null,
+      "eps_actual": 3.07,
       "revenue_estimate": 1854039271,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 1932000000,
+      "revenue_beat": true,
       "market_cap": 6285064152.608702,
       "last_close": 150.01,
       "prev_close": 147.79,
@@ -3775,6 +3799,16 @@
       "week52_pos": 93.1,
       "pe_ratio": 16.2949,
       "revenue_streak": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 3.07,
+          "eps_estimate": 2.3959,
+          "surprise_pct": 28.1356,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 1932000000,
+          "rev_estimate": 1854039271
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 3.01,
@@ -3795,28 +3829,24 @@
           "eps_estimate": 1.9717,
           "surprise_pct": 32.8803,
           "beat": true
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 2.58,
-          "eps_estimate": 2.1883,
-          "surprise_pct": 17.8997,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 3.07,
+          "eps_estimate": 2.3959,
+          "surprise_pct": 28.1356,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 1932000000,
+          "rev_estimate": 1854039271
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 3.01,
           "eps_estimate": 2.3546,
           "surprise_pct": 27.8349,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 3.23,
-          "eps_estimate": 2.3237,
-          "surprise_pct": 39.0025,
           "beat": true
         }
       ],
@@ -5134,10 +5164,10 @@
       "industry": "Energy",
       "timing": "bmo",
       "eps_estimate": 0.4636,
-      "eps_actual": null,
+      "eps_actual": 1.15,
       "revenue_estimate": 178810400,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 188030000,
+      "revenue_beat": true,
       "market_cap": 1163801424.128617,
       "last_close": 35.08,
       "prev_close": 34.21,
@@ -5149,6 +5179,16 @@
       "week52_pos": 17.3,
       "pe_ratio": 9.414,
       "revenue_streak": [
+        {
+          "period": "2026-09-30",
+          "eps_actual": 1.15,
+          "eps_estimate": 0.4636,
+          "surprise_pct": 148.0587,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 188030000,
+          "rev_estimate": 178810400
+        },
         {
           "period": "2025-09-30",
           "eps_actual": 1.06,
@@ -5169,28 +5209,24 @@
           "eps_estimate": 0.1414,
           "surprise_pct": 122.7723,
           "beat": true
-        },
-        {
-          "period": "2024-12-31",
-          "eps_actual": 0.69,
-          "eps_estimate": 0.3636,
-          "surprise_pct": 89.769,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2026-09-30",
+          "eps_actual": 1.15,
+          "eps_estimate": 0.4636,
+          "surprise_pct": 148.0587,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 188030000,
+          "rev_estimate": 178810400
+        },
         {
           "period": "2025-09-30",
           "eps_actual": 1.06,
           "eps_estimate": 0.3838,
           "surprise_pct": 176.1855,
-          "beat": true
-        },
-        {
-          "period": "2025-06-30",
-          "eps_actual": 0.56,
-          "eps_estimate": 0.3434,
-          "surprise_pct": 63.0751,
           "beat": true
         }
       ],
@@ -6157,10 +6193,10 @@
       "industry": "Semiconductors",
       "timing": "bmo",
       "eps_estimate": -0.8486,
-      "eps_actual": null,
+      "eps_actual": -4.92,
       "revenue_estimate": 1402184412,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 1408010000,
+      "revenue_beat": true,
       "market_cap": 372753178.2169811,
       "last_close": 5.49,
       "prev_close": 5.3,
@@ -6172,6 +6208,16 @@
       "week52_pos": 4.9,
       "pe_ratio": null,
       "revenue_streak": [
+        {
+          "period": "2026-09-30",
+          "eps_actual": -4.92,
+          "eps_estimate": -0.8486,
+          "surprise_pct": -479.7785,
+          "beat": false,
+          "rev_beat": true,
+          "rev_actual": 1408010000,
+          "rev_estimate": 1402184412
+        },
         {
           "period": "2026-06-30",
           "eps_actual": -1.4,
@@ -6192,29 +6238,25 @@
           "eps_estimate": -0.6194,
           "surprise_pct": -105.8444,
           "beat": false
-        },
-        {
-          "period": "2025-09-30",
-          "eps_actual": -0.07,
-          "eps_estimate": -0.4973,
-          "surprise_pct": 85.924,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2026-09-30",
+          "eps_actual": -4.92,
+          "eps_estimate": -0.8486,
+          "surprise_pct": -479.7785,
+          "beat": false,
+          "rev_beat": true,
+          "rev_actual": 1408010000,
+          "rev_estimate": 1402184412
+        },
         {
           "period": "2026-06-30",
           "eps_actual": -1.4,
           "eps_estimate": -0.11,
           "surprise_pct": -1172.7273,
           "beat": false
-        },
-        {
-          "period": "2026-03-31",
-          "eps_actual": -0.71,
-          "eps_estimate": -0.8815,
-          "surprise_pct": 19.4555,
-          "beat": true
         }
       ],
       "bars": [
@@ -6496,10 +6538,10 @@
       "industry": "Retail",
       "timing": "bmo",
       "eps_estimate": 0.9696,
-      "eps_actual": null,
+      "eps_actual": 1.31,
       "revenue_estimate": 594466476,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 597760000,
+      "revenue_beat": true,
       "market_cap": 307833339.6629604,
       "last_close": 28.45,
       "prev_close": 28.78,
@@ -6511,6 +6553,16 @@
       "week52_pos": 30.1,
       "pe_ratio": 7.4149,
       "revenue_streak": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 1.31,
+          "eps_estimate": 0.9696,
+          "surprise_pct": 35.1073,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 597760000,
+          "rev_estimate": 594466476
+        },
         {
           "period": "2026-09-30",
           "eps_actual": -0.83,
@@ -6531,28 +6583,24 @@
           "eps_estimate": 3.6209,
           "surprise_pct": 3.2892,
           "beat": true
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 0.79,
-          "eps_estimate": 0.8888,
-          "surprise_pct": -11.1161,
-          "beat": false
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 1.31,
+          "eps_estimate": 0.9696,
+          "surprise_pct": 35.1073,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 597760000,
+          "rev_estimate": 594466476
+        },
         {
           "period": "2026-09-30",
           "eps_actual": -0.83,
           "eps_estimate": -1.3812,
           "surprise_pct": 39.9073,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": -2.18,
-          "eps_estimate": -2.5856,
-          "surprise_pct": 15.6869,
           "beat": true
         }
       ],
@@ -6835,10 +6883,10 @@
       "industry": "Retail",
       "timing": "bmo",
       "eps_estimate": 0.0961,
-      "eps_actual": null,
+      "eps_actual": -0.61,
       "revenue_estimate": 328898570,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 298780000,
+      "revenue_beat": false,
       "market_cap": 263829301.6041667,
       "last_close": 8.93,
       "prev_close": 9.12,
@@ -6850,6 +6898,16 @@
       "week52_pos": 5.2,
       "pe_ratio": 0.7664,
       "revenue_streak": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": -0.61,
+          "eps_estimate": 0.0961,
+          "surprise_pct": -734.7555,
+          "beat": false,
+          "rev_beat": false,
+          "rev_actual": 298780000,
+          "rev_estimate": 328898570
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 0.09,
@@ -6870,28 +6928,24 @@
           "eps_estimate": 0.788,
           "surprise_pct": -49.2386,
           "beat": false
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 0.17,
-          "eps_estimate": 0.17,
-          "surprise_pct": 0,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": -0.61,
+          "eps_estimate": 0.0961,
+          "surprise_pct": -734.7555,
+          "beat": false,
+          "rev_beat": false,
+          "rev_actual": 298780000,
+          "rev_estimate": 328898570
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 0.09,
           "eps_estimate": 0.0996,
           "surprise_pct": -9.6386,
-          "beat": false
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": -4.79,
-          "eps_estimate": -0.2112,
-          "surprise_pct": -2167.9924,
           "beat": false
         }
       ],
@@ -7864,10 +7918,10 @@
       "industry": "Technology",
       "timing": "bmo",
       "eps_estimate": -0.0404,
-      "eps_actual": null,
+      "eps_actual": -0.13314600000000001,
       "revenue_estimate": 28588827,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 170759745,
+      "revenue_beat": true,
       "market_cap": 96890270.0,
       "last_close": 2.15,
       "prev_close": 1.935,
@@ -7878,8 +7932,30 @@
       "week52_low": 1.79,
       "week52_pos": 2.5,
       "pe_ratio": null,
-      "revenue_streak": [],
-      "prev_quarters": [],
+      "revenue_streak": [
+        {
+          "period": "2026-09-30",
+          "eps_actual": -0.13314600000000001,
+          "eps_estimate": -0.0404,
+          "surprise_pct": -229.5693,
+          "beat": false,
+          "rev_beat": true,
+          "rev_actual": 170759745,
+          "rev_estimate": 28588827
+        }
+      ],
+      "prev_quarters": [
+        {
+          "period": "2026-09-30",
+          "eps_actual": -0.13314600000000001,
+          "eps_estimate": -0.0404,
+          "surprise_pct": -229.5693,
+          "beat": false,
+          "rev_beat": true,
+          "rev_actual": 170759745,
+          "rev_estimate": 28588827
+        }
+      ],
       "bars": [
         {
           "v": 6248.5,
@@ -8159,10 +8235,10 @@
       "industry": "Retail",
       "timing": "bmo",
       "eps_estimate": -0.0204,
-      "eps_actual": null,
+      "eps_actual": -0.12,
       "revenue_estimate": 98940000,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 97680000,
+      "revenue_beat": false,
       "market_cap": 24981817.974353403,
       "last_close": 0.45,
       "prev_close": 0.4601,
@@ -8175,6 +8251,16 @@
       "pe_ratio": null,
       "revenue_streak": [
         {
+          "period": "2027-09-30",
+          "eps_actual": -0.12,
+          "eps_estimate": -0.0204,
+          "surprise_pct": -488.2353,
+          "beat": false,
+          "rev_beat": false,
+          "rev_actual": 97680000,
+          "rev_estimate": 98940000
+        },
+        {
           "period": "2026-09-30",
           "eps_actual": -0.01,
           "eps_estimate": -0.0408,
@@ -8187,13 +8273,6 @@
           "eps_estimate": -0.0663,
           "surprise_pct": 9.5023,
           "beat": true
-        },
-        {
-          "period": "2026-03-31",
-          "eps_actual": -0.16,
-          "eps_estimate": -0.0357,
-          "surprise_pct": -348.1793,
-          "beat": false
         },
         {
           "period": "2026-03-31",
@@ -8205,17 +8284,20 @@
       ],
       "prev_quarters": [
         {
+          "period": "2027-09-30",
+          "eps_actual": -0.12,
+          "eps_estimate": -0.0204,
+          "surprise_pct": -488.2353,
+          "beat": false,
+          "rev_beat": false,
+          "rev_actual": 97680000,
+          "rev_estimate": 98940000
+        },
+        {
           "period": "2026-09-30",
           "eps_actual": -0.01,
           "eps_estimate": -0.0408,
           "surprise_pct": 75.4902,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": -0.06,
-          "eps_estimate": -0.0663,
-          "surprise_pct": 9.5023,
           "beat": true
         }
       ],
@@ -14840,11 +14922,59 @@
   },
   "news": [
     {
+      "headline": "What will happen to Warren Buffett\u2019s $158 billion fortune?",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html",
+      "datetime": 1796301671,
+      "summary": "Warren Buffett's estate plan sets up one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108562529-1796225238490-gettyimages-492444098-584455839MF00003_Fortune_s_.jpeg?v=1796225244&w=1920&h=1080"
+    },
+    {
+      "headline": "Syria's navy commander among four senior officers killed in Saudi military exercise, source says - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUZnLUY4LWVyM0xYMTdXZGkxekpNRUdqUkJfbTVGcE56VWU1UlFEdHpLTExaazE4TFNLd0JkZFNhLVJHYUtJTktLa0pUZy03N2tBTjdKeXdUbzd5QllwVkFCLU5xT3VSZzhkMTFpSk55NWx5RU1WaVhQX3F6RV9IbVNzYjRGMGhhU241a21aLW9hdXRTYXBOTlF2cy1raEJERnduaEhiWG4yWnRUSlJsT1VsNEIxeG9kYlJpdjdfeEdNaVZa?oc=5",
+      "datetime": 1796299740,
+      "summary": "Syria's navy commander among four senior officers killed in Saudi military exercise, source says\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+      "datetime": 1796299201,
+      "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108562921-1796247020572-gettyimages-2164916507-w575_1.jpeg?v=1796247245&w=1920&h=1080"
+    },
+    {
       "headline": "COMMENTARY: Asia's LNG imports set for 2026 drop as Iran conflict bites - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGJHY1ZESWZHOWFsVzVsQlVkM2k1UzAxUVJoeUxoNVFxVmpQSnBaOXQ2OHJobGJVTm9OTm9ablI0eTcyU0JrVUE4SUhkV09pQnowbFpvQWpDYkw0U0xLUFZ3QTZIVzYzUks4aG5MSlpNTjVTSS05UUV2dGZoVGFURVF0cF96cmZNcGw1ZUd5ZVJXUzFETXY3YzVKU01GeUlXM1c2cXhrZnI4NUVHTXhKbng4SmhSckVySnU3MA?oc=5",
-      "datetime": 1796284341,
+      "datetime": 1796297948,
       "summary": "COMMENTARY: Asia's LNG imports set for 2026 drop as Iran conflict bites\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "Malaysia's ex-PM Muhyiddin acquitted of sedition charge, lawyer says - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjcxV3V0dUVLSVpkcHp0SlMwNXZwTy1jQjJ0bXJPNWlpVVlqLWJWUU52T2xrODAyMmdFaUZHV3hMcXN2a1FWbmRPR05TVjBDOWNHYXRnX21QMHRPby1ra015bzAtQkFCZkR5VHh1T1JfUGxyZmN4cFM4N3M3R0lXa0ZtWWx6N0piMk1lbUFPdVRxTV81ZFR3MC15NENfSkhWX2dIUkUwMUF5dnk2T1ZQdnN3a3NmT2l6YUE?oc=5",
+      "datetime": 1796279760,
+      "summary": "Malaysia's ex-PM Muhyiddin acquitted of sedition charge, lawyer says\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "India's services activity hits five-month high but hiring stalls, PMI shows - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNl9OcVozSnE1cFRxeVU2TmdrQnlvNVNGRGxDdl81LXBTcG5xYlEtbWhkZVNEdHRQcGUtYWRsaDNONk5GbVlmNEFPZzRxOHJvMXh2Q1Fub3BBVExoZXVOa1NBUTRtR2ZOR0lIOUdiUDhwSTl6ampqWXpuLXcycmhLdmNjXzYzQy1OUWtfbXlCM3pWMHdNUU1PaDRBMUZZWU95ZjZ5OFMwckpBNFVGOURtRFh5ZVlVcF9i?oc=5",
+      "datetime": 1796274600,
+      "summary": "India's services activity hits five-month high but hiring stalls, PMI shows\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "Japan says it will stay alert after China cites 'provocations' for air patrols - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR2Y5ZERCNUVJeXRQbzFJemxpTXB2eW1nM3pDVjBtcU5LMFpGMHdnU1lHd3dOQjRwWm9qWjQ3NW9UZ2t2NTgtWndSSmhkeEtWUzc5aEJuVzFqODBQNzEzUmZXRTdLMWlXXzQwR3BoNUZDcnExaDBIMnFtVmJTUVg2ZGQ2bFpldU9xNWpSVE5kN3N1MHRVTDZwd3QwelA4ZHN4N1dWX3M2MzRVaXhEbGl0Vm9lZDdBOHd1QndJT2xQQ3FTNTZ5akE?oc=5",
+      "datetime": 1796269260,
+      "summary": "Japan says it will stay alert after China cites 'provocations' for air patrols\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
@@ -14880,60 +15010,12 @@
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand - Reuters",
+      "headline": "COMMENTARY: TRADING DAY AI nerves, dollar's verve - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWVhkT3MzV01jQ1JYbjgxY1lCVU5RMDBvak9vS2pLRXdPNVMwcjYwWGJSMUxVa2NGVXozOVh5MVZldzJ3SlRVc0RoYUJBc0ZlZmtSSmljNXo2Snk0dVpvc01yOHhYckV2cXZtc00wbmwwSTFNZWFjeG1RaDMzYkN3S2h4UVlLZS1yVE9MMEM4MzRGRm8ydENTMTRsOG1vZUM3N2gteTVQbzVGVnQ1MUlFT3R3MWxJNGFWSmJPRjJnQzAyYmM?oc=5",
-      "datetime": 1796247780,
-      "summary": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcS1OVkI2RS1YU1lEQWJlUWZhajRXUUxwVXYtZ3NtenhDV1h6a2MyODloajZiOW85ZFhubVhycks1TnJCUnNGYkNxNUtFTTJLblVYLV9lbDRmbDdRaVhIUHpqNkdFbGkxOWI2OHNVSmdlZF9vRk8wREtKTkZ5SDNsTWl6cTl6YW5TSEpBMUVuZXBZNUd2QVVTOVJjLURhODVTY3NQaC1n?oc=5",
+      "datetime": 1796249247,
+      "summary": "COMMENTARY: TRADING DAY AI nerves, dollar's verve\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-      "datetime": 1796246882,
-      "summary": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108347375-1786380290186-gettyimages-2289879384-wm029516_szqq2cv2.jpeg?v=1796233095&w=1920&h=1080"
-    },
-    {
-      "headline": "Why Boeing is rising again \u2014 and what could drive its next leg higher",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/02/why-boeing-is-rising-again-and-what-could-drive-its-next-leg-higher.html",
-      "datetime": 1796245445,
-      "summary": "After a bruising stretch for the stock, it has started to dawn on investors \"that the orders are huge,\" Jim Cramer said.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108371277-1790880092371-gettyimages-2271074785-BOEING_FACTORY.jpeg?v=1790880143&w=1920&h=1080"
-    },
-    {
-      "headline": "Hezbollah supporters protest in Beirut for second evening - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjJvZnR1VjVpV3AzdXFfOVF4WlYwTXJ1RDljbktvbEN2RVhSSTJOWjBPUjhjRUhxX2ZWb0lVZm1SR1N4MFA1dS1UZC1BQ0M2UTFRSFJSMWlwdmlzMmpqV2J4ODlfNTlxQXQ4dzRkRTZXTG53cDgyNTRSVGwyaVM0S0JaUUZLNWsxRW9lWEpkYnRrajNIaGpidm5GMkwtVHN2bUFqdmxzYw?oc=5",
-      "datetime": 1796245080,
-      "summary": "Hezbollah supporters protest in Beirut for second evening\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "It\u2019s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/02/its-not-too-late-to-buy-crowdstrike-and-palo-alto-here-are-3-levels-to-consider.html",
-      "datetime": 1796244147,
-      "summary": "Cybersecurity is needed now more than ever, and Wall Street is taking notice.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108234391-1764597860611-gettyimages-2248590372-raa-crowdstr251129_npMeD.jpeg?v=1776777683&w=1920&h=1080"
-    },
-    {
-      "headline": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDdOTm9uWFpiSS1hMjlhRW52LXZiLTB2SUZrcFByaks3SFNtcFNRdDZJb1RDWVJIWldCSFlQdUlnN1FEVjFDVWRkdV9wVUM3VVRyR2tPaDBlMkc1V3pkVWN0WFctQ2NYV3hYNDNURklzOTQ0RWFwSkE2TDhIUDhUQlJJTU1BT0xhUGxzdDR3dkxPN3ZETHE2b0dJZnZUQlczLWxEcWVuZ2tlQXRyYi1aUkNfbVI0MGszclE?oc=5",
-      "datetime": 1796244066,
-      "summary": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "Why the Nasdaq's win streak is at risk \u2014 plus, a nice update from the Modelo brewer",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/02/why-the-nasdaqs-win-streak-is-risk-plus-a-nice-update-from-the-modelo-brewer.html",
-      "datetime": 1796242731,
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108167247-1751481857539-gettyimages-1910383099-img_5768_adeltzzq.jpeg?v=1751481891&w=1920&h=1080"
     }
   ],
   "sentiment": {
