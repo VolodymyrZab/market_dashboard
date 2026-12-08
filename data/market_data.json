@@ -7,21 +7,31 @@
       "industry": "Retail",
       "timing": "bmo",
       "eps_estimate": 35.58,
-      "eps_actual": null,
+      "eps_actual": 37.51,
       "revenue_estimate": 4991924161,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 4961540000,
+      "revenue_beat": false,
       "market_cap": 52098348215.63755,
-      "last_close": 3145.99,
-      "prev_close": 3156.61,
-      "gap_pct": -0.34,
-      "volume": 172630.399101,
-      "rvol": 1.11,
+      "last_close": 3237.06,
+      "prev_close": 3145.99,
+      "gap_pct": 2.89,
+      "volume": 281956.850529,
+      "rvol": 1.8,
       "week52_high": 3887.03,
       "week52_low": 2730.65,
-      "week52_pos": 35.9,
+      "week52_pos": 43.8,
       "pe_ratio": 19.5127,
       "revenue_streak": [
+        {
+          "period": "2027-03-31",
+          "eps_actual": 37.51,
+          "eps_estimate": 35.58,
+          "surprise_pct": 5.4244,
+          "beat": true,
+          "rev_beat": false,
+          "rev_actual": 4961540000,
+          "rev_estimate": 4991924161
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 56.05,
@@ -42,28 +52,24 @@
           "eps_estimate": 27.4009,
           "surprise_pct": 0.8361,
           "beat": true
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 31.04,
-          "eps_estimate": 32.8338,
-          "surprise_pct": -5.4633,
-          "beat": false
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-03-31",
+          "eps_actual": 37.51,
+          "eps_estimate": 35.58,
+          "surprise_pct": 5.4244,
+          "beat": true,
+          "rev_beat": false,
+          "rev_actual": 4961540000,
+          "rev_estimate": 4991924161
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 56.05,
           "eps_estimate": 54.4026,
           "surprise_pct": 3.0282,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 38.07,
-          "eps_estimate": 36.6474,
-          "surprise_pct": 3.8819,
           "beat": true
         }
       ],
@@ -327,6 +333,16 @@
           "l": 3125.27,
           "t": 1796360400000,
           "n": 21172
+        },
+        {
+          "v": 281956.850529,
+          "vw": 3194.431,
+          "o": 3155.38,
+          "c": 3237.06,
+          "h": 3237.69,
+          "l": 3115.94,
+          "t": 1796608800000,
+          "n": 31843
         }
       ]
     },
@@ -336,21 +352,31 @@
       "industry": "Trading Companies & Distributors",
       "timing": "bmo",
       "eps_estimate": 1.2981,
-      "eps_actual": null,
+      "eps_actual": 1.42,
       "revenue_estimate": 3297254376,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 3341000000,
+      "revenue_beat": true,
       "market_cap": 33043441551.705902,
-      "last_close": 82.15,
-      "prev_close": 84.64,
-      "gap_pct": -2.94,
-      "volume": 3295605.028572,
-      "rvol": 1.05,
+      "last_close": 80.64,
+      "prev_close": 82.15,
+      "gap_pct": -1.84,
+      "volume": 3822829.666235,
+      "rvol": 1.22,
       "week52_high": 86.675,
       "week52_low": 61.03,
-      "week52_pos": 82.4,
+      "week52_pos": 76.5,
       "pe_ratio": 24.4088,
       "revenue_streak": [
+        {
+          "period": "2027-06-30",
+          "eps_actual": 1.42,
+          "eps_estimate": 1.2981,
+          "surprise_pct": 9.3906,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 3341000000,
+          "rev_estimate": 3297254376
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 1.18,
@@ -368,18 +394,21 @@
       ],
       "prev_quarters": [
         {
+          "period": "2027-06-30",
+          "eps_actual": 1.42,
+          "eps_estimate": 1.2981,
+          "surprise_pct": 9.3906,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 3341000000,
+          "rev_estimate": 3297254376
+        },
+        {
           "period": "2026-09-30",
           "eps_actual": 1.18,
           "eps_estimate": 1.0569,
           "surprise_pct": 11.6473,
           "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 0.74,
-          "eps_estimate": 0.7593,
-          "surprise_pct": -2.5418,
-          "beat": false
         }
       ],
       "bars": [
@@ -642,6 +671,16 @@
           "l": 81.42,
           "t": 1796360400000,
           "n": 46168
+        },
+        {
+          "v": 3822829.666235,
+          "vw": 80.8038,
+          "o": 81.6,
+          "c": 80.64,
+          "h": 82.17,
+          "l": 80.25,
+          "t": 1796608800000,
+          "n": 48766
         }
       ]
     },
@@ -651,21 +690,31 @@
       "industry": "Technology",
       "timing": "bmo",
       "eps_estimate": 0.0827,
-      "eps_actual": null,
+      "eps_actual": 0.08,
       "revenue_estimate": 334925241,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 328550000,
+      "revenue_beat": false,
       "market_cap": 13456387143.235249,
-      "last_close": 26.27,
-      "prev_close": 27.46,
-      "gap_pct": -4.33,
-      "volume": 7911509.925758,
-      "rvol": 1.49,
+      "last_close": 23.57,
+      "prev_close": 26.27,
+      "gap_pct": -10.28,
+      "volume": 12086831.759582,
+      "rvol": 2.23,
       "week52_high": 27.86,
       "week52_low": 10.3,
-      "week52_pos": 90.9,
+      "week52_pos": 75.6,
       "pe_ratio": null,
       "revenue_streak": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 0.08,
+          "eps_estimate": 0.0827,
+          "surprise_pct": -3.2648,
+          "beat": false,
+          "rev_beat": false,
+          "rev_actual": 328550000,
+          "rev_estimate": 334925241
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 0.09,
@@ -686,28 +735,24 @@
           "eps_estimate": 0.0811,
           "surprise_pct": -1.3564,
           "beat": false
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 0.08,
-          "eps_estimate": 0.0606,
-          "surprise_pct": 32.0132,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 0.08,
+          "eps_estimate": 0.0827,
+          "surprise_pct": -3.2648,
+          "beat": false,
+          "rev_beat": false,
+          "rev_actual": 328550000,
+          "rev_estimate": 334925241
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 0.09,
           "eps_estimate": 0.0812,
           "surprise_pct": 10.8374,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 0.05,
-          "eps_estimate": 0.0451,
-          "surprise_pct": 10.8647,
           "beat": true
         }
       ],
@@ -971,6 +1016,16 @@
           "l": 26.1,
           "t": 1796360400000,
           "n": 66100
+        },
+        {
+          "v": 12086831.759582,
+          "vw": 24.5692,
+          "o": 27.16,
+          "c": 23.57,
+          "h": 27.35,
+          "l": 23.33,
+          "t": 1796608800000,
+          "n": 106481
         }
       ]
     },
@@ -985,14 +1040,14 @@
       "revenue_actual": 3633860000,
       "revenue_beat": true,
       "market_cap": 13328142315.50206,
-      "last_close": 145.56,
-      "prev_close": 143.96,
-      "gap_pct": 1.11,
-      "volume": 1081830.791408,
-      "rvol": 1.21,
+      "last_close": 144.64,
+      "prev_close": 145.56,
+      "gap_pct": -0.63,
+      "volume": 1769230.489484,
+      "rvol": 2.0,
       "week52_high": 168.36,
       "week52_low": 123.15,
-      "week52_pos": 49.6,
+      "week52_pos": 47.5,
       "pe_ratio": 11.1925,
       "revenue_streak": [
         {
@@ -1306,6 +1361,16 @@
           "l": 144.4,
           "t": 1796360400000,
           "n": 20629
+        },
+        {
+          "v": 1769230.489484,
+          "vw": 145.2623,
+          "o": 147.38,
+          "c": 144.64,
+          "h": 147.38,
+          "l": 143.4368,
+          "t": 1796608800000,
+          "n": 34536
         }
       ]
     },
@@ -1315,21 +1380,31 @@
       "industry": "Trading Companies & Distributors",
       "timing": "bmo",
       "eps_estimate": 0.8952,
-      "eps_actual": null,
+      "eps_actual": 0.91,
       "revenue_estimate": 2175165077,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 2125000000,
+      "revenue_beat": false,
       "market_cap": 7211373007.7082205,
-      "last_close": 40.27,
-      "prev_close": 41.24,
-      "gap_pct": -2.35,
-      "volume": 4105383.512595,
-      "rvol": 1.77,
+      "last_close": 38.63,
+      "prev_close": 40.27,
+      "gap_pct": -4.07,
+      "volume": 3883537.550881,
+      "rvol": 1.65,
       "week52_high": 59.66,
       "week52_low": 39.415,
-      "week52_pos": 4.2,
+      "week52_pos": -3.9,
       "pe_ratio": 15.7111,
       "revenue_streak": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 0.91,
+          "eps_estimate": 0.8952,
+          "surprise_pct": 1.6533,
+          "beat": true,
+          "rev_beat": false,
+          "rev_actual": 2125000000,
+          "rev_estimate": 2175165077
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 0.94,
@@ -1342,13 +1417,6 @@
           "eps_actual": 0.72,
           "eps_estimate": 0.6756,
           "surprise_pct": 6.5719,
-          "beat": true
-        },
-        {
-          "period": "2026-03-31",
-          "eps_actual": 0.52,
-          "eps_estimate": 0.4231,
-          "surprise_pct": 22.9024,
           "beat": true
         },
         {
@@ -1361,17 +1429,20 @@
       ],
       "prev_quarters": [
         {
+          "period": "2027-09-30",
+          "eps_actual": 0.91,
+          "eps_estimate": 0.8952,
+          "surprise_pct": 1.6533,
+          "beat": true,
+          "rev_beat": false,
+          "rev_actual": 2125000000,
+          "rev_estimate": 2175165077
+        },
+        {
           "period": "2026-09-30",
           "eps_actual": 0.94,
           "eps_estimate": 0.9337,
           "surprise_pct": 0.6747,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 0.72,
-          "eps_estimate": 0.6756,
-          "surprise_pct": 6.5719,
           "beat": true
         }
       ],
@@ -1635,6 +1706,16 @@
           "l": 39.73,
           "t": 1796360400000,
           "n": 40785
+        },
+        {
+          "v": 3883537.550881,
+          "vw": 39.0443,
+          "o": 40.39,
+          "c": 38.63,
+          "h": 40.505,
+          "l": 38.62,
+          "t": 1796608800000,
+          "n": 42265
         }
       ]
     },
@@ -1644,21 +1725,31 @@
       "industry": "Retail",
       "timing": "bmo",
       "eps_estimate": 0.7904,
-      "eps_actual": null,
+      "eps_actual": 0.8,
       "revenue_estimate": 691571434,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 680160000,
+      "revenue_beat": false,
       "market_cap": 5496503947.758952,
-      "last_close": 93.84,
-      "prev_close": 93.29,
-      "gap_pct": 0.59,
-      "volume": 1207108.084866,
-      "rvol": 0.89,
+      "last_close": 92.53,
+      "prev_close": 93.84,
+      "gap_pct": -1.4,
+      "volume": 3635124.793993,
+      "rvol": 2.68,
       "week52_high": 124,
       "week52_low": 60.29,
-      "week52_pos": 52.7,
+      "week52_pos": 50.6,
       "pe_ratio": 20.294,
       "revenue_streak": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 0.8,
+          "eps_estimate": 0.7904,
+          "surprise_pct": 1.2146,
+          "beat": true,
+          "rev_beat": false,
+          "rev_actual": 680160000,
+          "rev_estimate": 691571434
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 1.42,
@@ -1679,28 +1770,24 @@
           "eps_estimate": 1.4161,
           "surprise_pct": -1.8431,
           "beat": false
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 0.75,
-          "eps_estimate": 0.7471,
-          "surprise_pct": 0.3882,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 0.8,
+          "eps_estimate": 0.7904,
+          "surprise_pct": 1.2146,
+          "beat": true,
+          "rev_beat": false,
+          "rev_actual": 680160000,
+          "rev_estimate": 691571434
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 1.42,
           "eps_estimate": 1.1591,
           "surprise_pct": 22.5088,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 0.91,
-          "eps_estimate": 0.8896,
-          "surprise_pct": 2.2932,
           "beat": true
         }
       ],
@@ -1964,6 +2051,16 @@
           "l": 92.73,
           "t": 1796360400000,
           "n": 21723
+        },
+        {
+          "v": 3635124.793993,
+          "vw": 92.8147,
+          "o": 94.39,
+          "c": 92.53,
+          "h": 95.59,
+          "l": 91.57,
+          "t": 1796608800000,
+          "n": 44326
         }
       ]
     },
@@ -1973,21 +2070,31 @@
       "industry": "Professional Services",
       "timing": "bmo",
       "eps_estimate": 1.3787,
-      "eps_actual": null,
+      "eps_actual": 1.42,
       "revenue_estimate": 881338625,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 887840000,
+      "revenue_beat": true,
       "market_cap": 3940785880.7531924,
-      "last_close": 72.85,
-      "prev_close": 72.22,
-      "gap_pct": 0.87,
-      "volume": 451788.509058,
-      "rvol": 1.14,
+      "last_close": 72.23,
+      "prev_close": 72.85,
+      "gap_pct": -0.85,
+      "volume": 615317.652242,
+      "rvol": 1.54,
       "week52_high": 87.51,
       "week52_low": 58.95,
-      "week52_pos": 48.7,
+      "week52_pos": 46.5,
       "pe_ratio": 14.0734,
       "revenue_streak": [
+        {
+          "period": "2027-06-30",
+          "eps_actual": 1.42,
+          "eps_estimate": 1.3787,
+          "surprise_pct": 2.9956,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 887840000,
+          "rev_estimate": 881338625
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 1.43,
@@ -2008,28 +2115,24 @@
           "eps_estimate": 1.2484,
           "surprise_pct": 2.5312,
           "beat": true
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 1.33,
-          "eps_estimate": 1.3251,
-          "surprise_pct": 0.3698,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-06-30",
+          "eps_actual": 1.42,
+          "eps_estimate": 1.3787,
+          "surprise_pct": 2.9956,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 887840000,
+          "rev_estimate": 881338625
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 1.43,
           "eps_estimate": 1.3756,
           "surprise_pct": 3.9546,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 1.4,
-          "eps_estimate": 1.3938,
-          "surprise_pct": 0.4448,
           "beat": true
         }
       ],
@@ -2293,6 +2396,16 @@
           "l": 72.16,
           "t": 1796360400000,
           "n": 8072
+        },
+        {
+          "v": 615317.652242,
+          "vw": 72.4008,
+          "o": 73.99,
+          "c": 72.23,
+          "h": 74.37,
+          "l": 71.96,
+          "t": 1796608800000,
+          "n": 14573
         }
       ]
     },
@@ -2302,21 +2415,31 @@
       "industry": "Retail",
       "timing": "bmo",
       "eps_estimate": 1.3267,
-      "eps_actual": null,
+      "eps_actual": 1.29,
       "revenue_estimate": 1457929950,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 1444670000,
+      "revenue_beat": false,
       "market_cap": 3819738795.4175196,
-      "last_close": 66.44,
-      "prev_close": 66.02,
-      "gap_pct": 0.64,
-      "volume": 1270307.813368,
-      "rvol": 0.86,
+      "last_close": 62.03,
+      "prev_close": 66.44,
+      "gap_pct": -6.64,
+      "volume": 3109353.4959,
+      "rvol": 2.12,
       "week52_high": 74.0192,
       "week52_low": 42.02,
-      "week52_pos": 76.3,
+      "week52_pos": 62.5,
       "pe_ratio": 9.6495,
       "revenue_streak": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 1.29,
+          "eps_estimate": 1.3267,
+          "surprise_pct": -2.7663,
+          "beat": false,
+          "rev_beat": false,
+          "rev_actual": 1444670000,
+          "rev_estimate": 1457929950
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 2.25,
@@ -2337,28 +2460,24 @@
           "eps_estimate": 2.0853,
           "surprise_pct": -5.5292,
           "beat": false
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 1.14,
-          "eps_estimate": 1.0737,
-          "surprise_pct": 6.1749,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 1.29,
+          "eps_estimate": 1.3267,
+          "surprise_pct": -2.7663,
+          "beat": false,
+          "rev_beat": false,
+          "rev_actual": 1444670000,
+          "rev_estimate": 1457929950
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 2.25,
           "eps_estimate": 2.1012,
           "surprise_pct": 7.0817,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 0.93,
-          "eps_estimate": 0.9168,
-          "surprise_pct": 1.4398,
           "beat": true
         }
       ],
@@ -2622,6 +2741,16 @@
           "l": 65.66,
           "t": 1796360400000,
           "n": 21163
+        },
+        {
+          "v": 3109353.4959,
+          "vw": 62.9241,
+          "o": 66.27,
+          "c": 62.03,
+          "h": 66.27,
+          "l": 61.45,
+          "t": 1796608800000,
+          "n": 45682
         }
       ]
     },
@@ -2631,21 +2760,31 @@
       "industry": "Commercial Services & Supplies",
       "timing": "bmo",
       "eps_estimate": 1.4494,
-      "eps_actual": null,
+      "eps_actual": 1.6,
       "revenue_estimate": 712813560,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 726430000,
+      "revenue_beat": true,
       "market_cap": 3613115239.980157,
-      "last_close": 76.6,
-      "prev_close": 74.93,
-      "gap_pct": 2.23,
-      "volume": 352966.5579,
-      "rvol": 0.88,
+      "last_close": 77.04,
+      "prev_close": 76.6,
+      "gap_pct": 0.57,
+      "volume": 408230.894062,
+      "rvol": 1.02,
       "week52_high": 99.285,
       "week52_low": 70.57,
-      "week52_pos": 21.0,
+      "week52_pos": 22.5,
       "pe_ratio": 17.4098,
       "revenue_streak": [
+        {
+          "period": "2027-03-31",
+          "eps_actual": 1.6,
+          "eps_estimate": 1.4494,
+          "surprise_pct": 10.3905,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 726430000,
+          "rev_estimate": 712813560
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 1.48,
@@ -2666,28 +2805,24 @@
           "eps_estimate": 1.1009,
           "surprise_pct": -0.9901,
           "beat": false
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 1.21,
-          "eps_estimate": 1.1918,
-          "surprise_pct": 1.5271,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-03-31",
+          "eps_actual": 1.6,
+          "eps_estimate": 1.4494,
+          "surprise_pct": 10.3905,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 726430000,
+          "rev_estimate": 712813560
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 1.48,
           "eps_estimate": 1.4797,
           "surprise_pct": 0.0203,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 1.5,
-          "eps_estimate": 1.3585,
-          "surprise_pct": 10.4159,
           "beat": true
         }
       ],
@@ -2951,6 +3086,16 @@
           "l": 74.5661,
           "t": 1796360400000,
           "n": 6489
+        },
+        {
+          "v": 408230.894062,
+          "vw": 76.5683,
+          "o": 76.82,
+          "c": 77.04,
+          "h": 77.16,
+          "l": 75.64,
+          "t": 1796608800000,
+          "n": 7931
         }
       ]
     },
@@ -2960,21 +3105,31 @@
       "industry": "Retail",
       "timing": "bmo",
       "eps_estimate": 0.6949,
-      "eps_actual": null,
+      "eps_actual": 0.81,
       "revenue_estimate": 7957435364,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 7777000000,
+      "revenue_beat": false,
       "market_cap": 2766744637.0,
-      "last_close": 50.78,
-      "prev_close": 48.99,
-      "gap_pct": 3.65,
-      "volume": 539045.847346,
-      "rvol": 1.08,
+      "last_close": 48.65,
+      "prev_close": 50.78,
+      "gap_pct": -4.19,
+      "volume": 852067.078233,
+      "rvol": 1.72,
       "week52_high": 57.02,
       "week52_low": 30.91,
-      "week52_pos": 76.1,
+      "week52_pos": 67.9,
       "pe_ratio": 35.3329,
       "revenue_streak": [
+        {
+          "period": "2027-03-31",
+          "eps_actual": 0.81,
+          "eps_estimate": 0.6949,
+          "surprise_pct": 16.5635,
+          "beat": true,
+          "rev_beat": false,
+          "rev_actual": 7777000000,
+          "rev_estimate": 7957435364
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 0.69,
@@ -2995,29 +3150,25 @@
           "eps_estimate": 0.5161,
           "surprise_pct": 20.1318,
           "beat": true
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 0.56,
-          "eps_estimate": 0.4226,
-          "surprise_pct": 32.513,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-03-31",
+          "eps_actual": 0.81,
+          "eps_estimate": 0.6949,
+          "surprise_pct": 16.5635,
+          "beat": true,
+          "rev_beat": false,
+          "rev_actual": 7777000000,
+          "rev_estimate": 7957435364
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 0.69,
           "eps_estimate": 0.6242,
           "surprise_pct": 10.5415,
           "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 0.77,
-          "eps_estimate": 0.7925,
-          "surprise_pct": -2.8391,
-          "beat": false
         }
       ],
       "bars": [
@@ -3280,6 +3431,16 @@
           "l": 49.51,
           "t": 1796360400000,
           "n": 10655
+        },
+        {
+          "v": 852067.078233,
+          "vw": 49.3881,
+          "o": 50.67,
+          "c": 48.65,
+          "h": 50.91,
+          "l": 48.35,
+          "t": 1796608800000,
+          "n": 14969
         }
       ]
     },
@@ -3289,21 +3450,31 @@
       "industry": "Media",
       "timing": "bmo",
       "eps_estimate": 1.2524,
-      "eps_actual": null,
+      "eps_actual": 1.19,
       "revenue_estimate": 452480000,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 457500000,
+      "revenue_beat": true,
       "market_cap": 2597230000.0,
-      "last_close": 47.16,
-      "prev_close": 46.78,
-      "gap_pct": 0.81,
-      "volume": 351530.107156,
-      "rvol": 0.93,
+      "last_close": 47.05,
+      "prev_close": 47.16,
+      "gap_pct": -0.23,
+      "volume": 515369.011644,
+      "rvol": 1.38,
       "week52_high": 57.4499,
       "week52_low": 28.38,
-      "week52_pos": 64.6,
+      "week52_pos": 64.2,
       "pe_ratio": 11.7992,
       "revenue_streak": [
+        {
+          "period": "2027-06-30",
+          "eps_actual": 1.19,
+          "eps_estimate": 1.2524,
+          "surprise_pct": -4.9824,
+          "beat": false,
+          "rev_beat": true,
+          "rev_actual": 457500000,
+          "rev_estimate": 452480000
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 0.44,
@@ -3324,28 +3495,24 @@
           "eps_estimate": 0.8686,
           "surprise_pct": 11.674,
           "beat": true
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 1.1,
-          "eps_estimate": 0.9797,
-          "surprise_pct": 12.2793,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-06-30",
+          "eps_actual": 1.19,
+          "eps_estimate": 1.2524,
+          "surprise_pct": -4.9824,
+          "beat": false,
+          "rev_beat": true,
+          "rev_actual": 457500000,
+          "rev_estimate": 452480000
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 0.44,
           "eps_estimate": 0.404,
           "surprise_pct": 8.9109,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 1.67,
-          "eps_estimate": 1.6665,
-          "surprise_pct": 0.21,
           "beat": true
         }
       ],
@@ -3609,6 +3776,16 @@
           "l": 46.755,
           "t": 1796360400000,
           "n": 7718
+        },
+        {
+          "v": 515369.011644,
+          "vw": 47.0136,
+          "o": 47.77,
+          "c": 47.05,
+          "h": 48.13,
+          "l": 46.395,
+          "t": 1796608800000,
+          "n": 10515
         }
       ]
     },
@@ -3618,21 +3795,31 @@
       "industry": "Textiles, Apparel & Luxury Goods",
       "timing": "bmo",
       "eps_estimate": 1.4532,
-      "eps_actual": null,
+      "eps_actual": 1.53,
       "revenue_estimate": 885442620,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 932590000,
+      "revenue_beat": true,
       "market_cap": 1242132382.8012009,
-      "last_close": 29.98,
-      "prev_close": 30.13,
-      "gap_pct": -0.5,
-      "volume": 377758.307588,
-      "rvol": 1.16,
+      "last_close": 28.97,
+      "prev_close": 29.98,
+      "gap_pct": -3.37,
+      "volume": 582358.550638,
+      "rvol": 1.81,
       "week52_high": 37.5387,
       "week52_low": 24.61,
-      "week52_pos": 41.5,
+      "week52_pos": 33.7,
       "pe_ratio": 9.4935,
       "revenue_streak": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 1.53,
+          "eps_estimate": 1.4532,
+          "surprise_pct": 5.2849,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 932590000,
+          "rev_estimate": 885442620
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 0.26,
@@ -3653,28 +3840,24 @@
           "eps_estimate": 0.5993,
           "surprise_pct": -49.9416,
           "beat": false
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 1.9,
-          "eps_estimate": 1.6388,
-          "surprise_pct": 15.9385,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 1.53,
+          "eps_estimate": 1.4532,
+          "surprise_pct": 5.2849,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 932590000,
+          "rev_estimate": 885442620
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 0.26,
           "eps_estimate": 0.1913,
           "surprise_pct": 35.9122,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": -0.21,
-          "eps_estimate": -0.2655,
-          "surprise_pct": 20.904,
           "beat": true
         }
       ],
@@ -3938,6 +4121,16 @@
           "l": 29.7,
           "t": 1796360400000,
           "n": 7639
+        },
+        {
+          "v": 582358.550638,
+          "vw": 29.1273,
+          "o": 30.08,
+          "c": 28.97,
+          "h": 30.17,
+          "l": 28.83,
+          "t": 1796608800000,
+          "n": 10569
         }
       ]
     },
@@ -3952,14 +4145,14 @@
       "revenue_actual": 127910000,
       "revenue_beat": null,
       "market_cap": 868687313.5561789,
-      "last_close": 67.73,
-      "prev_close": 68.36,
-      "gap_pct": -0.92,
-      "volume": 78393.708966,
-      "rvol": 1.0,
+      "last_close": 64.76,
+      "prev_close": 67.73,
+      "gap_pct": -4.39,
+      "volume": 175071.625496,
+      "rvol": 2.26,
       "week52_high": 107,
       "week52_low": 45.61,
-      "week52_pos": 36.0,
+      "week52_pos": 31.2,
       "pe_ratio": 15.7994,
       "revenue_streak": [
         {
@@ -4267,6 +4460,16 @@
           "l": 67.1069,
           "t": 1796360400000,
           "n": 3149
+        },
+        {
+          "v": 175071.625496,
+          "vw": 65.8376,
+          "o": 67.09,
+          "c": 64.76,
+          "h": 68.56,
+          "l": 64.19,
+          "t": 1796608800000,
+          "n": 4209
         }
       ]
     },
@@ -4276,21 +4479,31 @@
       "industry": "Technology",
       "timing": "bmo",
       "eps_estimate": 0.1938,
-      "eps_actual": null,
+      "eps_actual": 0.21,
       "revenue_estimate": 114036000,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 111780000,
+      "revenue_beat": false,
       "market_cap": 711660000.0,
-      "last_close": 7.71,
-      "prev_close": 7.44,
-      "gap_pct": 3.63,
-      "volume": 536312.384087,
-      "rvol": 0.89,
+      "last_close": 7.73,
+      "prev_close": 7.71,
+      "gap_pct": 0.26,
+      "volume": 569970.244246,
+      "rvol": 0.98,
       "week52_high": 9.03,
       "week52_low": 3.265,
-      "week52_pos": 77.1,
+      "week52_pos": 77.5,
       "pe_ratio": 28.4128,
       "revenue_streak": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 0.21,
+          "eps_estimate": 0.1938,
+          "surprise_pct": 8.3591,
+          "beat": true,
+          "rev_beat": false,
+          "rev_actual": 111780000,
+          "rev_estimate": 114036000
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 0.21,
@@ -4311,28 +4524,24 @@
           "eps_estimate": 0.1462,
           "surprise_pct": -4.2408,
           "beat": false
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 0.14,
-          "eps_estimate": 0.1403,
-          "surprise_pct": -0.2138,
-          "beat": false
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-09-30",
+          "eps_actual": 0.21,
+          "eps_estimate": 0.1938,
+          "surprise_pct": 8.3591,
+          "beat": true,
+          "rev_beat": false,
+          "rev_actual": 111780000,
+          "rev_estimate": 114036000
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 0.21,
           "eps_estimate": 0.1734,
           "surprise_pct": 21.1073,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 0.14,
-          "eps_estimate": 0.1326,
-          "surprise_pct": 5.5807,
           "beat": true
         }
       ],
@@ -4596,6 +4805,16 @@
           "l": 7.45,
           "t": 1796360400000,
           "n": 6577
+        },
+        {
+          "v": 569970.244246,
+          "vw": 7.725,
+          "o": 7.75,
+          "c": 7.73,
+          "h": 7.95,
+          "l": 7.64,
+          "t": 1796608800000,
+          "n": 6910
         }
       ]
     },
@@ -4610,14 +4829,14 @@
       "revenue_actual": 293500000,
       "revenue_beat": null,
       "market_cap": 421624109.55745345,
-      "last_close": 12.88,
-      "prev_close": 12.93,
-      "gap_pct": -0.39,
-      "volume": 10356.276168,
-      "rvol": 0.61,
+      "last_close": 12.85,
+      "prev_close": 12.88,
+      "gap_pct": -0.23,
+      "volume": 40417.295205,
+      "rvol": 2.66,
       "week52_high": 13.53,
       "week52_low": 11.6,
-      "week52_pos": 66.3,
+      "week52_pos": 64.8,
       "pe_ratio": 4.8346,
       "revenue_streak": [
         {
@@ -4925,6 +5144,16 @@
           "l": 12.8,
           "t": 1796360400000,
           "n": 267
+        },
+        {
+          "v": 40417.295205,
+          "vw": 12.9691,
+          "o": 12.82,
+          "c": 12.85,
+          "h": 13.16,
+          "l": 12.69,
+          "t": 1796608800000,
+          "n": 779
         }
       ]
     },
@@ -4939,14 +5168,14 @@
       "revenue_actual": null,
       "revenue_beat": null,
       "market_cap": 361448067.6826923,
-      "last_close": 23.92,
-      "prev_close": 26.05,
-      "gap_pct": -8.18,
-      "volume": 3556703.655453,
-      "rvol": 3.56,
+      "last_close": 20.77,
+      "prev_close": 23.92,
+      "gap_pct": -13.17,
+      "volume": 2580754.063467,
+      "rvol": 2.23,
       "week52_high": 31.75,
       "week52_low": 8.91,
-      "week52_pos": 65.7,
+      "week52_pos": 51.9,
       "pe_ratio": null,
       "revenue_streak": [],
       "prev_quarters": [],
@@ -5210,6 +5439,16 @@
           "l": 23.3001,
           "t": 1796360400000,
           "n": 40190
+        },
+        {
+          "v": 2580754.063467,
+          "vw": 21.6401,
+          "o": 24.3,
+          "c": 20.77,
+          "h": 25.77,
+          "l": 19.7701,
+          "t": 1796608800000,
+          "n": 34199
         }
       ]
     },
@@ -5219,21 +5458,31 @@
       "industry": "Financial Services",
       "timing": "bmo",
       "eps_estimate": 0.1224,
-      "eps_actual": null,
+      "eps_actual": 0.11,
       "revenue_estimate": 11679000,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 11610000,
+      "revenue_beat": false,
       "market_cap": 26631693.500000004,
-      "last_close": 1.2,
-      "prev_close": 1.21,
-      "gap_pct": -0.83,
-      "volume": 8442.23593,
-      "rvol": 0.34,
+      "last_close": 1.11,
+      "prev_close": 1.2,
+      "gap_pct": -7.5,
+      "volume": 8163.747572,
+      "rvol": 0.32,
       "week52_high": 10.5961,
       "week52_low": 1.0842,
-      "week52_pos": 1.2,
+      "week52_pos": 0.3,
       "pe_ratio": 1.4597,
       "revenue_streak": [
+        {
+          "period": "2026-09-30",
+          "eps_actual": 0.11,
+          "eps_estimate": 0.1224,
+          "surprise_pct": -10.1307,
+          "beat": false,
+          "rev_beat": false,
+          "rev_actual": 11610000,
+          "rev_estimate": 11679000
+        },
         {
           "period": "2026-06-30",
           "eps_actual": -0.48,
@@ -5254,28 +5503,24 @@
           "eps_estimate": 0.204,
           "surprise_pct": -95.098,
           "beat": false
-        },
-        {
-          "period": "2025-09-30",
-          "eps_actual": 0.28,
-          "eps_estimate": 0.1326,
-          "surprise_pct": 111.1614,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2026-09-30",
+          "eps_actual": 0.11,
+          "eps_estimate": 0.1224,
+          "surprise_pct": -10.1307,
+          "beat": false,
+          "rev_beat": false,
+          "rev_actual": 11610000,
+          "rev_estimate": 11679000
+        },
         {
           "period": "2026-06-30",
           "eps_actual": -0.48,
           "eps_estimate": 0.0357,
           "surprise_pct": -1444.5378,
-          "beat": false
-        },
-        {
-          "period": "2026-03-31",
-          "eps_actual": -0.31,
-          "eps_estimate": 0.0646,
-          "surprise_pct": -579.8762,
           "beat": false
         }
       ],
@@ -5539,6 +5784,16 @@
           "l": 1.13,
           "t": 1796360400000,
           "n": 173
+        },
+        {
+          "v": 8163.747572,
+          "vw": 1.1731,
+          "o": 1.23,
+          "c": 1.11,
+          "h": 1.25,
+          "l": 1.09,
+          "t": 1796608800000,
+          "n": 146
         }
       ]
     }
@@ -5547,16 +5802,6 @@
     "XTL": {
       "name": "SPDR S&P Telecom ETF",
       "bars": [
-        {
-          "v": 24689.823331,
-          "vw": 185.4662,
-          "o": 183.43,
-          "c": 185.66,
-          "h": 186.2,
-          "l": 183.43,
-          "t": 1792728000000,
-          "n": 820
-        },
         {
           "v": 64815.155955,
           "vw": 187.8878,
@@ -5846,33 +6091,33 @@
           "l": 185.8701,
           "t": 1796360400000,
           "n": 632
+        },
+        {
+          "v": 24728.816289,
+          "vw": 186.0823,
+          "o": 185.48,
+          "c": 184.93,
+          "h": 188.39,
+          "l": 184.75,
+          "t": 1796608800000,
+          "n": 621
         }
       ],
-      "last_close": 186.55,
-      "volume": 15318.40805,
-      "rvol": 0.29,
-      "day_perf": -1.67,
-      "week_perf": 0.21,
-      "month_perf": 6.31,
-      "year_perf": 26.31,
+      "last_close": 184.93,
+      "volume": 24728.816289,
+      "rvol": 0.6,
+      "day_perf": -0.87,
+      "week_perf": -0.66,
+      "month_perf": 5.39,
+      "year_perf": 25.21,
       "week52_high": 247.62,
       "week52_low": 143.83,
-      "week52_pos": 41.2,
-      "pct_vs_52h": -24.66
+      "week52_pos": 39.6,
+      "pct_vs_52h": -25.32
     },
     "ICLN": {
       "name": "iShares Clean Energy ETF",
       "bars": [
-        {
-          "v": 4806959.389804,
-          "vw": 15.9967,
-          "o": 16.01,
-          "c": 16.02,
-          "h": 16.2,
-          "l": 15.87,
-          "t": 1792728000000,
-          "n": 15411
-        },
         {
           "v": 8908744.073563,
           "vw": 15.5408,
@@ -6162,33 +6407,33 @@
           "l": 15.105,
           "t": 1796360400000,
           "n": 10234
+        },
+        {
+          "v": 3524111.541597,
+          "vw": 14.8232,
+          "o": 14.91,
+          "c": 14.81,
+          "h": 14.92,
+          "l": 14.735,
+          "t": 1796608800000,
+          "n": 12742
         }
       ],
-      "last_close": 15.17,
-      "volume": 2793551.501546,
-      "rvol": 0.55,
-      "day_perf": -1.62,
-      "week_perf": -1.43,
-      "month_perf": -7.78,
-      "year_perf": -8.83,
+      "last_close": 14.81,
+      "volume": 3524111.541597,
+      "rvol": 0.76,
+      "day_perf": -2.37,
+      "week_perf": -3.77,
+      "month_perf": -9.97,
+      "year_perf": -11.0,
       "week52_high": 23.78,
       "week52_low": 13.7,
-      "week52_pos": 14.6,
-      "pct_vs_52h": -36.21
+      "week52_pos": 11.0,
+      "pct_vs_52h": -37.72
     },
     "MOO": {
       "name": "VanEck Agribusiness ETF",
       "bars": [
-        {
-          "v": 62597.327585,
-          "vw": 81.453,
-          "o": 81.06,
-          "c": 81.69,
-          "h": 81.83,
-          "l": 80.947203,
-          "t": 1792728000000,
-          "n": 1128
-        },
         {
           "v": 113366.921245,
           "vw": 81.321,
@@ -6478,33 +6723,33 @@
           "l": 81.16,
           "t": 1796360400000,
           "n": 1011
+        },
+        {
+          "v": 60755.093041,
+          "vw": 81.198,
+          "o": 81.56,
+          "c": 80.96,
+          "h": 81.61,
+          "l": 80.8858,
+          "t": 1796608800000,
+          "n": 881
         }
       ],
-      "last_close": 81.29,
-      "volume": 81304.335561,
-      "rvol": 0.42,
-      "day_perf": 0.17,
-      "week_perf": 1.03,
-      "month_perf": -1.01,
-      "year_perf": 10.4,
+      "last_close": 80.96,
+      "volume": 60755.093041,
+      "rvol": 0.33,
+      "day_perf": -0.41,
+      "week_perf": 0.62,
+      "month_perf": -1.41,
+      "year_perf": 9.96,
       "week52_high": 89.3,
       "week52_low": 72.32,
-      "week52_pos": 52.8,
-      "pct_vs_52h": -8.97
+      "week52_pos": 50.9,
+      "pct_vs_52h": -9.34
     },
     "ERTH": {
       "name": "Invesco MSCI Sustainable Future ETF",
       "bars": [
-        {
-          "v": 1749.80459,
-          "vw": 40.7531,
-          "o": 40.74,
-          "c": 40.8039,
-          "h": 40.8039,
-          "l": 40.7301,
-          "t": 1792728000000,
-          "n": 65
-        },
         {
           "v": 2180.530737,
           "vw": 40.9786,
@@ -6794,33 +7039,33 @@
           "l": 38.3125,
           "t": 1796360400000,
           "n": 89
+        },
+        {
+          "v": 5398.335263,
+          "vw": 37.5643,
+          "o": 37.75,
+          "c": 37.51,
+          "h": 37.75,
+          "l": 37.46,
+          "t": 1796608800000,
+          "n": 108
         }
       ],
-      "last_close": 38.3125,
-      "volume": 5918.19189,
-      "rvol": 1.36,
-      "day_perf": -1.52,
-      "week_perf": -1.83,
-      "month_perf": -8.69,
-      "year_perf": -18.26,
+      "last_close": 37.51,
+      "volume": 5398.335263,
+      "rvol": 1.22,
+      "day_perf": -2.09,
+      "week_perf": -3.88,
+      "month_perf": -10.6,
+      "year_perf": -19.97,
       "week52_high": 51.45,
       "week52_low": 36.8,
-      "week52_pos": 10.3,
-      "pct_vs_52h": -25.53
+      "week52_pos": 4.8,
+      "pct_vs_52h": -27.09
     },
     "TAN": {
       "name": "Invesco Solar ETF",
       "bars": [
-        {
-          "v": 571794.729365,
-          "vw": 40.8813,
-          "o": 40.76,
-          "c": 41.07,
-          "h": 41.29,
-          "l": 40.5201,
-          "t": 1792728000000,
-          "n": 3976
-        },
         {
           "v": 881608.912247,
           "vw": 40.8553,
@@ -7110,33 +7355,33 @@
           "l": 38.06,
           "t": 1796360400000,
           "n": 6617
+        },
+        {
+          "v": 392814.324199,
+          "vw": 37.3536,
+          "o": 37.5,
+          "c": 37.51,
+          "h": 37.6051,
+          "l": 37.095,
+          "t": 1796608800000,
+          "n": 4109
         }
       ],
-      "last_close": 38.32,
-      "volume": 737084.809177,
-      "rvol": 0.4,
-      "day_perf": -2.62,
-      "week_perf": -1.24,
-      "month_perf": -15.93,
-      "year_perf": -19.12,
+      "last_close": 37.51,
+      "volume": 392814.324199,
+      "rvol": 0.24,
+      "day_perf": -2.11,
+      "week_perf": -3.32,
+      "month_perf": -17.71,
+      "year_perf": -20.83,
       "week52_high": 75.6,
       "week52_low": 33.15,
-      "week52_pos": 12.2,
-      "pct_vs_52h": -49.31
+      "week52_pos": 10.3,
+      "pct_vs_52h": -50.38
     },
     "IGF": {
       "name": "iShares Global Infrastructure ETF",
       "bars": [
-        {
-          "v": 963043.164921,
-          "vw": 64.6117,
-          "o": 64.48,
-          "c": 64.65,
-          "h": 64.755,
-          "l": 64.4,
-          "t": 1792728000000,
-          "n": 9108
-        },
         {
           "v": 2067620.834661,
           "vw": 64.6637,
@@ -7426,33 +7671,33 @@
           "l": 66.91,
           "t": 1796360400000,
           "n": 7954
+        },
+        {
+          "v": 725901.88541,
+          "vw": 67.1169,
+          "o": 67.36,
+          "c": 67.05,
+          "h": 67.46,
+          "l": 66.94,
+          "t": 1796608800000,
+          "n": 6795
         }
       ],
-      "last_close": 67.06,
-      "volume": 923611.524833,
-      "rvol": 1.01,
-      "day_perf": 0.15,
-      "week_perf": 0.96,
-      "month_perf": 2.98,
-      "year_perf": 7.4,
+      "last_close": 67.05,
+      "volume": 725901.88541,
+      "rvol": 0.8,
+      "day_perf": -0.01,
+      "week_perf": 0.95,
+      "month_perf": 2.96,
+      "year_perf": 7.38,
       "week52_high": 69.6,
       "week52_low": 60.58,
-      "week52_pos": 71.8,
-      "pct_vs_52h": -3.65
+      "week52_pos": 71.7,
+      "pct_vs_52h": -3.66
     },
     "ITA": {
       "name": "iShares U.S. Aerospace & Defense ETF",
       "bars": [
-        {
-          "v": 2558633.993007,
-          "vw": 67.1527,
-          "o": 67.2,
-          "c": 67.41,
-          "h": 67.7067,
-          "l": 65.7867,
-          "t": 1792728000000,
-          "n": 18369
-        },
         {
           "v": 2995817.345289,
           "vw": 68.7523,
@@ -7742,33 +7987,33 @@
           "l": 73.015,
           "t": 1796360400000,
           "n": 19895
+        },
+        {
+          "v": 1593763.772995,
+          "vw": 71.968,
+          "o": 72.8,
+          "c": 71.94,
+          "h": 72.8,
+          "l": 71.47,
+          "t": 1796608800000,
+          "n": 19177
         }
       ],
-      "last_close": 73.17,
-      "volume": 2183080.629676,
-      "rvol": 1.05,
-      "day_perf": -0.77,
-      "week_perf": 1.44,
-      "month_perf": 6.07,
-      "year_perf": 8.87,
+      "last_close": 71.94,
+      "volume": 1593763.772995,
+      "rvol": 0.78,
+      "day_perf": -1.68,
+      "week_perf": -0.26,
+      "month_perf": 4.29,
+      "year_perf": 7.04,
       "week52_high": 85.53,
       "week52_low": 65.79,
-      "week52_pos": 37.4,
-      "pct_vs_52h": -14.45
+      "week52_pos": 31.2,
+      "pct_vs_52h": -15.89
     },
     "USO": {
       "name": "United States Oil Fund",
       "bars": [
-        {
-          "v": 6413860.253801,
-          "vw": 167.9162,
-          "o": 166.17,
-          "c": 169.53,
-          "h": 169.96,
-          "l": 166.04,
-          "t": 1792728000000,
-          "n": 62470
-        },
         {
           "v": 5595101.291366,
           "vw": 166.137,
@@ -8058,33 +8303,33 @@
           "l": 136,
           "t": 1796360400000,
           "n": 28214
+        },
+        {
+          "v": 2297256.610785,
+          "vw": 137.1086,
+          "o": 139.07,
+          "c": 135.47,
+          "h": 139.24,
+          "l": 135.42,
+          "t": 1796608800000,
+          "n": 25189
         }
       ],
-      "last_close": 138.58,
-      "volume": 3308820.146313,
-      "rvol": 0.91,
-      "day_perf": -1.14,
-      "week_perf": -3.46,
-      "month_perf": -6.62,
-      "year_perf": 96.12,
+      "last_close": 135.47,
+      "volume": 2297256.610785,
+      "rvol": 0.65,
+      "day_perf": -2.24,
+      "week_perf": -5.63,
+      "month_perf": -8.72,
+      "year_perf": 91.72,
       "week52_high": 171.82,
       "week52_low": 65.98,
-      "week52_pos": 68.6,
-      "pct_vs_52h": -19.35
+      "week52_pos": 65.7,
+      "pct_vs_52h": -21.16
     },
     "XLP": {
       "name": "Consumer Staples Select Sector SPDR",
       "bars": [
-        {
-          "v": 19855530.524305,
-          "vw": 88.5915,
-          "o": 89.59,
-          "c": 88.26,
-          "h": 89.945,
-          "l": 88.06,
-          "t": 1792728000000,
-          "n": 94841
-        },
         {
           "v": 13642675.307555,
           "vw": 88.0445,
@@ -8374,33 +8619,33 @@
           "l": 92.31,
           "t": 1796360400000,
           "n": 84668
+        },
+        {
+          "v": 12008901.537119,
+          "vw": 92.7852,
+          "o": 93.47,
+          "c": 92.45,
+          "h": 93.61,
+          "l": 92.27,
+          "t": 1796608800000,
+          "n": 70084
         }
       ],
-      "last_close": 92.62,
-      "volume": 15074806.390655,
-      "rvol": 0.71,
-      "day_perf": 1.0,
-      "week_perf": 2.32,
-      "month_perf": 2.82,
-      "year_perf": 17.49,
+      "last_close": 92.45,
+      "volume": 12008901.537119,
+      "rvol": 0.6,
+      "day_perf": -0.18,
+      "week_perf": 2.13,
+      "month_perf": 2.63,
+      "year_perf": 17.28,
       "week52_high": 93.75,
       "week52_low": 76.51,
-      "week52_pos": 93.4,
-      "pct_vs_52h": -1.21
+      "week52_pos": 92.5,
+      "pct_vs_52h": -1.39
     },
     "LIT": {
       "name": "Global X Lithium & Battery Tech ETF",
       "bars": [
-        {
-          "v": 170982.223664,
-          "vw": 60.618,
-          "o": 60.29,
-          "c": 60.68,
-          "h": 60.97,
-          "l": 60.135,
-          "t": 1792728000000,
-          "n": 2717
-        },
         {
           "v": 1216778.521636,
           "vw": 60.9883,
@@ -8690,33 +8935,33 @@
           "l": 55.48,
           "t": 1796360400000,
           "n": 2608
+        },
+        {
+          "v": 198535.73472,
+          "vw": 54.4574,
+          "o": 54.72,
+          "c": 54.4,
+          "h": 54.945,
+          "l": 54.27,
+          "t": 1796608800000,
+          "n": 2765
         }
       ],
-      "last_close": 55.74,
-      "volume": 196871.580948,
+      "last_close": 54.4,
+      "volume": 198535.73472,
       "rvol": 0.99,
-      "day_perf": -2.93,
-      "week_perf": -1.88,
-      "month_perf": -8.49,
-      "year_perf": -11.64,
+      "day_perf": -2.4,
+      "week_perf": -4.24,
+      "month_perf": -10.69,
+      "year_perf": -13.76,
       "week52_high": 91.98,
       "week52_low": 50.77,
-      "week52_pos": 12.1,
-      "pct_vs_52h": -39.4
+      "week52_pos": 8.8,
+      "pct_vs_52h": -40.86
     },
     "ARKQ": {
       "name": "ARK Autonomous Technology ETF",
       "bars": [
-        {
-          "v": 76371.374264,
-          "vw": 111.6867,
-          "o": 111.17,
-          "c": 112.01,
-          "h": 112.3,
-          "l": 110.26,
-          "t": 1792728000000,
-          "n": 2314
-        },
         {
           "v": 80003.24134,
           "vw": 113.7935,
@@ -9006,33 +9251,33 @@
           "l": 102.26,
           "t": 1796360400000,
           "n": 2327
+        },
+        {
+          "v": 145093.186764,
+          "vw": 98.7083,
+          "o": 99.97,
+          "c": 98.57,
+          "h": 99.99,
+          "l": 98.07,
+          "t": 1796608800000,
+          "n": 2766
         }
       ],
-      "last_close": 102.77,
-      "volume": 116750.308056,
-      "rvol": 0.66,
-      "day_perf": -3.77,
-      "week_perf": -2.96,
-      "month_perf": -1.94,
-      "year_perf": -8.54,
+      "last_close": 98.57,
+      "volume": 145093.186764,
+      "rvol": 0.85,
+      "day_perf": -4.09,
+      "week_perf": -6.92,
+      "month_perf": -5.94,
+      "year_perf": -12.27,
       "week52_high": 144.42,
       "week52_low": 89.89,
-      "week52_pos": 23.6,
-      "pct_vs_52h": -28.84
+      "week52_pos": 15.9,
+      "pct_vs_52h": -31.75
     },
     "XLV": {
       "name": "Health Care Select Sector SPDR",
       "bars": [
-        {
-          "v": 7725324.166514,
-          "vw": 179.4425,
-          "o": 180.4,
-          "c": 179.28,
-          "h": 180.74,
-          "l": 178.71,
-          "t": 1792728000000,
-          "n": 94377
-        },
         {
           "v": 7821148.072746,
           "vw": 179.5705,
@@ -9322,33 +9567,33 @@
           "l": 184.18,
           "t": 1796360400000,
           "n": 108683
+        },
+        {
+          "v": 11420206.276371,
+          "vw": 185.1751,
+          "o": 186.4,
+          "c": 185.34,
+          "h": 186.54,
+          "l": 184.57,
+          "t": 1796608800000,
+          "n": 99093
         }
       ],
-      "last_close": 185.38,
-      "volume": 10880498.772827,
-      "rvol": 0.85,
-      "day_perf": 1.57,
-      "week_perf": 2.54,
-      "month_perf": 0.31,
-      "year_perf": 19.54,
+      "last_close": 185.34,
+      "volume": 11420206.276371,
+      "rvol": 0.94,
+      "day_perf": -0.02,
+      "week_perf": 2.52,
+      "month_perf": 0.29,
+      "year_perf": 19.51,
       "week52_high": 192.32,
       "week52_low": 141.97,
-      "week52_pos": 86.2,
-      "pct_vs_52h": -3.61
+      "week52_pos": 86.1,
+      "pct_vs_52h": -3.63
     },
     "FXI": {
       "name": "iShares China Large-Cap ETF",
       "bars": [
-        {
-          "v": 17155633.592927,
-          "vw": 32.3385,
-          "o": 32.35,
-          "c": 32.31,
-          "h": 32.47,
-          "l": 32.27,
-          "t": 1792728000000,
-          "n": 30423
-        },
         {
           "v": 12721293.556163,
           "vw": 32.5437,
@@ -9638,33 +9883,33 @@
           "l": 30.97,
           "t": 1796360400000,
           "n": 30228
+        },
+        {
+          "v": 17113049.847053,
+          "vw": 31.3394,
+          "o": 31.26,
+          "c": 31.32,
+          "h": 31.465,
+          "l": 31.25,
+          "t": 1796608800000,
+          "n": 30514
         }
       ],
-      "last_close": 31.06,
-      "volume": 21986979.193787,
-      "rvol": 0.95,
-      "day_perf": -0.54,
-      "week_perf": -2.17,
-      "month_perf": -11.13,
-      "year_perf": -20.79,
+      "last_close": 31.32,
+      "volume": 17113049.847053,
+      "rvol": 0.76,
+      "day_perf": 0.84,
+      "week_perf": -1.35,
+      "month_perf": -10.39,
+      "year_perf": -20.12,
       "week52_high": 41.17,
       "week52_low": 30.45,
-      "week52_pos": 5.7,
-      "pct_vs_52h": -24.56
+      "week52_pos": 8.1,
+      "pct_vs_52h": -23.93
     },
     "UFO": {
       "name": "Procure Space ETF",
       "bars": [
-        {
-          "v": 211608.832888,
-          "vw": 39.7359,
-          "o": 39.28,
-          "c": 39.86,
-          "h": 40.055,
-          "l": 38.86,
-          "t": 1792728000000,
-          "n": 3304
-        },
         {
           "v": 178317.691365,
           "vw": 40.4621,
@@ -9954,33 +10199,33 @@
           "l": 39.49,
           "t": 1796360400000,
           "n": 2010
+        },
+        {
+          "v": 81280.637422,
+          "vw": 39.1954,
+          "o": 39.38,
+          "c": 39.04,
+          "h": 39.86,
+          "l": 38.825,
+          "t": 1796608800000,
+          "n": 1687
         }
       ],
-      "last_close": 39.65,
-      "volume": 258316.510489,
-      "rvol": 1.04,
-      "day_perf": -2.75,
-      "week_perf": -1.44,
-      "month_perf": 1.64,
-      "year_perf": 17.2,
+      "last_close": 39.04,
+      "volume": 81280.637422,
+      "rvol": 0.36,
+      "day_perf": -1.54,
+      "week_perf": -2.96,
+      "month_perf": 0.08,
+      "year_perf": 15.4,
       "week52_high": 68.21,
       "week52_low": 32.97,
-      "week52_pos": 19.0,
-      "pct_vs_52h": -41.87
+      "week52_pos": 17.2,
+      "pct_vs_52h": -42.77
     },
     "IBB": {
       "name": "iShares Biotechnology ETF",
       "bars": [
-        {
-          "v": 830355.394941,
-          "vw": 207.6506,
-          "o": 208.6,
-          "c": 207.74,
-          "h": 208.71,
-          "l": 205.955,
-          "t": 1792728000000,
-          "n": 14362
-        },
         {
           "v": 765879.365167,
           "vw": 208.2875,
@@ -10270,33 +10515,33 @@
           "l": 227.15,
           "t": 1796360400000,
           "n": 39794
+        },
+        {
+          "v": 2844678.753993,
+          "vw": 225.3529,
+          "o": 226.925,
+          "c": 226.25,
+          "h": 227.62,
+          "l": 223.87,
+          "t": 1796608800000,
+          "n": 35568
         }
       ],
-      "last_close": 228.32,
-      "volume": 2352806.453606,
-      "rvol": 1.04,
-      "day_perf": 0.65,
-      "week_perf": 4.01,
-      "month_perf": 6.88,
-      "year_perf": 32.57,
+      "last_close": 226.25,
+      "volume": 2844678.753993,
+      "rvol": 1.3,
+      "day_perf": -0.91,
+      "week_perf": 3.07,
+      "month_perf": 5.91,
+      "year_perf": 31.37,
       "week52_high": 229.9,
       "week52_low": 159.68,
-      "week52_pos": 97.7,
-      "pct_vs_52h": -0.69
+      "week52_pos": 94.8,
+      "pct_vs_52h": -1.59
     },
     "XLB": {
       "name": "Materials Select Sector SPDR",
       "bars": [
-        {
-          "v": 8266665.902489,
-          "vw": 51.3764,
-          "o": 51.41,
-          "c": 51.31,
-          "h": 51.6698,
-          "l": 50.83,
-          "t": 1792728000000,
-          "n": 40230
-        },
         {
           "v": 9512638.972684,
           "vw": 51.4613,
@@ -10586,33 +10831,33 @@
           "l": 52.33,
           "t": 1796360400000,
           "n": 45155
+        },
+        {
+          "v": 12187295.166656,
+          "vw": 51.9708,
+          "o": 52.55,
+          "c": 51.72,
+          "h": 52.79,
+          "l": 51.64,
+          "t": 1796608800000,
+          "n": 44737
         }
       ],
-      "last_close": 52.59,
-      "volume": 11789727.791578,
-      "rvol": 0.98,
-      "day_perf": 0.75,
-      "week_perf": 1.72,
-      "month_perf": 1.23,
-      "year_perf": 18.19,
+      "last_close": 51.72,
+      "volume": 12187295.166656,
+      "rvol": 1.07,
+      "day_perf": -1.65,
+      "week_perf": 0.04,
+      "month_perf": -0.44,
+      "year_perf": 16.24,
       "week52_high": 54.63,
       "week52_low": 43.35,
-      "week52_pos": 81.9,
-      "pct_vs_52h": -3.73
+      "week52_pos": 74.2,
+      "pct_vs_52h": -5.33
     },
     "XLK": {
       "name": "Technology Select Sector SPDR",
       "bars": [
-        {
-          "v": 7435469.954212,
-          "vw": 183.2939,
-          "o": 181.82,
-          "c": 183.23,
-          "h": 184.42,
-          "l": 181.55,
-          "t": 1792728000000,
-          "n": 90570
-        },
         {
           "v": 7354591.493909,
           "vw": 185.9604,
@@ -10902,33 +11147,33 @@
           "l": 160.15,
           "t": 1796360400000,
           "n": 175848
+        },
+        {
+          "v": 12463669.510282,
+          "vw": 157.0343,
+          "o": 157.84,
+          "c": 157.23,
+          "h": 158.45,
+          "l": 156.12,
+          "t": 1796608800000,
+          "n": 155976
         }
       ],
-      "last_close": 160.81,
-      "volume": 13985765.222987,
-      "rvol": 0.83,
-      "day_perf": -3.76,
-      "week_perf": -2.86,
-      "month_perf": -2.39,
-      "year_perf": 10.91,
+      "last_close": 157.23,
+      "volume": 12463669.510282,
+      "rvol": 0.79,
+      "day_perf": -2.23,
+      "week_perf": -5.02,
+      "month_perf": -4.56,
+      "year_perf": 8.44,
       "week52_high": 203.25,
       "week52_low": 126.68,
-      "week52_pos": 44.6,
-      "pct_vs_52h": -20.88
+      "week52_pos": 39.9,
+      "pct_vs_52h": -22.64
     },
     "URA": {
       "name": "Global X Uranium ETF",
       "bars": [
-        {
-          "v": 2991074.449879,
-          "vw": 33.9182,
-          "o": 33.95,
-          "c": 34.11,
-          "h": 34.31,
-          "l": 33.36,
-          "t": 1792728000000,
-          "n": 25116
-        },
         {
           "v": 5358311.430163,
           "vw": 34.2466,
@@ -11218,33 +11463,33 @@
           "l": 29.92,
           "t": 1796360400000,
           "n": 30390
+        },
+        {
+          "v": 3067033.240089,
+          "vw": 29.4803,
+          "o": 29.97,
+          "c": 29.58,
+          "h": 29.99,
+          "l": 29.22,
+          "t": 1796608800000,
+          "n": 24819
         }
       ],
-      "last_close": 30.13,
-      "volume": 4554014.39016,
-      "rvol": 0.86,
-      "day_perf": -3.71,
-      "week_perf": -1.18,
-      "month_perf": -6.83,
-      "year_perf": -35.37,
+      "last_close": 29.58,
+      "volume": 3067033.240089,
+      "rvol": 0.6,
+      "day_perf": -1.83,
+      "week_perf": -2.98,
+      "month_perf": -8.53,
+      "year_perf": -36.55,
       "week52_high": 62.28,
       "week52_low": 25.97,
-      "week52_pos": 11.5,
-      "pct_vs_52h": -51.62
+      "week52_pos": 9.9,
+      "pct_vs_52h": -52.5
     },
     "IGV": {
       "name": "iShares Expanded Tech-Software ETF",
       "bars": [
-        {
-          "v": 6306806.821794,
-          "vw": 109.972,
-          "o": 108.38,
-          "c": 110.59,
-          "h": 110.7604,
-          "l": 107.64,
-          "t": 1792728000000,
-          "n": 61390
-        },
         {
           "v": 5441385.39239,
           "vw": 111.1122,
@@ -11534,121 +11779,131 @@
           "l": 100.315,
           "t": 1796360400000,
           "n": 69140
+        },
+        {
+          "v": 9103414.154378,
+          "vw": 99.1933,
+          "o": 101.1,
+          "c": 98.76,
+          "h": 101.59,
+          "l": 98.23,
+          "t": 1796608800000,
+          "n": 90570
         }
       ],
-      "last_close": 100.92,
-      "volume": 7749919.806289,
-      "rvol": 0.85,
-      "day_perf": -1.3,
-      "week_perf": 1.11,
-      "month_perf": 2.06,
-      "year_perf": -5.4,
+      "last_close": 98.76,
+      "volume": 9103414.154378,
+      "rvol": 1.04,
+      "day_perf": -2.14,
+      "week_perf": -1.05,
+      "month_perf": -0.12,
+      "year_perf": -7.42,
       "week52_high": 113.7,
       "week52_low": 73.93,
-      "week52_pos": 67.9,
-      "pct_vs_52h": -11.24
+      "week52_pos": 62.4,
+      "pct_vs_52h": -13.14
     }
   },
   "news": [
     {
-      "headline": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5",
-      "datetime": 1796685110,
-      "summary": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcEtoT0xsb0RyNy1qQV9zZVJpME1fTmxBNHpCWEZKRzBQbDJUbkdGQVNhTWIxZjR2WURfYlpna0hXY3RWSzBaV0dhQTItM3puS2x2dVkyOENrVFhLMDRHTm9qcTlQNXVEckdGU2lHMmE2Mm9xczZrNHVOb1dGN3dqQU5MOGg0NUx1Q0lfOWpETEdtcktnRnZFSXRfN3FQSHNaVVA3Mzg5ZzkyZ2dKMWRpM3A0MTZmZTBhS2dsWUR3U1lMRnotN25CakROd18?oc=5",
-      "datetime": 1796682290,
-      "summary": "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "Jury finds MLB pitcher Emmanuel Clase guilty of rigging bets - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTVRvZVgxdll2TWdwQ09iREo5ZmxOUHhtaG94LTRJMFg1UVVlMUFTQ1ZqTVhreGs0REVuNmZiT3oyWDNpVFhhTXkwbFZ3Qm5jSVRoaUVYRWIwdHQ1Q1FXamJFYVVzUUpCZnluMUk1SmpRY3BvbmZoUFVOV2N4d0RPc3JmNU56VEFLM0c5N0xfNmJCRHJxSVd0ZTRPTDRTQnoyblQ4NmFVS05hSllu?oc=5",
-      "datetime": 1796678873,
-      "summary": "Jury finds MLB pitcher Emmanuel Clase guilty of rigging bets\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "Trump approval holds steady, rating on economy edges higher, Reuters/Ipsos poll finds - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRmJBTkNmUHE3bFZpbDNZdExwWTE5d2ZjVU11UFJoQ2JyVkxMZmN4TjU3TndPUnlUZjQ0U1RjYUZUTXJ2MTUyV0wwWlFGY0trZV85N1lYMG0wNWk4WVdOXzZpUEVGbTRSRDN4dWZvY19XYnNHdkJIM3JMVHp1ajZ6M3IyY3Y5aGFqdU93UElDU0xudnlKb2Q2R2d0YWZuc2tCSk5BTUpUM2p6QmlzQjlZT3NQVmROdTRxQzdqWVNKYm9qQQ?oc=5",
-      "datetime": 1796677868,
-      "summary": "Trump approval holds steady, rating on economy edges higher, Reuters/Ipsos poll finds\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "Oil settles down almost 2% on mixed supply outlook - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
-      "datetime": 1796674771,
-      "summary": "Oil settles down almost 2% on mixed supply outlook\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "French billionaire Bollore slapped on entering court as corruption trial begins - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEFXVV9VWllmYXZDT0t0ZTF1V3RiekxyTkVyNHRhdXg3VFdObGctZkduVTBURFRNQ2VWU3JIaHJVWm96R0JMVnF1V2kxTmgwTmNveEFQeEZwNDJDNGtvbHBGVlRha0tvVVBPRjhuS3V0WkgxaFYyNEEzc2R1SkNualZrelIzOUNxSTF2cG5SNWRqcDhaZUphUU9SLW5MM0xOQ1pNTUV2SW5iYU5tSnNONmZhVQ?oc=5",
-      "datetime": 1796673699,
-      "summary": "French billionaire Bollore slapped on entering court as corruption trial begins\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkk3c3YxR2tDb3pfcmc1T214MjRETzVXa3pSbVZnckRuSVBpM3FmLUdVYmdlUDJxT0RUYWNqejQxampORU1hRE5DTVQ2dnBzT1R2RTJUdFRQcTFOUGNpSmxVNGFmdExEcU83aEU5ZDVPeUhRUUlXbTd5cXFCb2R2Uy1YZmFmbk1TQXQ3UnBtZHBlZElRRkxkN05McjJNUmhzWmxRWV9XdUVLTWVJZTlmUUEwREZpWU9QXzZ1OUJkTmo?oc=5",
-      "datetime": 1796673660,
-      "summary": "Israel's Eisenkot seeks to expand support after announcing new government\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVBFelBqcDlKaHg3Uk1DaHBnYndfYkZIQnZFTHBqdjE1NTJLazRCNnZ6ZE1kcm1WYlNnR0NsV2ZrSEFTQWVfN0Y3dXlvWDhCT0toV2djN2Z0blpBT3pnSjRQUGdkMU15dWIxWjNZZUpKU2lqWGs0RkprOXVoRlg0OWhBN0xEY2s2bkhjWHZpYm9Db2lDN3RUWVZvSXlvQUpUdU96Z2x0b3A4NGptNjRKWkNlX0VhSmhf?oc=5",
-      "datetime": 1796673591,
-      "summary": "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "Dollar eases before likely Fed rate hike this week - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
-      "datetime": 1796673563,
-      "summary": "Dollar eases before likely Fed rate hike this week\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "Bitcoin volatility surpasses FTX collapse turmoil",
+      "headline": "We're buying more shares of this chipmaker ahead of a key catalyst",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
-      "datetime": 1796673206,
-      "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
-      "image": "https://image.cnbcfm.com/api/v1/image/108565508-1796646130228-gettyimages-2307677997-Bitcoin.jpeg?v=1796646190&w=1920&h=1080"
+      "url": "https://www.cnbc.com/investingclub/2026/12/08/were-buying-more-shares-of-this-chip-stock-ahead-of-a-key-catalyst-.html",
+      "datetime": 1796759559,
+      "summary": "We're nibbling on shares ahead of a date we've long pointed to as part of our broader investment thesis.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564762-17964039532026-12-04t170410z_1012398909_rc211pa7rdmz_rtrmadp_0_usa-stocks.jpeg?v=1796404057&w=1920&h=1080"
     },
     {
-      "headline": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
+      "headline": "White House communications director Steven Cheung to step down",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
+      "datetime": 1796759538,
+      "summary": "Cheung's announcement adds to a series of recent changes to Trump's White House staff.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566658-1796758103106-gettyimages-2300368974-kbd10397_xo53xvtl.jpeg?v=1796758124&w=1920&h=1080"
+    },
+    {
+      "headline": "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbXdjMk5uai12bVBOTGVTbnZWNXdzS2ZUTUZ1Rk4zRlIwMGVOT3VmRjBRZ1JaVGE2TG1FQ01KOWRUeklTcS05ZDVpbzBKZGJqSXNmWU54RVBlcUdZTi02cEFvV0N6d09LRnJXSHRLYWlPSFhsQTNsNHlSNU9KejdDZGtsVXlFRHhXZWpEdVNkWTRwZFk4TVZaeXlZSE5NSVFVX2ZIcjEwSlIxLXpZS3BCTWhHZEl3ZVNPanlWRA?oc=5",
-      "datetime": 1796673103,
-      "summary": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUowRDdVbWJTVU5Ed2dwRXZ0ZzRmb3BTa01zN09NckhPS3JlZnlBdzdfeWRjWW5VYVRteVBrSjRiMDFoM0dlWXVrVHFMMmE5M2ZMRUJQdXdfc1JMeGVrYXJ2SXh1YVBWZ1hONXZOQ3pidV8ySzBtVVY1S2pfcUVoWC0xWnIzWHVKNTRydk9kQm0wSEc5MlBQbEcyNUM0cWhZRW9NX0hqZjhiNW14VEpLdmZpTFkzaUREaUQtcUU3OVZYWUU?oc=5",
+      "datetime": 1796754915,
+      "summary": "US House tees up Wednesday vote to extend government funding and avert shutdown\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+      "headline": "NYC pied-\u00e0-terre tax: The biggest bills and taxpayers",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
-      "datetime": 1796672857,
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108222575-1762455192681-gettyimages-2244850883-AFP_83BB78P.jpeg?v=1775067290&w=1920&h=1080"
+      "url": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
+      "datetime": 1796754787,
+      "summary": "A Manhattan condo tower whose residents reportedly include Citadel CEO Ken Griffin is expected to be the largest taxpayer under the city's new pied-\u00e0-terre tax.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108312660-1779901825216-gettyimages-1087690344-220_CENTRAL_PARK_SOUTH.jpeg?v=1779907100&w=1920&h=1080"
+    },
+    {
+      "headline": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
+      "datetime": 1796752604,
+      "summary": "AfD to lead Germany's first far-right state government since World War Two\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "Jim Cramer's advice on AMD shares \u2014 plus, J&J offers upbeat targets at investor day",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-advice-on-amd-plus-jjs-upbeat-targets-at-investor-day.html",
+      "datetime": 1796748877,
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108475788-1793209689654-gettyimages-2298419364-SKOREA_AMD.jpeg?v=1793209712&w=1920&h=1080"
+    },
+    {
+      "headline": "Bessent says Iran's economy is collapsing as more sanctions target oil transport - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
+      "datetime": 1796748527,
+      "summary": "Bessent says Iran's economy is collapsing as more sanctions target oil transport\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "Here are the Republicans emerging as potential 2028 presidential candidates - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONVR2MFBCYVBta3ZHQnBwQTBadlVtZDVrMUJwY0VEcm5PZklCZ1lZeW0xbm9pN09qWXlYV0FYMWNoNGh3bWN5akdla013dU1Kb01DaXQ1YU5nZ3RGZDNVUXl1T1QtVEt6ZURqN0ZuRUIybUpzRS1jclJyREVtaW5NQkdXdU5OZ1Z1dk5rc1Y2eTZhOGl4a2hQNFo2M3ZUcWdXTEE?oc=5",
+      "datetime": 1796747543,
+      "summary": "Here are the Republicans emerging as potential 2028 presidential candidates\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "Houthi drone injures four, disrupts operations at Saudi gas facility - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw?oc=5",
+      "datetime": 1796746429,
+      "summary": "Houthi drone injures four, disrupts operations at Saudi gas facility\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "Amazon testing four-legged delivery robots in Austin",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+      "datetime": 1796744706,
+      "summary": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566415-1796740725739-Amazon_RIVR_robot.jpg?v=1796740754&w=1920&h=1080"
+    },
+    {
+      "headline": "Syrians brave winter cold to celebrate two years since Assad's fall - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXVOdkVTVFBJU3NTUGJ6bkFIZmR2Q2t2ZjVzSHRhaFg4NGIyWEw2elpRamJRdUtYREZVdGR4NXJ3OTBBXzJEajhPTFNBc0RWaWc4NmVxV205bzdZRUtNNGtJdF9wR0JhYlJVaXVlc0QwR1NYckRpSTZNclBRQ05EcUlMVjNBX3dZSEVoZVNPYXV3QVJjcDF6VldINXk0SjhLaU9GZkhoQnl5R0NVcUxKQjk2RWlQSW1a?oc=5",
+      "datetime": 1796744503,
+      "summary": "Syrians brave winter cold to celebrate two years since Assad's fall\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
+      "datetime": 1796743552,
+      "summary": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     }
   ],
   "sentiment": {
-    "score": 39,
+    "score": 28,
     "label": "Fear"
   }
 }
