@@ -352,10 +352,10 @@
       "industry": "Electrical Equipment",
       "timing": "bmo",
       "eps_estimate": 4.0907,
-      "eps_actual": null,
+      "eps_actual": 4.96,
       "revenue_estimate": 11029594910,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 12546000000,
+      "revenue_beat": true,
       "market_cap": 24383575243.67379,
       "last_close": 237.56,
       "prev_close": 233.47,
@@ -367,6 +367,16 @@
       "week52_pos": 13.9,
       "pe_ratio": 23.5032,
       "revenue_streak": [
+        {
+          "period": "2027-03-31",
+          "eps_actual": 4.96,
+          "eps_estimate": 4.0907,
+          "surprise_pct": 21.2506,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 12546000000,
+          "rev_estimate": 11029594910
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 4.4,
@@ -387,28 +397,24 @@
           "eps_estimate": 2.5329,
           "surprise_pct": 6.2024,
           "beat": true
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 2.85,
-          "eps_estimate": 2.7267,
-          "surprise_pct": 4.5219,
-          "beat": true
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2027-03-31",
+          "eps_actual": 4.96,
+          "eps_estimate": 4.0907,
+          "surprise_pct": 21.2506,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 12546000000,
+          "rev_estimate": 11029594910
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 4.4,
           "eps_estimate": 4.109,
           "surprise_pct": 7.082,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 3.16,
-          "eps_estimate": 3.1303,
-          "surprise_pct": 0.9488,
           "beat": true
         }
       ],
@@ -1720,10 +1726,10 @@
       "industry": "Commercial Services & Supplies",
       "timing": "bmo",
       "eps_estimate": 1.2575,
-      "eps_actual": null,
+      "eps_actual": 1.34,
       "revenue_estimate": 2394401071,
-      "revenue_actual": null,
-      "revenue_beat": null,
+      "revenue_actual": 2427800000,
+      "revenue_beat": true,
       "market_cap": 3078438459.607459,
       "last_close": 52.52,
       "prev_close": 53.09,
@@ -1735,6 +1741,16 @@
       "week52_pos": 80.6,
       "pe_ratio": 18.5084,
       "revenue_streak": [
+        {
+          "period": "2026-12-31",
+          "eps_actual": 1.34,
+          "eps_estimate": 1.2575,
+          "surprise_pct": 6.5606,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 2427800000,
+          "rev_estimate": 2394401071
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 1.04,
@@ -1755,28 +1771,24 @@
           "eps_estimate": 0.8812,
           "surprise_pct": -5.8103,
           "beat": false
-        },
-        {
-          "period": "2025-12-31",
-          "eps_actual": 0.88,
-          "eps_estimate": 1.0971,
-          "surprise_pct": -19.7885,
-          "beat": false
         }
       ],
       "prev_quarters": [
+        {
+          "period": "2026-12-31",
+          "eps_actual": 1.34,
+          "eps_estimate": 1.2575,
+          "surprise_pct": 6.5606,
+          "beat": true,
+          "rev_beat": true,
+          "rev_actual": 2427800000,
+          "rev_estimate": 2394401071
+        },
         {
           "period": "2026-09-30",
           "eps_actual": 1.04,
           "eps_estimate": 1.0244,
           "surprise_pct": 1.5228,
-          "beat": true
-        },
-        {
-          "period": "2026-06-30",
-          "eps_actual": 0.9,
-          "eps_estimate": 0.883,
-          "surprise_pct": 1.9253,
           "beat": true
         }
       ],
@@ -2395,6 +2407,345 @@
           "l": 1.285,
           "t": 1797300000000,
           "n": 3346
+        }
+      ]
+    },
+    {
+      "symbol": "TOUR",
+      "name": "Tuniu Corp",
+      "industry": "Hotels, Restaurants & Leisure",
+      "timing": "bmo",
+      "eps_estimate": null,
+      "eps_actual": 1.208196,
+      "revenue_estimate": null,
+      "revenue_actual": 211635666,
+      "revenue_beat": null,
+      "market_cap": 39246022.0,
+      "last_close": 3.84,
+      "prev_close": 3.82,
+      "gap_pct": 0.52,
+      "volume": 11811.1931,
+      "rvol": 1.07,
+      "week52_high": 8.22,
+      "week52_low": 3.325,
+      "week52_pos": 10.5,
+      "pe_ratio": 11.4725,
+      "revenue_streak": [
+        {
+          "period": "2026-09-30",
+          "eps_actual": 1.208196,
+          "eps_estimate": null,
+          "surprise_pct": null,
+          "beat": null
+        },
+        {
+          "period": "2026-03-31",
+          "eps_actual": 0.270668,
+          "eps_estimate": null,
+          "surprise_pct": null,
+          "beat": null
+        },
+        {
+          "period": "2025-12-31",
+          "eps_actual": 0,
+          "eps_estimate": null,
+          "surprise_pct": null,
+          "beat": null
+        },
+        {
+          "period": "2025-09-30",
+          "eps_actual": 0.212079,
+          "eps_estimate": null,
+          "surprise_pct": null,
+          "beat": null
+        }
+      ],
+      "prev_quarters": [
+        {
+          "period": "2026-09-30",
+          "eps_actual": 1.208196,
+          "eps_estimate": null,
+          "surprise_pct": null,
+          "beat": null
+        },
+        {
+          "period": "2026-03-31",
+          "eps_actual": 0.270668,
+          "eps_estimate": null,
+          "surprise_pct": null,
+          "beat": null
+        }
+      ],
+      "bars": [
+        {
+          "v": 3116,
+          "vw": 4.6863,
+          "o": 4.7,
+          "c": 4.688206,
+          "h": 4.7,
+          "l": 4.67,
+          "t": 1793941200000,
+          "n": 61
+        },
+        {
+          "v": 4965.706974,
+          "vw": 4.7479,
+          "o": 4.705,
+          "c": 4.8,
+          "h": 4.8,
+          "l": 4.68,
+          "t": 1794200400000,
+          "n": 112
+        },
+        {
+          "v": 1609,
+          "vw": 4.7575,
+          "o": 4.81,
+          "c": 4.7301,
+          "h": 4.81,
+          "l": 4.73,
+          "t": 1794286800000,
+          "n": 31
+        },
+        {
+          "v": 3423.097099,
+          "vw": 4.7423,
+          "o": 4.73,
+          "c": 4.72,
+          "h": 4.775,
+          "l": 4.71,
+          "t": 1794373200000,
+          "n": 100
+        },
+        {
+          "v": 5840.714351,
+          "vw": 4.6772,
+          "o": 4.67,
+          "c": 4.69,
+          "h": 4.69,
+          "l": 4.67,
+          "t": 1794459600000,
+          "n": 87
+        },
+        {
+          "v": 2840.9804,
+          "vw": 4.6643,
+          "o": 4.66,
+          "c": 4.7,
+          "h": 4.7,
+          "l": 4.66,
+          "t": 1794546000000,
+          "n": 57
+        },
+        {
+          "v": 14948.577388,
+          "vw": 4.6263,
+          "o": 4.6642,
+          "c": 4.59,
+          "h": 4.6642,
+          "l": 4.58,
+          "t": 1794805200000,
+          "n": 86
+        },
+        {
+          "v": 13819.760745,
+          "vw": 4.495,
+          "o": 4.59,
+          "c": 4.44,
+          "h": 4.6004,
+          "l": 4.36,
+          "t": 1794891600000,
+          "n": 134
+        },
+        {
+          "v": 6329.985595,
+          "vw": 4.4208,
+          "o": 4.465,
+          "c": 4.44,
+          "h": 4.465,
+          "l": 4.39,
+          "t": 1794978000000,
+          "n": 102
+        },
+        {
+          "v": 9622.1931,
+          "vw": 4.3997,
+          "o": 4.44,
+          "c": 4.44,
+          "h": 4.444718,
+          "l": 4.38,
+          "t": 1795064400000,
+          "n": 257
+        },
+        {
+          "v": 100874.1931,
+          "vw": 3.7228,
+          "o": 4.2701,
+          "c": 3.47,
+          "h": 4.2701,
+          "l": 3.325,
+          "t": 1795150800000,
+          "n": 402
+        },
+        {
+          "v": 9948.56975,
+          "vw": 3.652,
+          "o": 3.6,
+          "c": 3.74,
+          "h": 3.79,
+          "l": 3.6,
+          "t": 1795410000000,
+          "n": 141
+        },
+        {
+          "v": 6074.1931,
+          "vw": 3.7111,
+          "o": 3.69,
+          "c": 3.68,
+          "h": 3.76,
+          "l": 3.67,
+          "t": 1795496400000,
+          "n": 172
+        },
+        {
+          "v": 3636.1931,
+          "vw": 3.7108,
+          "o": 3.695,
+          "c": 3.72,
+          "h": 3.78,
+          "l": 3.68,
+          "t": 1795582800000,
+          "n": 93
+        },
+        {
+          "v": 1500,
+          "vw": 3.705,
+          "o": 3.75,
+          "c": 3.75,
+          "h": 3.75,
+          "l": 3.71,
+          "t": 1795755600000,
+          "n": 59
+        },
+        {
+          "v": 6209.910025,
+          "vw": 3.6958,
+          "o": 3.69,
+          "c": 3.75,
+          "h": 3.75,
+          "l": 3.62,
+          "t": 1796014800000,
+          "n": 97
+        },
+        {
+          "v": 7308.932684,
+          "vw": 3.7867,
+          "o": 3.84,
+          "c": 3.76,
+          "h": 3.84,
+          "l": 3.7078,
+          "t": 1796101200000,
+          "n": 74
+        },
+        {
+          "v": 1254.989848,
+          "vw": 3.7544,
+          "o": 3.715,
+          "c": 3.7,
+          "h": 3.8,
+          "l": 3.7,
+          "t": 1796187600000,
+          "n": 53
+        },
+        {
+          "v": 5882.5931,
+          "vw": 3.7395,
+          "o": 3.68,
+          "c": 3.75,
+          "h": 3.75,
+          "l": 3.68,
+          "t": 1796274000000,
+          "n": 172
+        },
+        {
+          "v": 10067.1931,
+          "vw": 3.8475,
+          "o": 3.76,
+          "c": 3.88,
+          "h": 3.89,
+          "l": 3.76,
+          "t": 1796360400000,
+          "n": 182
+        },
+        {
+          "v": 1117.1931,
+          "vw": 3.7702,
+          "o": 3.75,
+          "c": 3.75,
+          "h": 3.75,
+          "l": 3.75,
+          "t": 1796608800000,
+          "n": 53
+        },
+        {
+          "v": 2138.919313,
+          "vw": 3.7465,
+          "o": 3.73,
+          "c": 3.74,
+          "h": 3.75,
+          "l": 3.73,
+          "t": 1796695200000,
+          "n": 79
+        },
+        {
+          "v": 1786.558061,
+          "vw": 3.7912,
+          "o": 3.7101,
+          "c": 3.74,
+          "h": 3.8145,
+          "l": 3.7101,
+          "t": 1796781600000,
+          "n": 75
+        },
+        {
+          "v": 4946.1931,
+          "vw": 3.7872,
+          "o": 3.79,
+          "c": 3.78,
+          "h": 3.79,
+          "l": 3.76,
+          "t": 1796868000000,
+          "n": 74
+        },
+        {
+          "v": 2174.1931,
+          "vw": 3.7827,
+          "o": 3.7366,
+          "c": 3.78,
+          "h": 3.8,
+          "l": 3.7366,
+          "t": 1796954400000,
+          "n": 56
+        },
+        {
+          "v": 11222.1931,
+          "vw": 3.7804,
+          "o": 3.7149,
+          "c": 3.82,
+          "h": 3.87,
+          "l": 3.7,
+          "t": 1797213600000,
+          "n": 167
+        },
+        {
+          "v": 11811.1931,
+          "vw": 3.8313,
+          "o": 3.74,
+          "c": 3.84,
+          "h": 3.9,
+          "l": 3.74,
+          "t": 1797300000000,
+          "n": 193
         }
       ]
     },
@@ -8752,100 +9103,100 @@
   },
   "news": [
     {
-      "headline": "Australia's Origin Energy probes second cybersecurity incident in a week - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSlBnSDNfUDJqVkt6OS1POW1KekZxdU1GdWw1SGdzMFN2VWxLa05zUzNqcnhvMlYwbDdVeXFkODZ4c05GS0NSVWlWYnhMUUFjWkNWLVR3R3BVbFdFWm5FcGtMRjVYOGVJZEJxZU1OdG9PeHVibkxYYVQ1aDgxNF9zbExfelRMemRpSV9PRjNDZnhIX3lNRk0zUWRlZ0s0aDgtdDdBNzBFTnozc2FXQ2RHYk0tTGFwLWMxY3c?oc=5",
-      "datetime": 1797380263,
-      "summary": "Australia's Origin Energy probes second cybersecurity incident in a week\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "World leaders chart own course, expose rifts with Trump at G20 - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-      "datetime": 1797379533,
-      "summary": "World leaders chart own course, expose rifts with Trump at G20\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
+      "headline": "We're buying more of this high-quality stock as its sell-off continues",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
-      "datetime": 1797377407,
-      "summary": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108259666-1769793014617-gettyimages-2258480321-NICCOL_INTERVIEW.jpeg?v=1769793046&w=1920&h=1080"
+      "url": "https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html",
+      "datetime": 1797443933,
+      "summary": "In effect, we're getting that quarter's good news for free with today's purchase.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108571093-1797356418611-gettyimages-2309277510-US_STOCKS.jpeg?v=1797356555&w=1920&h=1080"
     },
     {
-      "headline": "What the Uncle Nearest case teaches founders about telling investors the truth",
+      "headline": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5",
+      "datetime": 1797442271,
+      "summary": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "Defuse a tense work conversation in just 5 words, says expert: It makes people \u2018less defensive\u2019",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
-      "datetime": 1797375919,
-      "summary": "Mandi Woodruff-Santos writes about leading with honesty and the challenges facing Black female founders in the wake of the Uncle Nearest case.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108571220-1797364333819-261214_BLACK_FEMALE_FOUNDERS_1.png?v=1797364526&w=1920&h=1080"
+      "url": "https://www.cnbc.com/make-it/2026/12/16/phrase-tense-conversations-at-work.html",
+      "datetime": 1797440701,
+      "summary": "Successful communicators approach conflict by putting themselves and the other person on the same side of the table against the problem, says Melody Wilding.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108570412-1797276987595-gettyimages-2309573988-dsc03489.jpeg?v=1797277178&w=1920&h=1080"
     },
     {
-      "headline": "Prospects for US defense bill in doubt after it fails to advance in House - Reuters",
+      "headline": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTdmS3NCQW9qMDZXRkxDTnJYWm81TXAxdzg0M0RaNW9JLXVjRWpfNk1EeWxSQ0ZQT0t2eEZuVXF1RVQ4WDQzNVZRM0hyeFNUREs1aEVKQ012QlA5YmYzTUF2ZWRyYUw4c1FJZFBVbktZcTlLa3V0M2N4V21TbWc4ZjRpWUdHRXRtSEpfNVh1bENManJ0OVBTcHZlQXcwOG9DWF9WZFZJajY?oc=5",
-      "datetime": 1797374128,
-      "summary": "Prospects for US defense bill in doubt after it fails to advance in House\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc?oc=5",
+      "datetime": 1797440417,
+      "summary": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "COMMENTARY: Trading Day: S&P 500 posts lowest close since April - Reuters",
+      "headline": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX09PUVhLMVZhUjgtdk1ldDdFSVQ4cU9BMU9PbVFtcjJaQjVIT1JWaHNPNUZuLWlSRlhSSUpJR0ZtSkdFSHVwMmltUEhKc250b0tOTFdmMmpmN05VdEpmNlpXZWFuSF9XLWUtU3hGanhRY2lHVWUwN21zbUVxTFlKMHdoYnJmMnpuUjh1Y08xY25jS3RJLU9EMUxxZmd4dnhRUV9fQUVn?oc=5",
-      "datetime": 1797373253,
-      "summary": "COMMENTARY: Trading Day: S&P 500 posts lowest close since April\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5",
+      "datetime": 1797439161,
+      "summary": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "Iraq PM escalates crackdown on powerful Iran-backed militia - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT0ktSE5vWEtJNFFxN1dwTUFpZXVPLXZBMkkwRnQ3YzBGeTNOQ2tLLVMyeENONms0YUlBSVNyTnpjUWNZWG5XSWRrZG44MGVjUi1tZ2xITUxBd2ZPaC1TbVpmbE9wRWxvRjdXbFdybEZqWlVDNVFPZEZiTE9HQWNGMWJwSC1DM2NDX1lrbGFaTE8wRGd0RmpPLVJPV0VxSFJOd054NUdzU1VpNUpyaTJCcmg1VlB5NkY3NGg0?oc=5",
-      "datetime": 1797372806,
-      "summary": "Iraq PM escalates crackdown on powerful Iran-backed militia\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "Saudi Arabia says it will host G20 in 2030 - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUJJNDRKYVpicVRGaGJZUi1JbFlvRngzajJJYk5ZZzFDU0pVeFZ2MVhxdmdHLUNsdlNuekxkS3VGOWZSQ0tNM29zR2wyOVJfdURYamxKeGEzcFBreUpQRmNWM255QlZibXNLWVZJdlBYc1o4azlyZXZBeHZ2ZENwR1lWLVIyYzRWNnFaTXhuN09zaUtrUGhYMQ?oc=5",
-      "datetime": 1797372353,
-      "summary": "Saudi Arabia says it will host G20 in 2030\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
+      "headline": "Jim Cramer's key to this oversold market and the chip stock 'you want to own'",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-      "datetime": 1797369819,
-      "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
-      "image": "https://image.cnbcfm.com/api/v1/image/107380673-1709241157276-gettyimages-1240215939-illustration.jpeg?v=1747234212&w=1920&h=1080"
+      "url": "https://www.cnbc.com/investingclub/2026/12/16/cramers-key-to-oversold-market-and-the-chip-stock-you-want-to-own.html",
+      "datetime": 1797438465,
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "image": "https://image.cnbcfm.com/api/v1/image/107200472-1677528554272-NUP_200782_00307.jpg?v=1785428018&w=1920&h=1080"
     },
     {
-      "headline": "Driverless taxi begins service in Seoul as South Korea chases US, China - Reuters",
+      "headline": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+      "datetime": 1797437133,
+      "summary": "Cox Automotive forecasts 16.2 million U.S. new-vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108287670-1775515626092-NYIAS_04022026_DeVries-238.jpg?v=1775515991&w=1920&h=1080"
+    },
+    {
+      "headline": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
+      "datetime": 1797437035,
+      "summary": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
+      "image": "https://image.cnbcfm.com/api/v1/image/107309566-1696077660700-gettyimages-1697874426-AA_30092023_1360176.jpeg?v=1753733720&w=1920&h=1080"
+    },
+    {
+      "headline": "Saudi wealth fund PIF combines EA, Savvy to create video game giant - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYlFlRjlBeUZSMktxWXFzMlFwSG56b0hXYlVCY0JEQjk5M1g1bTFXSGVfTTBQOWg4Vk9xdjJ1NGkyQjJQUTNNektXMXRCZWZvRndZUV81Wk1zRlZQRHNnWHFyQ2l4a0tQSDcyRjlBNThGSXNBby1TU1E0MU5LNlNUQjQ2N2hXWWpKRmt5MjYzNmpaaDItWU5Kd0VkUEpYUVlsaVMyRmtIMzlfOHZodW93Rk9iSzRwcmNlUnA0?oc=5",
-      "datetime": 1797368484,
-      "summary": "Driverless taxi begins service in Seoul as South Korea chases US, China\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSURiUTh2d1JmQUNnZnVwaEstUGV5dDRtVEM1UGlJeDRZd3Y1N09MdHEyUFRXUTZmT1hIS3JaMDlBLUtkV1o1QmFLMVcxSE10OWp4ZWdDajFzX0lkaUItWUt3azJSTWlqV3F3ME92VGIxSUxCR284bm05dzlGSkJmM2tXRzhRTXliYzJiYmhMMFFfRFV6MTBSa3FfakxKODhKenpXRHJ0cF80QzlBd2dWbjZpVnFIV2dU?oc=5",
+      "datetime": 1797435191,
+      "summary": "Saudi wealth fund PIF combines EA, Savvy to create video game giant\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
-      "datetime": 1797366463,
-      "summary": "Oil prices fall to four-month low as demand worries outweigh shipping threats\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      "headline": "WNBA MVP A'ja Wilson says the league needs a \u2018player-first\u2019 commissioner",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/wnba-mvp-aja-wilson-says-league-needs-a-player-first-commissioner.html",
+      "datetime": 1797434880,
+      "summary": "The WNBA is searching for a new commissioner. Five-time MVP A'ja Wilson has some ideas.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108571190-1797362398118-gettyimages-2154897490-40_05312024_aces_dream_hagy_0718.jpeg?v=1797362467&w=1920&h=1080"
     },
     {
-      "headline": "Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWtvM1NaVms5enFuYTBSVGJ3NThSTk9vY24zWEhZcU9tbnkwVmRHMjZaSmo1OVRlaVlvVk9JWmZXQVdlVmxSUWVMMXpaSnV0dkt5eUpteEE4V3RFakRrQ0xlSElrRjBVUTl1M1A5NGx3M0owYmlUdVZEM2RNZThoYUFlaG80VjlKM1NWOWJnN2QyeTN2ZkpnQVZyRmVKMGdvX09vU2FLbjZTLTEzUWR6TGlTX0Fwdk5zZnJlZXp1Q2xVN21NR1M4OFJPTGJsNDA?oc=5",
-      "datetime": 1797365691,
-      "summary": "Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      "headline": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+      "datetime": 1797434425,
+      "summary": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108363357-1789509149622-Taylor_Campus_Front1_July_2026.jpg?v=1789511684&w=1920&h=1080"
+    },
+    {
+      "headline": "Apple announces $8.5 billion deal with Micron for memory",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "datetime": 1797431306,
+      "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108451421-1792757451412-gettyimages-2301040183-INDIA_IPHONE_DUO.jpeg?v=1792757479&w=1920&h=1080"
     }
   ],
   "sentiment": {
