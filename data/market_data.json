@@ -3355,18 +3355,18 @@
           "n": 10152
         },
         {
-          "v": 5320791.006929,
+          "v": 5320790.466146,
           "vw": 14.4238,
           "o": 14.47,
           "c": 14.32,
           "h": 14.58,
           "l": 14.3,
           "t": 1797300000000,
-          "n": 13745
+          "n": 13744
         }
       ],
       "last_close": 14.32,
-      "volume": 5320791.006929,
+      "volume": 5320790.466146,
       "rvol": 1.3,
       "day_perf": -0.76,
       "week_perf": -2.92,
@@ -4303,18 +4303,18 @@
           "n": 5049
         },
         {
-          "v": 1687752.536643,
+          "v": 1687752.340261,
           "vw": 36.9923,
           "o": 37.15,
           "c": 36.6,
           "h": 37.57,
           "l": 36.555,
           "t": 1797300000000,
-          "n": 12639
+          "n": 12638
         }
       ],
       "last_close": 36.6,
-      "volume": 1687752.536643,
+      "volume": 1687752.340261,
       "rvol": 1.38,
       "day_perf": -0.84,
       "week_perf": -3.07,
@@ -4935,18 +4935,18 @@
           "n": 17381
         },
         {
-          "v": 1939645.564752,
+          "v": 1939644.445114,
           "vw": 71.7578,
           "o": 72.84,
           "c": 71.21,
           "h": 73,
           "l": 71.145,
           "t": 1797300000000,
-          "n": 17215
+          "n": 17213
         }
       ],
       "last_close": 71.21,
-      "volume": 1939645.564752,
+      "volume": 1939644.445114,
       "rvol": 0.99,
       "day_perf": -2.12,
       "week_perf": -3.77,
@@ -5567,18 +5567,18 @@
           "n": 81551
         },
         {
-          "v": 17541215.455662,
-          "vw": 88.3805,
+          "v": 17390609.760866,
+          "vw": 88.3836,
           "o": 89.12,
           "c": 87.9,
           "h": 89.37,
           "l": 87.86,
           "t": 1797300000000,
-          "n": 79193
+          "n": 79190
         }
       ],
       "last_close": 87.9,
-      "volume": 17541215.455662,
+      "volume": 17390609.760866,
       "rvol": 0.9,
       "day_perf": -1.29,
       "week_perf": -3.82,
@@ -5883,18 +5883,18 @@
           "n": 2161
         },
         {
-          "v": 184200.110773,
+          "v": 184199.730161,
           "vw": 54.137,
           "o": 54.1,
           "c": 53.89,
           "h": 54.585,
           "l": 53.795,
           "t": 1797300000000,
-          "n": 2127
+          "n": 2126
         }
       ],
       "last_close": 53.89,
-      "volume": 184200.110773,
+      "volume": 184199.730161,
       "rvol": 0.95,
       "day_perf": -0.28,
       "week_perf": -2.44,
@@ -6199,18 +6199,18 @@
           "n": 2078
         },
         {
-          "v": 117677.081367,
+          "v": 117676.058746,
           "vw": 100.6056,
           "o": 100.95,
           "c": 99.47,
           "h": 101.92,
           "l": 99.47,
           "t": 1797300000000,
-          "n": 2144
+          "n": 2142
         }
       ],
       "last_close": 99.47,
-      "volume": 117677.081367,
+      "volume": 117676.058746,
       "rvol": 0.67,
       "day_perf": -0.53,
       "week_perf": -1.94,
@@ -6515,18 +6515,18 @@
           "n": 122127
         },
         {
-          "v": 14724058.331904,
+          "v": 14724057.513371,
           "vw": 176.5806,
           "o": 179.09,
           "c": 175.89,
           "h": 179.14,
           "l": 175.75,
           "t": 1797300000000,
-          "n": 136912
+          "n": 136910
         }
       ],
       "last_close": 175.89,
-      "volume": 14724058.331904,
+      "volume": 14724057.513371,
       "rvol": 1.18,
       "day_perf": -1.41,
       "week_perf": -4.31,
@@ -6831,18 +6831,18 @@
           "n": 45338
         },
         {
-          "v": 25675325.057123,
+          "v": 25675324.421638,
           "vw": 30.3498,
           "o": 30.55,
           "c": 30.26,
           "h": 30.56,
           "l": 30.25,
           "t": 1797300000000,
-          "n": 38272
+          "n": 38271
         }
       ],
       "last_close": 30.26,
-      "volume": 25675325.057123,
+      "volume": 25675324.421638,
       "rvol": 1.12,
       "day_perf": -2.58,
       "week_perf": -3.32,
@@ -7147,18 +7147,18 @@
           "n": 1810
         },
         {
-          "v": 208210.119894,
+          "v": 208208.75541,
           "vw": 39.433,
           "o": 39.26,
           "c": 39.13,
           "h": 39.88,
           "l": 39.1,
           "t": 1797300000000,
-          "n": 2197
+          "n": 2195
         }
       ],
       "last_close": 39.13,
-      "volume": 208210.119894,
+      "volume": 208208.75541,
       "rvol": 0.99,
       "day_perf": -0.1,
       "week_perf": -1.95,
@@ -7463,18 +7463,18 @@
           "n": 20884
         },
         {
-          "v": 2461109.858318,
+          "v": 2461108.156029,
           "vw": 216.3203,
           "o": 218.82,
           "c": 215.01,
           "h": 218.9,
           "l": 214.97,
           "t": 1797300000000,
-          "n": 27066
+          "n": 27064
         }
       ],
       "last_close": 215.01,
-      "volume": 2461109.858318,
+      "volume": 2461108.156029,
       "rvol": 1.17,
       "day_perf": -1.11,
       "week_perf": -4.58,
@@ -8095,18 +8095,18 @@
           "n": 114031
         },
         {
-          "v": 12019898.354331,
+          "v": 12019848.232154,
           "vw": 153.3174,
           "o": 154.38,
           "c": 152,
           "h": 155.21,
           "l": 151.94,
           "t": 1797300000000,
-          "n": 127000
+          "n": 126998
         }
       ],
       "last_close": 152,
-      "volume": 12019898.354331,
+      "volume": 12019848.232154,
       "rvol": 0.77,
       "day_perf": -0.78,
       "week_perf": -5.51,
@@ -8411,18 +8411,18 @@
           "n": 24233
         },
         {
-          "v": 3252544.294432,
+          "v": 3252542.722882,
           "vw": 28.7075,
           "o": 28.57,
           "c": 28.61,
           "h": 29.09,
           "l": 28.48,
           "t": 1797300000000,
-          "n": 22502
+          "n": 22500
         }
       ],
       "last_close": 28.61,
-      "volume": 3252544.294432,
+      "volume": 3252542.722882,
       "rvol": 0.67,
       "day_perf": -0.38,
       "week_perf": -4.86,
@@ -8727,18 +8727,18 @@
           "n": 82061
         },
         {
-          "v": 10156094.135335,
+          "v": 10156093.489002,
           "vw": 97.0324,
           "o": 97.02,
           "c": 96.6,
           "h": 97.93,
           "l": 95.63,
           "t": 1797300000000,
-          "n": 76317
+          "n": 76315
         }
       ],
       "last_close": 96.6,
-      "volume": 10156094.135335,
+      "volume": 10156093.489002,
       "rvol": 1.07,
       "day_perf": 0.62,
       "week_perf": -4.57,
@@ -8751,6 +8751,14 @@
     }
   },
   "news": [
+    {
+      "headline": "Australia's Origin Energy probes second cybersecurity incident in a week - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSlBnSDNfUDJqVkt6OS1POW1KekZxdU1GdWw1SGdzMFN2VWxLa05zUzNqcnhvMlYwbDdVeXFkODZ4c05GS0NSVWlWYnhMUUFjWkNWLVR3R3BVbFdFWm5FcGtMRjVYOGVJZEJxZU1OdG9PeHVibkxYYVQ1aDgxNF9zbExfelRMemRpSV9PRjNDZnhIX3lNRk0zUWRlZ0s0aDgtdDdBNzBFTnozc2FXQ2RHYk0tTGFwLWMxY3c?oc=5",
+      "datetime": 1797380263,
+      "summary": "Australia's Origin Energy probes second cybersecurity incident in a week\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
     {
       "headline": "World leaders chart own course, expose rifts with Trump at G20 - Reuters",
       "source": "Reuters",
@@ -8776,6 +8784,14 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108571220-1797364333819-261214_BLACK_FEMALE_FOUNDERS_1.png?v=1797364526&w=1920&h=1080"
     },
     {
+      "headline": "Prospects for US defense bill in doubt after it fails to advance in House - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTdmS3NCQW9qMDZXRkxDTnJYWm81TXAxdzg0M0RaNW9JLXVjRWpfNk1EeWxSQ0ZQT0t2eEZuVXF1RVQ4WDQzNVZRM0hyeFNUREs1aEVKQ012QlA5YmYzTUF2ZWRyYUw4c1FJZFBVbktZcTlLa3V0M2N4V21TbWc4ZjRpWUdHRXRtSEpfNVh1bENManJ0OVBTcHZlQXcwOG9DWF9WZFZJajY?oc=5",
+      "datetime": 1797374128,
+      "summary": "Prospects for US defense bill in doubt after it fails to advance in House\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
       "headline": "COMMENTARY: Trading Day: S&P 500 posts lowest close since April - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX09PUVhLMVZhUjgtdk1ldDdFSVQ4cU9BMU9PbVFtcjJaQjVIT1JWaHNPNUZuLWlSRlhSSUpJR0ZtSkdFSHVwMmltUEhKc250b0tOTFdmMmpmN05VdEpmNlpXZWFuSF9XLWUtU3hGanhRY2lHVWUwN21zbUVxTFlKMHdoYnJmMnpuUjh1Y08xY25jS3RJLU9EMUxxZmd4dnhRUV9fQUVn?oc=5",
@@ -8789,6 +8805,14 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT0ktSE5vWEtJNFFxN1dwTUFpZXVPLXZBMkkwRnQ3YzBGeTNOQ2tLLVMyeENONms0YUlBSVNyTnpjUWNZWG5XSWRrZG44MGVjUi1tZ2xITUxBd2ZPaC1TbVpmbE9wRWxvRjdXbFdybEZqWlVDNVFPZEZiTE9HQWNGMWJwSC1DM2NDX1lrbGFaTE8wRGd0RmpPLVJPV0VxSFJOd054NUdzU1VpNUpyaTJCcmg1VlB5NkY3NGg0?oc=5",
       "datetime": 1797372806,
       "summary": "Iraq PM escalates crackdown on powerful Iran-backed militia\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "Saudi Arabia says it will host G20 in 2030 - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUJJNDRKYVpicVRGaGJZUi1JbFlvRngzajJJYk5ZZzFDU0pVeFZ2MVhxdmdHLUNsdlNuekxkS3VGOWZSQ0tNM29zR2wyOVJfdURYamxKeGEzcFBreUpQRmNWM255QlZibXNLWVZJdlBYc1o4azlyZXZBeHZ2ZENwR1lWLVIyYzRWNnFaTXhuN09zaUtrUGhYMQ?oc=5",
+      "datetime": 1797372353,
+      "summary": "Saudi Arabia says it will host G20 in 2030\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
@@ -8822,30 +8846,6 @@
       "datetime": 1797365691,
       "summary": "Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "How falling oil prices can take pressure off the Fed and help stocks",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
-      "datetime": 1797364558,
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108421354-1792180537305-gettyimages-2300550189-_24a0706_rjfjbbgj.jpeg?v=1794275799&w=1920&h=1080"
-    },
-    {
-      "headline": "France's EDF approves \u20ac1 billion investment in new nuclear forge - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEZfSHNZTEZLaXkxSnNrbXNxdkFzNnZwVUVLc1BXbGtrZ21JUFAxRVMzZmhCclhmNHlXNmRoYUxJZVAxYjFwNjVBbGdSWDJzc29oa1BRWGpVMVItZmtDQ1RXWGxiUFU4Q29rMHpFOW1GOU16LUoyOVFSSEw1TUpOTWhiM1k4YnQ4ckUteDdNNDBlMWhxd1d5OFFodlFNc3FjS3ZnNzdMVDBCZkhjMnB0NA?oc=5",
-      "datetime": 1797362806,
-      "summary": "France's EDF approves \u20ac1 billion investment in new nuclear forge\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "People from all walks of life are using AI more than ever before, CNBC survey finds",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
-      "datetime": 1797362507,
-      "summary": "Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds",
-      "image": "https://image.cnbcfm.com/api/v1/image/108366171-17900842402026-09-22t100031z_640030611_rc2gx1aa1t14_rtrmadp_0_usa-bonds-ai.jpeg?v=1797362094&w=1920&h=1080"
     }
   ],
   "sentiment": {
