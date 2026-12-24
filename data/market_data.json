@@ -1,89 +1,10 @@
 {
-  "last_updated": "2026-12-23",
-  "earnings": [
-    {
-      "symbol": "MLEC",
-      "name": "Moolec Science SA",
-      "industry": "Food Products",
-      "timing": "bmo",
-      "eps_estimate": null,
-      "eps_actual": null,
-      "revenue_estimate": null,
-      "revenue_actual": null,
-      "revenue_beat": null,
-      "market_cap": 620000.0,
-      "last_close": null,
-      "prev_close": null,
-      "gap_pct": null,
-      "volume": null,
-      "rvol": null,
-      "week52_high": 23.22,
-      "week52_low": 0.8,
-      "week52_pos": null,
-      "pe_ratio": null,
-      "revenue_streak": [
-        {
-          "period": "2024-12-31",
-          "eps_actual": -9,
-          "eps_estimate": -9.18,
-          "surprise_pct": 1.9608,
-          "beat": true
-        },
-        {
-          "period": "2024-09-30",
-          "eps_actual": -7.5,
-          "eps_estimate": -10.71,
-          "surprise_pct": 29.972,
-          "beat": true
-        },
-        {
-          "period": "2024-06-30",
-          "eps_actual": -10.5,
-          "eps_estimate": -9.18,
-          "surprise_pct": -14.3791,
-          "beat": false
-        },
-        {
-          "period": "2024-03-31",
-          "eps_actual": -6,
-          "eps_estimate": -10.71,
-          "surprise_pct": 43.9776,
-          "beat": true
-        }
-      ],
-      "prev_quarters": [
-        {
-          "period": "2024-12-31",
-          "eps_actual": -9,
-          "eps_estimate": -9.18,
-          "surprise_pct": 1.9608,
-          "beat": true
-        },
-        {
-          "period": "2024-09-30",
-          "eps_actual": -7.5,
-          "eps_estimate": -10.71,
-          "surprise_pct": 29.972,
-          "beat": true
-        }
-      ],
-      "bars": []
-    }
-  ],
+  "last_updated": "2026-12-24",
+  "earnings": [],
   "etfs": {
     "XTL": {
       "name": "SPDR S&P Telecom ETF",
       "bars": [
-        {
-          "v": 32668.169017,
-          "vw": 184.2657,
-          "o": 182.74,
-          "c": 184.43,
-          "h": 185.78,
-          "l": 182.41,
-          "t": 1794286800000,
-          "n": 762
-        },
         {
           "v": 43702.525876,
           "vw": 189.2245,
@@ -373,33 +294,33 @@
           "l": 196.79,
           "t": 1797904800000,
           "n": 1277
+        },
+        {
+          "v": 35836.911681,
+          "vw": 200.2827,
+          "o": 200.29,
+          "c": 200.37,
+          "h": 202.07,
+          "l": 199.65,
+          "t": 1797991200000,
+          "n": 1330
         }
       ],
-      "last_close": 200.27,
-      "volume": 35716.902138,
-      "rvol": 0.99,
-      "day_perf": -1.44,
-      "week_perf": 7.07,
-      "month_perf": 20.58,
-      "year_perf": 36.43,
+      "last_close": 200.37,
+      "volume": 35836.911681,
+      "rvol": 1.0,
+      "day_perf": 0.05,
+      "week_perf": 2.61,
+      "month_perf": 15.14,
+      "year_perf": 31.34,
       "week52_high": 247.62,
-      "week52_low": 145.76,
-      "week52_pos": 53.5,
-      "pct_vs_52h": -19.12
+      "week52_low": 148.17,
+      "week52_pos": 52.5,
+      "pct_vs_52h": -19.08
     },
     "ICLN": {
       "name": "iShares Clean Energy ETF",
       "bars": [
-        {
-          "v": 5097997.089797,
-          "vw": 16.1501,
-          "o": 16.385,
-          "c": 16.14,
-          "h": 16.42,
-          "l": 16.05,
-          "t": 1794286800000,
-          "n": 17994
-        },
         {
           "v": 4771981.868751,
           "vw": 16.2938,
@@ -689,33 +610,33 @@
           "l": 14.73,
           "t": 1797904800000,
           "n": 7908
+        },
+        {
+          "v": 3593029.612924,
+          "vw": 14.7927,
+          "o": 14.77,
+          "c": 14.88,
+          "h": 14.89,
+          "l": 14.705,
+          "t": 1797991200000,
+          "n": 8238
         }
       ],
-      "last_close": 14.82,
-      "volume": 3356843.736452,
-      "rvol": 0.84,
-      "day_perf": -0.74,
-      "week_perf": 2.14,
-      "month_perf": 7.08,
-      "year_perf": -8.41,
+      "last_close": 14.88,
+      "volume": 3593029.612924,
+      "rvol": 0.92,
+      "day_perf": 0.4,
+      "week_perf": -0.27,
+      "month_perf": 4.57,
+      "year_perf": -9.49,
       "week52_high": 23.78,
       "week52_low": 13.7,
-      "week52_pos": 11.1,
-      "pct_vs_52h": -37.68
+      "week52_pos": 11.7,
+      "pct_vs_52h": -37.43
     },
     "MOO": {
       "name": "VanEck Agribusiness ETF",
       "bars": [
-        {
-          "v": 90573.701638,
-          "vw": 83.5666,
-          "o": 83.75,
-          "c": 83.75,
-          "h": 84.18,
-          "l": 82.94,
-          "t": 1794286800000,
-          "n": 1495
-        },
         {
           "v": 61068.803728,
           "vw": 83.6106,
@@ -1005,33 +926,33 @@
           "l": 77.47,
           "t": 1797904800000,
           "n": 830
+        },
+        {
+          "v": 57727.653235,
+          "vw": 77.8955,
+          "o": 77.74,
+          "c": 77.93,
+          "h": 78.08,
+          "l": 77.74,
+          "t": 1797991200000,
+          "n": 773
         }
       ],
-      "last_close": 77.6,
-      "volume": 64182.995928,
-      "rvol": 0.45,
-      "day_perf": 0.54,
-      "week_perf": 1.24,
-      "month_perf": -1.13,
-      "year_perf": 5.02,
+      "last_close": 77.93,
+      "volume": 57727.653235,
+      "rvol": 0.41,
+      "day_perf": 0.43,
+      "week_perf": 0.65,
+      "month_perf": -1.45,
+      "year_perf": 4.89,
       "week52_high": 89.3,
       "week52_low": 72.32,
-      "week52_pos": 31.1,
-      "pct_vs_52h": -13.1
+      "week52_pos": 33.0,
+      "pct_vs_52h": -12.73
     },
     "ERTH": {
       "name": "Invesco MSCI Sustainable Future ETF",
       "bars": [
-        {
-          "v": 1346.0413,
-          "vw": 41.7745,
-          "o": 41.99,
-          "c": 41.6226,
-          "h": 41.99,
-          "l": 41.56,
-          "t": 1794286800000,
-          "n": 77
-        },
         {
           "v": 2759.663082,
           "vw": 41.4967,
@@ -1321,33 +1242,33 @@
           "l": 38.0107,
           "t": 1797904800000,
           "n": 216
+        },
+        {
+          "v": 8996.73345,
+          "vw": 38.2562,
+          "o": 38.25,
+          "c": 38.3855,
+          "h": 38.3855,
+          "l": 38.08,
+          "t": 1797991200000,
+          "n": 151
         }
       ],
-      "last_close": 38.1057,
-      "volume": 6535.2763,
-      "rvol": 1.16,
-      "day_perf": -0.13,
-      "week_perf": 2.77,
-      "month_perf": 3.54,
-      "year_perf": -19.23,
+      "last_close": 38.3855,
+      "volume": 8996.73345,
+      "rvol": 1.58,
+      "day_perf": 0.73,
+      "week_perf": 1.46,
+      "month_perf": 0.39,
+      "year_perf": -19.45,
       "week52_high": 51.45,
       "week52_low": 36.39,
-      "week52_pos": 11.4,
-      "pct_vs_52h": -25.94
+      "week52_pos": 13.2,
+      "pct_vs_52h": -25.39
     },
     "TAN": {
       "name": "Invesco Solar ETF",
       "bars": [
-        {
-          "v": 1814642.792159,
-          "vw": 43.6944,
-          "o": 44.57,
-          "c": 43.51,
-          "h": 44.63,
-          "l": 43.19,
-          "t": 1794286800000,
-          "n": 14628
-        },
         {
           "v": 1211913.640814,
           "vw": 43.9164,
@@ -1637,33 +1558,33 @@
           "l": 37.875,
           "t": 1797904800000,
           "n": 11906
+        },
+        {
+          "v": 868562.682405,
+          "vw": 38.0119,
+          "o": 38.08,
+          "c": 38.22,
+          "h": 38.49,
+          "l": 37.57,
+          "t": 1797991200000,
+          "n": 4838
         }
       ],
-      "last_close": 38.13,
-      "volume": 1400987.590557,
-      "rvol": 1.41,
-      "day_perf": -1.45,
-      "week_perf": 2.89,
-      "month_perf": 12.25,
-      "year_perf": -21.1,
+      "last_close": 38.22,
+      "volume": 868562.682405,
+      "rvol": 0.88,
+      "day_perf": 0.24,
+      "week_perf": -0.8,
+      "month_perf": 8.03,
+      "year_perf": -21.98,
       "week52_high": 75.6,
       "week52_low": 33.15,
-      "week52_pos": 11.7,
-      "pct_vs_52h": -49.56
+      "week52_pos": 11.9,
+      "pct_vs_52h": -49.44
     },
     "IGF": {
       "name": "iShares Global Infrastructure ETF",
       "bars": [
-        {
-          "v": 674894.612682,
-          "vw": 66.4822,
-          "o": 66.29,
-          "c": 66.61,
-          "h": 66.685,
-          "l": 66.11,
-          "t": 1794286800000,
-          "n": 6894
-        },
         {
           "v": 402909.189185,
           "vw": 66.587,
@@ -1953,33 +1874,33 @@
           "l": 64.55,
           "t": 1797904800000,
           "n": 5961
+        },
+        {
+          "v": 546661.709395,
+          "vw": 65.0652,
+          "o": 64.99,
+          "c": 65.13,
+          "h": 65.18,
+          "l": 64.835,
+          "t": 1797991200000,
+          "n": 4716
         }
       ],
-      "last_close": 64.825,
-      "volume": 907149.166618,
-      "rvol": 0.91,
-      "day_perf": 0.71,
-      "week_perf": 3.52,
-      "month_perf": 0.99,
-      "year_perf": 6.5,
+      "last_close": 65.13,
+      "volume": 546661.709395,
+      "rvol": 0.56,
+      "day_perf": 0.47,
+      "week_perf": 2.65,
+      "month_perf": 0.57,
+      "year_perf": 7.17,
       "week52_high": 69.6,
       "week52_low": 60.69,
-      "week52_pos": 46.4,
-      "pct_vs_52h": -6.86
+      "week52_pos": 49.9,
+      "pct_vs_52h": -6.42
     },
     "ITA": {
       "name": "iShares U.S. Aerospace & Defense ETF",
       "bars": [
-        {
-          "v": 1634056.276571,
-          "vw": 72.1246,
-          "o": 71.01,
-          "c": 72.35,
-          "h": 72.61,
-          "l": 71.01,
-          "t": 1794286800000,
-          "n": 17252
-        },
         {
           "v": 1338941.317388,
           "vw": 73.0125,
@@ -2269,33 +2190,33 @@
           "l": 73.975,
           "t": 1797904800000,
           "n": 15490
+        },
+        {
+          "v": 1265084.635955,
+          "vw": 75.0231,
+          "o": 74.45,
+          "c": 75.31,
+          "h": 75.35,
+          "l": 74.45,
+          "t": 1797991200000,
+          "n": 13897
         }
       ],
-      "last_close": 74.33,
-      "volume": 1626408.423286,
-      "rvol": 0.87,
-      "day_perf": -0.46,
-      "week_perf": 6.0,
-      "month_perf": 12.33,
-      "year_perf": 7.08,
+      "last_close": 75.31,
+      "volume": 1265084.635955,
+      "rvol": 0.69,
+      "day_perf": 1.32,
+      "week_perf": 5.33,
+      "month_perf": 9.97,
+      "year_perf": 5.62,
       "week52_high": 85.53,
       "week52_low": 65.79,
-      "week52_pos": 43.3,
-      "pct_vs_52h": -13.1
+      "week52_pos": 48.2,
+      "pct_vs_52h": -11.95
     },
     "USO": {
       "name": "United States Oil Fund",
       "bars": [
-        {
-          "v": 4066132.153879,
-          "vw": 140.4977,
-          "o": 138.68,
-          "c": 141.45,
-          "h": 142.62,
-          "l": 138.47,
-          "t": 1794286800000,
-          "n": 36327
-        },
         {
           "v": 3158385.887643,
           "vw": 142.5967,
@@ -2585,33 +2506,33 @@
           "l": 141.43,
           "t": 1797904800000,
           "n": 27378
+        },
+        {
+          "v": 2810152.93964,
+          "vw": 137.1736,
+          "o": 137.45,
+          "c": 137.47,
+          "h": 138.03,
+          "l": 136.19,
+          "t": 1797991200000,
+          "n": 36067
         }
       ],
-      "last_close": 142.59,
-      "volume": 2315097.070606,
-      "rvol": 0.92,
-      "day_perf": 3.37,
-      "week_perf": 7.75,
-      "month_perf": 2.12,
-      "year_perf": 112.22,
+      "last_close": 137.47,
+      "volume": 2810152.93964,
+      "rvol": 1.16,
+      "day_perf": -3.59,
+      "week_perf": 1.07,
+      "month_perf": 3.08,
+      "year_perf": 102.07,
       "week52_high": 171.82,
-      "week52_low": 67.09,
-      "week52_pos": 72.1,
-      "pct_vs_52h": -17.01
+      "week52_low": 67.34,
+      "week52_pos": 67.1,
+      "pct_vs_52h": -19.99
     },
     "XLP": {
       "name": "Consumer Staples Select Sector SPDR",
       "bars": [
-        {
-          "v": 11887468.225804,
-          "vw": 90.8412,
-          "o": 90.94,
-          "c": 91.03,
-          "h": 91.41,
-          "l": 90.21,
-          "t": 1794286800000,
-          "n": 72515
-        },
         {
           "v": 16246054.671685,
           "vw": 90.8497,
@@ -2901,33 +2822,33 @@
           "l": 87.645,
           "t": 1797904800000,
           "n": 59976
+        },
+        {
+          "v": 7524973.690107,
+          "vw": 88.3532,
+          "o": 88.42,
+          "c": 88.37,
+          "h": 88.51,
+          "l": 88.16,
+          "t": 1797991200000,
+          "n": 46217
         }
       ],
-      "last_close": 87.96,
-      "volume": 11446550.457232,
-      "rvol": 0.65,
-      "day_perf": 0.8,
-      "week_perf": 0.27,
-      "month_perf": -2.76,
-      "year_perf": 11.07,
+      "last_close": 88.37,
+      "volume": 7524973.690107,
+      "rvol": 0.45,
+      "day_perf": 0.47,
+      "week_perf": 0.4,
+      "month_perf": -2.22,
+      "year_perf": 12.17,
       "week52_high": 93.75,
       "week52_low": 76.51,
-      "week52_pos": 66.4,
-      "pct_vs_52h": -6.18
+      "week52_pos": 68.8,
+      "pct_vs_52h": -5.74
     },
     "LIT": {
       "name": "Global X Lithium & Battery Tech ETF",
       "bars": [
-        {
-          "v": 186297.733553,
-          "vw": 60.1256,
-          "o": 60.39,
-          "c": 59.98,
-          "h": 60.72,
-          "l": 59.7,
-          "t": 1794286800000,
-          "n": 2873
-        },
         {
           "v": 140233.576765,
           "vw": 61.1606,
@@ -3217,33 +3138,33 @@
           "l": 55.04,
           "t": 1797904800000,
           "n": 3642
+        },
+        {
+          "v": 110360.669444,
+          "vw": 55.5635,
+          "o": 55.44,
+          "c": 55.74,
+          "h": 55.79,
+          "l": 55.13,
+          "t": 1797991200000,
+          "n": 1709
         }
       ],
-      "last_close": 55.57,
-      "volume": 307304.588124,
-      "rvol": 1.7,
-      "day_perf": -1.24,
-      "week_perf": 1.37,
-      "month_perf": 6.91,
-      "year_perf": -12.93,
+      "last_close": 55.74,
+      "volume": 110360.669444,
+      "rvol": 0.59,
+      "day_perf": 0.31,
+      "week_perf": -0.41,
+      "month_perf": 1.9,
+      "year_perf": -13.03,
       "week52_high": 91.98,
       "week52_low": 50.77,
-      "week52_pos": 11.6,
-      "pct_vs_52h": -39.58
+      "week52_pos": 12.1,
+      "pct_vs_52h": -39.4
     },
     "ARKQ": {
       "name": "ARK Autonomous Technology ETF",
       "bars": [
-        {
-          "v": 107459.162031,
-          "vw": 109.0254,
-          "o": 108.23,
-          "c": 109.84,
-          "h": 110.51,
-          "l": 108.23,
-          "t": 1794286800000,
-          "n": 2355
-        },
         {
           "v": 107739.948163,
           "vw": 112.2768,
@@ -3533,33 +3454,33 @@
           "l": 105,
           "t": 1797904800000,
           "n": 2764
+        },
+        {
+          "v": 124842.434475,
+          "vw": 106.8074,
+          "o": 105.95,
+          "c": 107.06,
+          "h": 107.49,
+          "l": 105.79,
+          "t": 1797991200000,
+          "n": 2013
         }
       ],
-      "last_close": 105.93,
-      "volume": 146804.53254,
-      "rvol": 0.91,
-      "day_perf": -2.3,
-      "week_perf": 6.39,
-      "month_perf": 16.52,
-      "year_perf": -6.1,
+      "last_close": 107.06,
+      "volume": 124842.434475,
+      "rvol": 0.8,
+      "day_perf": 1.07,
+      "week_perf": 2.72,
+      "month_perf": 8.73,
+      "year_perf": -8.44,
       "week52_high": 144.42,
       "week52_low": 89.89,
-      "week52_pos": 29.4,
-      "pct_vs_52h": -26.65
+      "week52_pos": 31.5,
+      "pct_vs_52h": -25.87
     },
     "XLV": {
       "name": "Health Care Select Sector SPDR",
       "bars": [
-        {
-          "v": 8926411.952902,
-          "vw": 187.9507,
-          "o": 187.885,
-          "c": 188.88,
-          "h": 189.2,
-          "l": 186.7,
-          "t": 1794286800000,
-          "n": 95880
-        },
         {
           "v": 8271099.80257,
           "vw": 187.9656,
@@ -3849,33 +3770,33 @@
           "l": 178.33,
           "t": 1797904800000,
           "n": 78347
+        },
+        {
+          "v": 6815532.788971,
+          "vw": 179.546,
+          "o": 179.52,
+          "c": 179.76,
+          "h": 180.11,
+          "l": 178.885,
+          "t": 1797991200000,
+          "n": 63347
         }
       ],
-      "last_close": 178.54,
-      "volume": 8750602.206339,
-      "rvol": 0.74,
-      "day_perf": 0.27,
-      "week_perf": 1.25,
-      "month_perf": 0.73,
-      "year_perf": 16.0,
+      "last_close": 179.76,
+      "volume": 6815532.788971,
+      "rvol": 0.59,
+      "day_perf": 0.68,
+      "week_perf": 1.1,
+      "month_perf": 0.19,
+      "year_perf": 16.02,
       "week52_high": 192.32,
       "week52_low": 141.97,
-      "week52_pos": 72.6,
-      "pct_vs_52h": -7.17
+      "week52_pos": 75.1,
+      "pct_vs_52h": -6.53
     },
     "FXI": {
       "name": "iShares China Large-Cap ETF",
       "bars": [
-        {
-          "v": 15281225.324255,
-          "vw": 34.4307,
-          "o": 34.58,
-          "c": 34.41,
-          "h": 34.61,
-          "l": 34.33,
-          "t": 1794286800000,
-          "n": 33001
-        },
         {
           "v": 21843983.862778,
           "vw": 33.9347,
@@ -4165,33 +4086,33 @@
           "l": 30.9,
           "t": 1797904800000,
           "n": 31530
+        },
+        {
+          "v": 27516663.763723,
+          "vw": 31.3964,
+          "o": 31.32,
+          "c": 31.52,
+          "h": 31.57,
+          "l": 31.205,
+          "t": 1797991200000,
+          "n": 35505
         }
       ],
-      "last_close": 31.2,
-      "volume": 21146406.429349,
-      "rvol": 0.95,
-      "day_perf": 1.0,
-      "week_perf": 3.21,
-      "month_perf": -0.1,
-      "year_perf": -18.35,
+      "last_close": 31.52,
+      "volume": 27516663.763723,
+      "rvol": 1.25,
+      "day_perf": 1.03,
+      "week_perf": 3.58,
+      "month_perf": -0.35,
+      "year_perf": -18.34,
       "week52_high": 41.17,
       "week52_low": 30.17,
-      "week52_pos": 9.4,
-      "pct_vs_52h": -24.22
+      "week52_pos": 12.3,
+      "pct_vs_52h": -23.44
     },
     "UFO": {
       "name": "Procure Space ETF",
       "bars": [
-        {
-          "v": 281466.176829,
-          "vw": 41.3178,
-          "o": 40.77,
-          "c": 41.73,
-          "h": 41.81,
-          "l": 40.72,
-          "t": 1794286800000,
-          "n": 3660
-        },
         {
           "v": 100102.506672,
           "vw": 42.1589,
@@ -4481,33 +4402,33 @@
           "l": 40.9116,
           "t": 1797904800000,
           "n": 2791
+        },
+        {
+          "v": 246013.746067,
+          "vw": 41.6643,
+          "o": 41.36,
+          "c": 41.69,
+          "h": 42.086,
+          "l": 41.25,
+          "t": 1797991200000,
+          "n": 2215
         }
       ],
-      "last_close": 41.45,
-      "volume": 181112.555496,
-      "rvol": 0.79,
-      "day_perf": -1.71,
-      "week_perf": 6.58,
-      "month_perf": 15.56,
-      "year_perf": 14.31,
+      "last_close": 41.69,
+      "volume": 246013.746067,
+      "rvol": 1.1,
+      "day_perf": 0.58,
+      "week_perf": 4.56,
+      "month_perf": 11.26,
+      "year_perf": 8.15,
       "week52_high": 68.21,
       "week52_low": 35.04,
-      "week52_pos": 19.3,
-      "pct_vs_52h": -39.23
+      "week52_pos": 20.0,
+      "pct_vs_52h": -38.88
     },
     "IBB": {
       "name": "iShares Biotechnology ETF",
       "bars": [
-        {
-          "v": 2163644.259514,
-          "vw": 216.7967,
-          "o": 217.8,
-          "c": 217.18,
-          "h": 219.31,
-          "l": 215.35,
-          "t": 1794286800000,
-          "n": 36543
-        },
         {
           "v": 1724235.295852,
           "vw": 217.4594,
@@ -4797,33 +4718,33 @@
           "l": 218.93,
           "t": 1797904800000,
           "n": 20138
+        },
+        {
+          "v": 1803664.815015,
+          "vw": 220.3222,
+          "o": 219.985,
+          "c": 221.47,
+          "h": 221.47,
+          "l": 218.8,
+          "t": 1797991200000,
+          "n": 25435
         }
       ],
-      "last_close": 219.48,
-      "volume": 1285418.430686,
-      "rvol": 0.56,
-      "day_perf": -0.68,
-      "week_perf": 0.78,
-      "month_perf": 9.99,
-      "year_perf": 32.07,
+      "last_close": 221.47,
+      "volume": 1803664.815015,
+      "rvol": 0.8,
+      "day_perf": 0.91,
+      "week_perf": -0.14,
+      "month_perf": 6.12,
+      "year_perf": 30.12,
       "week52_high": 229.9,
       "week52_low": 159.68,
-      "week52_pos": 85.2,
-      "pct_vs_52h": -4.53
+      "week52_pos": 88.0,
+      "pct_vs_52h": -3.67
     },
     "XLB": {
       "name": "Materials Select Sector SPDR",
       "bars": [
-        {
-          "v": 7940128.975025,
-          "vw": 52.659,
-          "o": 52.51,
-          "c": 52.85,
-          "h": 52.885,
-          "l": 52.27,
-          "t": 1794286800000,
-          "n": 42338
-        },
         {
           "v": 6146565.820626,
           "vw": 52.9382,
@@ -5113,33 +5034,33 @@
           "l": 48.76,
           "t": 1797904800000,
           "n": 33085
+        },
+        {
+          "v": 6598792.399414,
+          "vw": 49.1492,
+          "o": 49.1,
+          "c": 49.31,
+          "h": 49.3593,
+          "l": 48.88,
+          "t": 1797991200000,
+          "n": 30129
         }
       ],
-      "last_close": 48.89,
-      "volume": 10137863.882101,
-      "rvol": 0.82,
-      "day_perf": 0.08,
-      "week_perf": 1.98,
-      "month_perf": 1.14,
-      "year_perf": 8.24,
+      "last_close": 49.31,
+      "volume": 6598792.399414,
+      "rvol": 0.54,
+      "day_perf": 0.86,
+      "week_perf": 1.73,
+      "month_perf": -1.18,
+      "year_perf": 8.68,
       "week52_high": 54.63,
       "week52_low": 45.09,
-      "week52_pos": 39.8,
-      "pct_vs_52h": -10.51
+      "week52_pos": 44.2,
+      "pct_vs_52h": -9.74
     },
     "XLK": {
       "name": "Technology Select Sector SPDR",
       "bars": [
-        {
-          "v": 10451369.999626,
-          "vw": 168.6713,
-          "o": 168.68,
-          "c": 168.91,
-          "h": 171.36,
-          "l": 166.33,
-          "t": 1794286800000,
-          "n": 135066
-        },
         {
           "v": 15099374.885627,
           "vw": 174.5025,
@@ -5429,33 +5350,33 @@
           "l": 163.16,
           "t": 1797904800000,
           "n": 106553
+        },
+        {
+          "v": 6665546.771291,
+          "vw": 165.6134,
+          "o": 163.88,
+          "c": 166.81,
+          "h": 166.99,
+          "l": 163.24,
+          "t": 1797991200000,
+          "n": 73871
         }
       ],
-      "last_close": 164.74,
-      "volume": 11225939.40204,
-      "rvol": 0.81,
-      "day_perf": -2.28,
-      "week_perf": 5.24,
-      "month_perf": 10.56,
-      "year_perf": 16.39,
+      "last_close": 166.81,
+      "volume": 6665546.771291,
+      "rvol": 0.51,
+      "day_perf": 1.26,
+      "week_perf": 0.8,
+      "month_perf": 2.73,
+      "year_perf": 15.36,
       "week52_high": 203.25,
       "week52_low": 126.68,
-      "week52_pos": 49.7,
-      "pct_vs_52h": -18.95
+      "week52_pos": 52.4,
+      "pct_vs_52h": -17.93
     },
     "URA": {
       "name": "Global X Uranium ETF",
       "bars": [
-        {
-          "v": 3467185.278561,
-          "vw": 33.2414,
-          "o": 33.85,
-          "c": 33.15,
-          "h": 34.09,
-          "l": 32.69,
-          "t": 1794286800000,
-          "n": 25313
-        },
         {
           "v": 2855362.409341,
           "vw": 33.7889,
@@ -5745,33 +5666,33 @@
           "l": 29.635,
           "t": 1797904800000,
           "n": 27218
+        },
+        {
+          "v": 3800409.240999,
+          "vw": 30.4939,
+          "o": 30.12,
+          "c": 30.53,
+          "h": 30.82,
+          "l": 30.07,
+          "t": 1797991200000,
+          "n": 25251
         }
       ],
-      "last_close": 30.03,
-      "volume": 4059966.942183,
-      "rvol": 0.93,
-      "day_perf": -0.76,
-      "week_perf": 4.82,
-      "month_perf": 12.09,
-      "year_perf": -31.69,
+      "last_close": 30.53,
+      "volume": 3800409.240999,
+      "rvol": 0.89,
+      "day_perf": 1.67,
+      "week_perf": 1.46,
+      "month_perf": 7.61,
+      "year_perf": -33.47,
       "week52_high": 62.28,
       "week52_low": 25.97,
-      "week52_pos": 11.2,
-      "pct_vs_52h": -51.78
+      "week52_pos": 12.6,
+      "pct_vs_52h": -50.98
     },
     "IGV": {
       "name": "iShares Expanded Tech-Software ETF",
       "bars": [
-        {
-          "v": 6587248.180227,
-          "vw": 99.7516,
-          "o": 100.17,
-          "c": 100.33,
-          "h": 101.23,
-          "l": 98.51,
-          "t": 1794286800000,
-          "n": 69494
-        },
         {
           "v": 4768623.315841,
           "vw": 102.4158,
@@ -6061,121 +5982,131 @@
           "l": 102.59,
           "t": 1797904800000,
           "n": 47017
+        },
+        {
+          "v": 3286211.265985,
+          "vw": 103.3296,
+          "o": 103.185,
+          "c": 103.58,
+          "h": 103.885,
+          "l": 102.685,
+          "t": 1797991200000,
+          "n": 36330
         }
       ],
-      "last_close": 103.49,
-      "volume": 5330288.59091,
-      "rvol": 0.6,
-      "day_perf": -1.07,
-      "week_perf": 5.71,
-      "month_perf": 12.91,
-      "year_perf": -2.53,
+      "last_close": 103.58,
+      "volume": 3286211.265985,
+      "rvol": 0.38,
+      "day_perf": 0.09,
+      "week_perf": 2.35,
+      "month_perf": 8.73,
+      "year_perf": -3.88,
       "week52_high": 113.7,
       "week52_low": 73.93,
-      "week52_pos": 74.3,
-      "pct_vs_52h": -8.98
+      "week52_pos": 74.6,
+      "pct_vs_52h": -8.9
     }
   },
   "news": [
     {
-      "headline": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+      "headline": "Our top 10 things to watch in the stock market Thursday",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
-      "datetime": 1798043404,
-      "summary": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108576418-1797969193145-gettyimages-1605008316-pi-2712991.jpeg?v=1797969205&w=1920&h=1080"
+      "url": "https://www.cnbc.com/investingclub/2026/12/24/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "datetime": 1798122426,
+      "summary": "Wall Street looks to keep its December rebound going.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108575664-1797878586460-gettyimages-2310393861-ANTHROPIC_NASDAQ_100.jpeg?v=1797878709&w=1920&h=1080"
     },
     {
-      "headline": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
-      "datetime": 1798041257,
-      "summary": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "2027: The year of unfinished wars? - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YSGs1c1ZfS1h0RDFablRuVXlOUEtXNmpWYW9kWVRERFVFcndBV2VhRFBxVXdMT0MzUkdWZFhfSGMzdmN2eGlSME44RGRjQzNkYlN0UmdIRmJNRHAyTFdFNkxfcF9yY3hIUE5NRHZHZjIyanVxSGlqVUNYd09aak0?oc=5",
-      "datetime": 1798037264,
-      "summary": "2027: The year of unfinished wars?\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkNiTVB6bUF0bjRXUVp2aXluREZqR2NpQ243Mk5ZRzl4aGxxOXZyWWZIQnRDV1pnQWsxZlJRTFItRFJUSzZnSHVudE9ZTFpSSWpXb1NkdV94eTBGZEgyTWZhZmFKMG4xNVdyOUVVdU1ja3M5V3FhY0tOUi1FVTV2cFo4dm5GYVVDa09vWnUxY0tSTVdTSVR3X2l0UXh3ckczeUREZHRKVlI5YWNLdFRBeHhR?oc=5",
-      "datetime": 1798036791,
-      "summary": "Israeli strikes kill five people in Gaza, health ministry says\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "Oil prices fall after Trump rules out immediate military action against Iran - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-      "datetime": 1798036595,
-      "summary": "Oil prices fall after Trump rules out immediate military action against Iran\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
+      "headline": "Business is booming in the year-round Christmas town",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
-      "datetime": 1798036442,
-      "summary": "\"It seems you can't erase the human urge to disengage and distract from soul-crushing work. Even for workers without souls,\" writes Ilana Gordon.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108576371-1797964695330-gettyimages-2280734451-2106106.jpeg?v=1797964752&w=1920&h=1080"
+      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "datetime": 1798117202,
+      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108574741-1797614755985-gettyimages-2214390430-516a4548.jpeg?v=1797614780&w=1920&h=1080"
     },
     {
-      "headline": "Our top 10 things to watch in the stock market Wednesday",
+      "headline": "Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "datetime": 1798114280,
+      "summary": "Oil steadies as Trump eases Iran fears amid tanker attacks\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "12 anonymous executives predict the events that will shake up sports and media in 2027",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-      "datetime": 1798034759,
-      "summary": "The November PCE came in hotter than expected.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108571371-1797373572660-gettyimages-2309441048-US_RETAIL_SALES.jpeg?v=1797373729&w=1920&h=1080"
+      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+      "datetime": 1798110734,
+      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108576894-1798045766284-gettyimages-2284010441-AFP_B99C8FE.jpeg?v=1798045787&w=1920&h=1080"
     },
     {
-      "headline": "Hezbollah steps up anti-government protests in Lebanon - Reuters",
+      "headline": "Hezbollah suspends Lebanon protests for Christmas holiday - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5",
-      "datetime": 1798034646,
-      "summary": "Hezbollah steps up anti-government protests in Lebanon\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0s4Z2dXc1JCTXh6aElkNlhtS2stNFpXR0ozVWpLdi1LMzRBdmIxRWEzQWN2Q1RqdVBhOEhrVGxoV1lRZlM2bVlQcUhWaXdqM3Rnc21obHZfUFRGQThSaWthTnNuUU14SDczOWc0YVN0Q3YwYlRGYVV3V2lzTkt4YkdhOXUwQldKVE9pVnc5VjMzT01WQ3kxQ3B1alpFR2hOZmF3QWJWemZUSlk?oc=5",
+      "datetime": 1798101936,
+      "summary": "Hezbollah suspends Lebanon protests for Christmas holiday\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
+      "headline": "South African rand inches up in thin holiday trade - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
-      "datetime": 1798032592,
-      "summary": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcUlJSmJXX0I0X1NJQVotQUdiT0Z3SlBjUXozd2dic2RpQlpWZlJBTG83SlZ5QjAzU0dqLTFseEZNOEVTajV4RTE5a3lFc2t3QnJ0SVowMzVydnBJbGVLbXhmYlh1SFRCUmdZblJlSWN3d1pOQnN0MWUxb0VXWHdKWmdaOExRXzUxbm1LZ3Z4ZHo2Sll3RTBOdGlxa3U?oc=5",
+      "datetime": 1798096593,
+      "summary": "South African rand inches up in thin holiday trade\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "Gold holds steady ahead of key US inflation data - Reuters",
+      "headline": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-      "datetime": 1798030200,
-      "summary": "Gold holds steady ahead of key US inflation data\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
+      "datetime": 1798096478,
+      "summary": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "Spain boycotts 2027 Eurovision contest over Israel's presence - Reuters",
+      "headline": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUVloYW9Pa2pxSU9ReDNfTTNvUHpJbUtxVFFJWE0tcWJhRlhmZmtZR2I5ZDkxUFJSbjZqUS1WNkRCMDlBU2JnOXFhRVBZeDFSbnBNaDdQYVhaSzhMQkZCV2dmT05kY2tRc3l2by1CSW41ZERienFLSGhrUU80eW44SmZtWXZKSTZhRzh6eEhrMGtmY01FYU5lOXBUdGJQTlNWbXBORFp5bHFLR1huM25vYlY1a1Q?oc=5",
-      "datetime": 1798029797,
-      "summary": "Spain boycotts 2027 Eurovision contest over Israel's presence\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+      "datetime": 1798082917,
+      "summary": "Trump signs first US farm bill since 2018 as growers struggle with high costs\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "Global shares rise ahead of US inflation data as AI doubts linger - Reuters",
+      "headline": "Bahrain says threat has passed after issuing security alert - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeG1vMEFsbm53TUFmdFpZalhFa0t5djNrTXZaRDk5a0JnUWNZZU1NMWVnZmM2cFNCQ0R1ZE54a1Fxa2RPZVFiZ2ViSkZwVWFnX3Itd0tDQVRDMFBEWE9BbnNwb2g2MUphOFFBb0x5YmJQN1dRS2dKLXliM2xuRlQxbm9xam1Vdmw2cDJvdWoxNGlERGtFVWVRekRRTU9aaW9jdl91Z3FFdEVJMXd2c2lmYWNmOA?oc=5",
+      "datetime": 1798074052,
+      "summary": "Bahrain says threat has passed after issuing security alert\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThsSnpnUlVnZFBTbnpwLXpLMFBpU1F2LWthdkJWbGJIRXV4cFZ5R2thRzdUUnRwU1NudEc5MmNlLTBzcjVaZ3B3RXgyM0JZUWJWTXpsLURwLTF2aTZkZTMwMTNuLWg0bFFMR2ZfU3hsdTFzTE1XVTNhTHZzWU1aUGZoMkh2dlplZEVnVDNEX0JSSjMtLXRyMkVkVkpSUjJxZ0dIRHhvU01Ha09DWkMzaW1IWjlsSG5HOTlqRC1tYw?oc=5",
+      "datetime": 1798069400,
+      "summary": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "Wall Street gains, oil dips after US inflation report - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-      "datetime": 1798029606,
-      "summary": "Global shares rise ahead of US inflation data as AI doubts linger\u00a0\u00a0Reuters",
+      "datetime": 1798062218,
+      "summary": "Wall Street gains, oil dips after US inflation report\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3g2UHB5Mng1ZjhzUnVCdTc3bVdDblhZTnF2Qy1Jd3htWWpMQUwzSlhVSWZwZWYxbm5SYmlLZ08xT1BBalg1MWJMUjk4Z3FhWFVLbzd3eGVDeXU2U2xSbWpwTWUweFozSFZYNW9fbEZMdkpIMWFVdmhJQlJuczlhRmVJSnhUMjViNklLMF9IQ3F2c3ZvM2dWbHFBRmtfRzA2a0hfaFZGU1o1MkJ0M083bEh0dkFSNkV4dERQRDNOZHZhZm1N?oc=5",
+      "datetime": 1798059831,
+      "summary": "Iranian consul says Iraq drone attack victims targeted for their nationality\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     }
   ],
   "sentiment": {
-    "score": 81,
+    "score": 90,
     "label": "Extreme Greed"
   }
 }
