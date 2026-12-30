@@ -1,350 +1,10 @@
 {
-  "last_updated": "2026-12-29",
-  "earnings": [
-    {
-      "symbol": "CVM",
-      "name": "CEL-SCI Corp",
-      "industry": "Biotechnology",
-      "timing": "amc",
-      "eps_estimate": null,
-      "eps_actual": null,
-      "revenue_estimate": null,
-      "revenue_actual": null,
-      "revenue_beat": null,
-      "market_cap": 17588985.0,
-      "last_close": 0.92,
-      "prev_close": 1,
-      "gap_pct": -8.0,
-      "volume": 314608.602662,
-      "rvol": 0.92,
-      "week52_high": 6.75,
-      "week52_low": 0.89,
-      "week52_pos": 0.5,
-      "pe_ratio": null,
-      "revenue_streak": [
-        {
-          "period": "2024-09-30",
-          "eps_actual": -2.7,
-          "eps_estimate": -3.333,
-          "surprise_pct": 18.9919,
-          "beat": true
-        },
-        {
-          "period": "2024-06-30",
-          "eps_actual": -4.2,
-          "eps_estimate": -3.939,
-          "surprise_pct": -6.626,
-          "beat": false
-        },
-        {
-          "period": "2024-03-31",
-          "eps_actual": -4.2,
-          "eps_estimate": -4.242,
-          "surprise_pct": 0.9901,
-          "beat": true
-        },
-        {
-          "period": "2023-09-30",
-          "eps_actual": -4.8,
-          "eps_estimate": -4.848,
-          "surprise_pct": 0.9901,
-          "beat": true
-        }
-      ],
-      "prev_quarters": [
-        {
-          "period": "2024-09-30",
-          "eps_actual": -2.7,
-          "eps_estimate": -3.333,
-          "surprise_pct": 18.9919,
-          "beat": true
-        },
-        {
-          "period": "2024-06-30",
-          "eps_actual": -4.2,
-          "eps_estimate": -3.939,
-          "surprise_pct": -6.626,
-          "beat": false
-        }
-      ],
-      "bars": [
-        {
-          "v": 267066.367153,
-          "vw": 1.4383,
-          "o": 1.46,
-          "c": 1.47,
-          "h": 1.51,
-          "l": 1.38,
-          "t": 1795064400000,
-          "n": 1232
-        },
-        {
-          "v": 880307.363995,
-          "vw": 1.3258,
-          "o": 1.535,
-          "c": 1.21,
-          "h": 1.59,
-          "l": 1.185,
-          "t": 1795150800000,
-          "n": 2368
-        },
-        {
-          "v": 356899.34793,
-          "vw": 1.2995,
-          "o": 1.27,
-          "c": 1.27,
-          "h": 1.38,
-          "l": 1.24,
-          "t": 1795410000000,
-          "n": 2179
-        },
-        {
-          "v": 354546.223014,
-          "vw": 1.3438,
-          "o": 1.28,
-          "c": 1.29,
-          "h": 1.45,
-          "l": 1.24,
-          "t": 1795496400000,
-          "n": 2169
-        },
-        {
-          "v": 592884.713008,
-          "vw": 1.4414,
-          "o": 1.3,
-          "c": 1.57,
-          "h": 1.57,
-          "l": 1.29,
-          "t": 1795582800000,
-          "n": 2349
-        },
-        {
-          "v": 189711.456944,
-          "vw": 1.4276,
-          "o": 1.57,
-          "c": 1.38,
-          "h": 1.57,
-          "l": 1.3301,
-          "t": 1795755600000,
-          "n": 707
-        },
-        {
-          "v": 348609.969222,
-          "vw": 1.355,
-          "o": 1.39,
-          "c": 1.39,
-          "h": 1.47,
-          "l": 1.27,
-          "t": 1796014800000,
-          "n": 1788
-        },
-        {
-          "v": 220631.49044,
-          "vw": 1.305,
-          "o": 1.34,
-          "c": 1.28,
-          "h": 1.375,
-          "l": 1.28,
-          "t": 1796101200000,
-          "n": 1195
-        },
-        {
-          "v": 361836.028816,
-          "vw": 1.1959,
-          "o": 1.27,
-          "c": 1.19,
-          "h": 1.28,
-          "l": 1.15,
-          "t": 1796187600000,
-          "n": 1231
-        },
-        {
-          "v": 134047.257645,
-          "vw": 1.2336,
-          "o": 1.18,
-          "c": 1.27,
-          "h": 1.28,
-          "l": 1.16,
-          "t": 1796274000000,
-          "n": 480
-        },
-        {
-          "v": 557890.019706,
-          "vw": 0.9782,
-          "o": 1.27,
-          "c": 1.2,
-          "h": 1.3,
-          "l": 1.17,
-          "t": 1796360400000,
-          "n": 1238
-        },
-        {
-          "v": 1853507.814607,
-          "vw": 1.0301,
-          "o": 1,
-          "c": 1.06,
-          "h": 1.14,
-          "l": 0.96,
-          "t": 1796608800000,
-          "n": 6761
-        },
-        {
-          "v": 381037.275053,
-          "vw": 1.0326,
-          "o": 1.06,
-          "c": 1.06,
-          "h": 1.065,
-          "l": 1,
-          "t": 1796695200000,
-          "n": 1385
-        },
-        {
-          "v": 674691.77438,
-          "vw": 1.1222,
-          "o": 1.06,
-          "c": 1.12,
-          "h": 1.21,
-          "l": 1.05,
-          "t": 1796781600000,
-          "n": 2250
-        },
-        {
-          "v": 287494.732638,
-          "vw": 1.1446,
-          "o": 1.13,
-          "c": 1.14,
-          "h": 1.19,
-          "l": 1.1,
-          "t": 1796868000000,
-          "n": 1469
-        },
-        {
-          "v": 128762.617779,
-          "vw": 1.1012,
-          "o": 1.13,
-          "c": 1.1,
-          "h": 1.13,
-          "l": 1.0729,
-          "t": 1796954400000,
-          "n": 508
-        },
-        {
-          "v": 332010.230287,
-          "vw": 1.1488,
-          "o": 1.1,
-          "c": 1.14,
-          "h": 1.19,
-          "l": 1.1,
-          "t": 1797213600000,
-          "n": 924
-        },
-        {
-          "v": 225425.237099,
-          "vw": 1.0654,
-          "o": 1.12,
-          "c": 1.03,
-          "h": 1.1283,
-          "l": 1.02,
-          "t": 1797300000000,
-          "n": 1022
-        },
-        {
-          "v": 255384.150093,
-          "vw": 1.0032,
-          "o": 1.03,
-          "c": 0.9991,
-          "h": 1.03,
-          "l": 0.9701,
-          "t": 1797386400000,
-          "n": 894
-        },
-        {
-          "v": 111896.350771,
-          "vw": 1.0477,
-          "o": 1,
-          "c": 1.06,
-          "h": 1.07,
-          "l": 0.99,
-          "t": 1797472800000,
-          "n": 639
-        },
-        {
-          "v": 102497.816254,
-          "vw": 1.0582,
-          "o": 1.06,
-          "c": 1.08,
-          "h": 1.08,
-          "l": 1.04,
-          "t": 1797559200000,
-          "n": 450
-        },
-        {
-          "v": 242316.570863,
-          "vw": 1.0672,
-          "o": 1.06,
-          "c": 1.05,
-          "h": 1.14,
-          "l": 1.02,
-          "t": 1797818400000,
-          "n": 1387
-        },
-        {
-          "v": 167599.766829,
-          "vw": 1.0181,
-          "o": 1.03,
-          "c": 1.03,
-          "h": 1.08,
-          "l": 1,
-          "t": 1797904800000,
-          "n": 795
-        },
-        {
-          "v": 176658.8268,
-          "vw": 1.0003,
-          "o": 1.04,
-          "c": 0.99,
-          "h": 1.06,
-          "l": 0.97,
-          "t": 1797991200000,
-          "n": 784
-        },
-        {
-          "v": 63564.309789,
-          "vw": 0.988,
-          "o": 0.99,
-          "c": 1,
-          "h": 1.01,
-          "l": 0.9701,
-          "t": 1798077600000,
-          "n": 264
-        },
-        {
-          "v": 314608.602662,
-          "vw": 0.9395,
-          "o": 1,
-          "c": 0.92,
-          "h": 1,
-          "l": 0.9111,
-          "t": 1798423200000,
-          "n": 975
-        }
-      ]
-    }
-  ],
+  "last_updated": "2026-12-30",
+  "earnings": [],
   "etfs": {
     "XTL": {
       "name": "SPDR S&P Telecom ETF",
       "bars": [
-        {
-          "v": 27322.50058,
-          "vw": 183.3448,
-          "o": 186.38,
-          "c": 183.57,
-          "h": 186.4,
-          "l": 181.72,
-          "t": 1794546000000,
-          "n": 649
-        },
         {
           "v": 48595.728749,
           "vw": 179.1282,
@@ -634,33 +294,33 @@
           "l": 197.42,
           "t": 1798423200000,
           "n": 858
+        },
+        {
+          "v": 18698.465501,
+          "vw": 198.6091,
+          "o": 198.04,
+          "c": 198.84,
+          "h": 199.26,
+          "l": 197.955,
+          "t": 1798509600000,
+          "n": 776
         }
       ],
-      "last_close": 197.97,
-      "volume": 20025.11873,
-      "rvol": 0.63,
-      "day_perf": -0.95,
-      "week_perf": -1.15,
-      "month_perf": 11.68,
-      "year_perf": 27.27,
+      "last_close": 198.84,
+      "volume": 18698.465501,
+      "rvol": 0.58,
+      "day_perf": 0.44,
+      "week_perf": -0.76,
+      "month_perf": 12.17,
+      "year_perf": 28.98,
       "week52_high": 247.62,
       "week52_low": 152.75,
-      "week52_pos": 47.7,
-      "pct_vs_52h": -20.05
+      "week52_pos": 48.6,
+      "pct_vs_52h": -19.7
     },
     "ICLN": {
       "name": "iShares Clean Energy ETF",
       "bars": [
-        {
-          "v": 3273243.314824,
-          "vw": 15.752,
-          "o": 15.9,
-          "c": 15.81,
-          "h": 15.905,
-          "l": 15.645,
-          "t": 1794546000000,
-          "n": 11821
-        },
         {
           "v": 4542858.650204,
           "vw": 15.3933,
@@ -950,33 +610,33 @@
           "l": 14.76,
           "t": 1798423200000,
           "n": 10426
+        },
+        {
+          "v": 3595325.96671,
+          "vw": 14.8679,
+          "o": 14.87,
+          "c": 14.87,
+          "h": 14.982903,
+          "l": 14.82,
+          "t": 1798509600000,
+          "n": 9528
         }
       ],
-      "last_close": 14.92,
-      "volume": 4505508.968652,
-      "rvol": 1.21,
-      "day_perf": -0.2,
-      "week_perf": 0.67,
-      "month_perf": 1.15,
-      "year_perf": -10.01,
+      "last_close": 14.87,
+      "volume": 3595325.96671,
+      "rvol": 0.94,
+      "day_perf": -0.34,
+      "week_perf": -0.07,
+      "month_perf": 0.81,
+      "year_perf": -10.53,
       "week52_high": 23.78,
       "week52_low": 13.7,
-      "week52_pos": 12.1,
-      "pct_vs_52h": -37.26
+      "week52_pos": 11.6,
+      "pct_vs_52h": -37.47
     },
     "MOO": {
       "name": "VanEck Agribusiness ETF",
       "bars": [
-        {
-          "v": 56635.191055,
-          "vw": 83.3978,
-          "o": 83.43,
-          "c": 83.59,
-          "h": 83.635,
-          "l": 83.1,
-          "t": 1794546000000,
-          "n": 965
-        },
         {
           "v": 76283.600454,
           "vw": 82.8788,
@@ -1266,33 +926,33 @@
           "l": 78.1001,
           "t": 1798423200000,
           "n": 1207
+        },
+        {
+          "v": 75655.232458,
+          "vw": 78.3784,
+          "o": 78.58,
+          "c": 78.3,
+          "h": 78.6,
+          "l": 78.2334,
+          "t": 1798509600000,
+          "n": 884
         }
       ],
-      "last_close": 78.58,
-      "volume": 98094.229631,
-      "rvol": 0.77,
-      "day_perf": 0.03,
-      "week_perf": 1.26,
-      "month_perf": -3.0,
-      "year_perf": 8.04,
+      "last_close": 78.3,
+      "volume": 75655.232458,
+      "rvol": 0.59,
+      "day_perf": -0.36,
+      "week_perf": 0.47,
+      "month_perf": -3.35,
+      "year_perf": 7.22,
       "week52_high": 89.3,
-      "week52_low": 72.6,
-      "week52_pos": 35.8,
-      "pct_vs_52h": -12.0
+      "week52_low": 72.7,
+      "week52_pos": 33.7,
+      "pct_vs_52h": -12.32
     },
     "ERTH": {
       "name": "Invesco MSCI Sustainable Future ETF",
       "bars": [
-        {
-          "v": 10288.675792,
-          "vw": 40.5445,
-          "o": 40.83,
-          "c": 40.58,
-          "h": 40.83,
-          "l": 40.27,
-          "t": 1794546000000,
-          "n": 121
-        },
         {
           "v": 3726.911918,
           "vw": 40.1211,
@@ -1582,33 +1242,33 @@
           "l": 38.24,
           "t": 1798423200000,
           "n": 247
+        },
+        {
+          "v": 7696.413541,
+          "vw": 38.3852,
+          "o": 38.52,
+          "c": 38.4169,
+          "h": 38.56,
+          "l": 38.24,
+          "t": 1798509600000,
+          "n": 166
         }
       ],
-      "last_close": 38.436,
-      "volume": 18838.957477,
-      "rvol": 3.22,
-      "day_perf": -0.58,
-      "week_perf": 0.87,
-      "month_perf": -0.56,
-      "year_perf": -19.48,
+      "last_close": 38.4169,
+      "volume": 7696.413541,
+      "rvol": 1.15,
+      "day_perf": -0.05,
+      "week_perf": 0.08,
+      "month_perf": -0.61,
+      "year_perf": -19.72,
       "week52_high": 51.45,
       "week52_low": 36.39,
-      "week52_pos": 13.6,
-      "pct_vs_52h": -25.29
+      "week52_pos": 13.4,
+      "pct_vs_52h": -25.33
     },
     "TAN": {
       "name": "Invesco Solar ETF",
       "bars": [
-        {
-          "v": 1537797.175785,
-          "vw": 41.4259,
-          "o": 41.83,
-          "c": 41.65,
-          "h": 41.905,
-          "l": 40.91,
-          "t": 1794546000000,
-          "n": 12828
-        },
         {
           "v": 2038019.757835,
           "vw": 40.3028,
@@ -1898,33 +1558,33 @@
           "l": 37.728,
           "t": 1798423200000,
           "n": 6307
+        },
+        {
+          "v": 485666.335978,
+          "vw": 38.5722,
+          "o": 38.49,
+          "c": 38.64,
+          "h": 39.04,
+          "l": 38.3,
+          "t": 1798509600000,
+          "n": 5427
         }
       ],
-      "last_close": 38.45,
-      "volume": 713322.869184,
-      "rvol": 0.84,
-      "day_perf": -0.18,
-      "week_perf": 0.84,
-      "month_perf": 3.78,
-      "year_perf": -24.4,
+      "last_close": 38.64,
+      "volume": 485666.335978,
+      "rvol": 0.58,
+      "day_perf": 0.49,
+      "week_perf": 1.1,
+      "month_perf": 4.29,
+      "year_perf": -23.98,
       "week52_high": 75.6,
       "week52_low": 33.15,
-      "week52_pos": 12.5,
-      "pct_vs_52h": -49.14
+      "week52_pos": 12.9,
+      "pct_vs_52h": -48.89
     },
     "IGF": {
       "name": "iShares Global Infrastructure ETF",
       "bars": [
-        {
-          "v": 538435.355487,
-          "vw": 66.9706,
-          "o": 67.04,
-          "c": 67.02,
-          "h": 67.12,
-          "l": 66.855,
-          "t": 1794546000000,
-          "n": 5755
-        },
         {
           "v": 695542.288881,
           "vw": 66.867,
@@ -2214,33 +1874,33 @@
           "l": 65.38,
           "t": 1798423200000,
           "n": 4075
+        },
+        {
+          "v": 728948.75449,
+          "vw": 65.2939,
+          "o": 65.42,
+          "c": 65.37,
+          "h": 65.44,
+          "l": 65.18,
+          "t": 1798509600000,
+          "n": 4953
         }
       ],
-      "last_close": 65.45,
-      "volume": 957728.126394,
-      "rvol": 1.03,
-      "day_perf": -0.44,
-      "week_perf": 0.96,
-      "month_perf": -0.83,
-      "year_perf": 5.89,
+      "last_close": 65.37,
+      "volume": 728948.75449,
+      "rvol": 0.76,
+      "day_perf": -0.12,
+      "week_perf": 0.37,
+      "month_perf": -0.95,
+      "year_perf": 5.73,
       "week52_high": 69.6,
       "week52_low": 60.91,
-      "week52_pos": 52.2,
-      "pct_vs_52h": -5.96
+      "week52_pos": 51.3,
+      "pct_vs_52h": -6.08
     },
     "ITA": {
       "name": "iShares U.S. Aerospace & Defense ETF",
       "bars": [
-        {
-          "v": 1742958.143447,
-          "vw": 71.3245,
-          "o": 71.92,
-          "c": 71.51,
-          "h": 72.18,
-          "l": 70.76,
-          "t": 1794546000000,
-          "n": 16959
-        },
         {
           "v": 2013970.929221,
           "vw": 70.0282,
@@ -2530,33 +2190,33 @@
           "l": 75.325,
           "t": 1798423200000,
           "n": 15217
+        },
+        {
+          "v": 1004277.394621,
+          "vw": 75.0943,
+          "o": 75.3,
+          "c": 75.04,
+          "h": 75.76,
+          "l": 74.78,
+          "t": 1798509600000,
+          "n": 16932
         }
       ],
-      "last_close": 75.52,
-      "volume": 1346435.439049,
-      "rvol": 0.79,
-      "day_perf": -0.44,
-      "week_perf": 1.6,
-      "month_perf": 7.33,
-      "year_perf": 2.89,
+      "last_close": 75.04,
+      "volume": 1004277.394621,
+      "rvol": 0.58,
+      "day_perf": -0.64,
+      "week_perf": -0.36,
+      "month_perf": 6.65,
+      "year_perf": 3.23,
       "week52_high": 85.53,
       "week52_low": 65.79,
-      "week52_pos": 49.3,
-      "pct_vs_52h": -11.71
+      "week52_pos": 46.9,
+      "pct_vs_52h": -12.27
     },
     "USO": {
       "name": "United States Oil Fund",
       "bars": [
-        {
-          "v": 1981199.311031,
-          "vw": 145.593,
-          "o": 146.69,
-          "c": 145.58,
-          "h": 147.02,
-          "l": 144.535,
-          "t": 1794546000000,
-          "n": 19784
-        },
         {
           "v": 3688173.006414,
           "vw": 141.7163,
@@ -2846,33 +2506,33 @@
           "l": 134.11,
           "t": 1798423200000,
           "n": 31487
+        },
+        {
+          "v": 2048114.966385,
+          "vw": 133.9163,
+          "o": 135.18,
+          "c": 133.13,
+          "h": 135.79,
+          "l": 132.94,
+          "t": 1798509600000,
+          "n": 30671
         }
       ],
-      "last_close": 135.5,
-      "volume": 1900175.619396,
-      "rvol": 0.8,
-      "day_perf": -0.38,
-      "week_perf": -4.97,
-      "month_perf": -1.65,
-      "year_perf": 93.02,
+      "last_close": 133.13,
+      "volume": 2048114.966385,
+      "rvol": 0.86,
+      "day_perf": -1.75,
+      "week_perf": -3.16,
+      "month_perf": -3.37,
+      "year_perf": 94.41,
       "week52_high": 171.82,
       "week52_low": 67.34,
-      "week52_pos": 65.2,
-      "pct_vs_52h": -21.14
+      "week52_pos": 63.0,
+      "pct_vs_52h": -22.52
     },
     "XLP": {
       "name": "Consumer Staples Select Sector SPDR",
       "bars": [
-        {
-          "v": 18425107.863341,
-          "vw": 92.0601,
-          "o": 91.6,
-          "c": 92.35,
-          "h": 92.35,
-          "l": 91.43,
-          "t": 1794546000000,
-          "n": 92489
-        },
         {
           "v": 19125904.905141,
           "vw": 92.7965,
@@ -3162,33 +2822,33 @@
           "l": 89.015,
           "t": 1798423200000,
           "n": 52063
+        },
+        {
+          "v": 5867975.35316,
+          "vw": 89.0413,
+          "o": 89.16,
+          "c": 89.24,
+          "h": 89.26,
+          "l": 88.67,
+          "t": 1798509600000,
+          "n": 53133
         }
       ],
-      "last_close": 89.29,
-      "volume": 8354356.057548,
-      "rvol": 0.55,
-      "day_perf": 0.31,
-      "week_perf": 1.51,
-      "month_perf": -3.66,
-      "year_perf": 14.3,
+      "last_close": 89.24,
+      "volume": 5867975.35316,
+      "rvol": 0.39,
+      "day_perf": -0.06,
+      "week_perf": 0.98,
+      "month_perf": -3.71,
+      "year_perf": 14.07,
       "week52_high": 93.75,
       "week52_low": 76.51,
-      "week52_pos": 74.1,
-      "pct_vs_52h": -4.76
+      "week52_pos": 73.8,
+      "pct_vs_52h": -4.81
     },
     "LIT": {
       "name": "Global X Lithium & Battery Tech ETF",
       "bars": [
-        {
-          "v": 159497.782705,
-          "vw": 58.7293,
-          "o": 59.19,
-          "c": 58.76,
-          "h": 59.5857,
-          "l": 58.42,
-          "t": 1794546000000,
-          "n": 2602
-        },
         {
           "v": 206373.134552,
           "vw": 57.3393,
@@ -3478,33 +3138,33 @@
           "l": 54.75,
           "t": 1798423200000,
           "n": 3100
+        },
+        {
+          "v": 130282.536969,
+          "vw": 54.8981,
+          "o": 55.18,
+          "c": 54.79,
+          "h": 55.2851,
+          "l": 54.72,
+          "t": 1798509600000,
+          "n": 2202
         }
       ],
-      "last_close": 55.19,
-      "volume": 232414.558505,
-      "rvol": 1.33,
-      "day_perf": -0.42,
-      "week_perf": -0.68,
-      "month_perf": -0.14,
-      "year_perf": -17.75,
+      "last_close": 54.79,
+      "volume": 130282.536969,
+      "rvol": 0.72,
+      "day_perf": -0.72,
+      "week_perf": -1.7,
+      "month_perf": -0.87,
+      "year_perf": -19.3,
       "week52_high": 91.98,
       "week52_low": 50.77,
-      "week52_pos": 10.7,
-      "pct_vs_52h": -40.0
+      "week52_pos": 9.8,
+      "pct_vs_52h": -40.43
     },
     "ARKQ": {
       "name": "ARK Autonomous Technology ETF",
       "bars": [
-        {
-          "v": 131286.707033,
-          "vw": 107.8017,
-          "o": 110.47,
-          "c": 107.9,
-          "h": 110.685,
-          "l": 106.58,
-          "t": 1794546000000,
-          "n": 2421
-        },
         {
           "v": 112187.139128,
           "vw": 104.2619,
@@ -3794,33 +3454,33 @@
           "l": 105.2509,
           "t": 1798423200000,
           "n": 2622
+        },
+        {
+          "v": 117790.433677,
+          "vw": 105.9187,
+          "o": 105.72,
+          "c": 105.24,
+          "h": 107.09,
+          "l": 104.791,
+          "t": 1798509600000,
+          "n": 2444
         }
       ],
-      "last_close": 106.04,
-      "volume": 122821.365239,
-      "rvol": 0.83,
-      "day_perf": -1.18,
-      "week_perf": 0.1,
-      "month_perf": 5.91,
-      "year_perf": -11.25,
+      "last_close": 105.24,
+      "volume": 117790.433677,
+      "rvol": 0.84,
+      "day_perf": -0.75,
+      "week_perf": -1.7,
+      "month_perf": 5.11,
+      "year_perf": -10.13,
       "week52_high": 144.42,
       "week52_low": 89.89,
-      "week52_pos": 29.6,
-      "pct_vs_52h": -26.57
+      "week52_pos": 28.2,
+      "pct_vs_52h": -27.13
     },
     "XLV": {
       "name": "Health Care Select Sector SPDR",
       "bars": [
-        {
-          "v": 5836249.9548,
-          "vw": 188.3477,
-          "o": 188.45,
-          "c": 188.85,
-          "h": 189.13,
-          "l": 187.22,
-          "t": 1794546000000,
-          "n": 69638
-        },
         {
           "v": 9670480.621356,
           "vw": 189.1244,
@@ -4110,33 +3770,33 @@
           "l": 180.95,
           "t": 1798423200000,
           "n": 62065
+        },
+        {
+          "v": 5378068.141397,
+          "vw": 181.4219,
+          "o": 181.19,
+          "c": 181.71,
+          "h": 181.99,
+          "l": 180.74,
+          "t": 1798509600000,
+          "n": 63925
         }
       ],
-      "last_close": 181.35,
-      "volume": 5054885.669545,
-      "rvol": 0.48,
-      "day_perf": -0.07,
-      "week_perf": 1.57,
-      "month_perf": -1.55,
-      "year_perf": 16.4,
+      "last_close": 181.71,
+      "volume": 5378068.141397,
+      "rvol": 0.51,
+      "day_perf": 0.2,
+      "week_perf": 1.08,
+      "month_perf": -1.35,
+      "year_perf": 16.44,
       "week52_high": 192.32,
       "week52_low": 141.97,
-      "week52_pos": 78.2,
-      "pct_vs_52h": -5.7
+      "week52_pos": 78.9,
+      "pct_vs_52h": -5.52
     },
     "FXI": {
       "name": "iShares China Large-Cap ETF",
       "bars": [
-        {
-          "v": 16176187.682051,
-          "vw": 33.4132,
-          "o": 33.18,
-          "c": 33.48,
-          "h": 33.515,
-          "l": 33.18,
-          "t": 1794546000000,
-          "n": 29215
-        },
         {
           "v": 20337320.719605,
           "vw": 33.4328,
@@ -4426,33 +4086,33 @@
           "l": 31.195,
           "t": 1798423200000,
           "n": 30284
+        },
+        {
+          "v": 17352655.730686,
+          "vw": 31.2432,
+          "o": 31.475,
+          "c": 31.21,
+          "h": 31.475,
+          "l": 31.16,
+          "t": 1798509600000,
+          "n": 27506
         }
       ],
-      "last_close": 31.42,
-      "volume": 20725725.71233,
-      "rvol": 0.98,
-      "day_perf": -1.1,
-      "week_perf": 0.71,
-      "month_perf": -1.78,
-      "year_perf": -18.5,
+      "last_close": 31.21,
+      "volume": 17352655.730686,
+      "rvol": 0.82,
+      "day_perf": -0.67,
+      "week_perf": -0.98,
+      "month_perf": -2.44,
+      "year_perf": -19.83,
       "week52_high": 41.17,
       "week52_low": 30.17,
-      "week52_pos": 11.4,
-      "pct_vs_52h": -23.68
+      "week52_pos": 9.5,
+      "pct_vs_52h": -24.19
     },
     "UFO": {
       "name": "Procure Space ETF",
       "bars": [
-        {
-          "v": 143344.765405,
-          "vw": 40.5792,
-          "o": 41.14,
-          "c": 40.69,
-          "h": 41.5699,
-          "l": 40.0902,
-          "t": 1794546000000,
-          "n": 2300
-        },
         {
           "v": 137094.542029,
           "vw": 39.772,
@@ -4742,33 +4402,33 @@
           "l": 40.7141,
           "t": 1798423200000,
           "n": 2170
+        },
+        {
+          "v": 131696.601706,
+          "vw": 41.0259,
+          "o": 40.8,
+          "c": 40.83,
+          "h": 41.66,
+          "l": 40.74,
+          "t": 1798509600000,
+          "n": 1887
         }
       ],
-      "last_close": 41.01,
-      "volume": 102075.950094,
-      "rvol": 0.53,
-      "day_perf": -1.39,
-      "week_perf": -1.06,
-      "month_perf": 6.6,
-      "year_perf": 2.35,
+      "last_close": 40.83,
+      "volume": 131696.601706,
+      "rvol": 0.69,
+      "day_perf": -0.44,
+      "week_perf": -2.06,
+      "month_perf": 6.13,
+      "year_perf": 4.93,
       "week52_high": 68.21,
       "week52_low": 35.04,
-      "week52_pos": 18.0,
-      "pct_vs_52h": -39.88
+      "week52_pos": 17.5,
+      "pct_vs_52h": -40.14
     },
     "IBB": {
       "name": "iShares Biotechnology ETF",
       "bars": [
-        {
-          "v": 1503352.630149,
-          "vw": 212.2168,
-          "o": 213.235,
-          "c": 212.5,
-          "h": 213.4957,
-          "l": 210.48,
-          "t": 1794546000000,
-          "n": 24764
-        },
         {
           "v": 2289419.478014,
           "vw": 208.6907,
@@ -5058,33 +4718,33 @@
           "l": 220.27,
           "t": 1798423200000,
           "n": 22824
+        },
+        {
+          "v": 1224172.925504,
+          "vw": 220.4659,
+          "o": 220.79,
+          "c": 220.34,
+          "h": 221.84,
+          "l": 219.37,
+          "t": 1798509600000,
+          "n": 21018
         }
       ],
-      "last_close": 220.68,
-      "volume": 1060954.872676,
-      "rvol": 0.5,
-      "day_perf": -0.61,
-      "week_perf": 0.55,
-      "month_perf": 0.49,
-      "year_perf": 27.38,
+      "last_close": 220.34,
+      "volume": 1224172.925504,
+      "rvol": 0.57,
+      "day_perf": -0.15,
+      "week_perf": -0.51,
+      "month_perf": 0.34,
+      "year_perf": 28.08,
       "week52_high": 229.9,
       "week52_low": 159.68,
-      "week52_pos": 86.9,
-      "pct_vs_52h": -4.01
+      "week52_pos": 86.4,
+      "pct_vs_52h": -4.16
     },
     "XLB": {
       "name": "Materials Select Sector SPDR",
       "bars": [
-        {
-          "v": 7242149.738625,
-          "vw": 52.2472,
-          "o": 52.68,
-          "c": 52.23,
-          "h": 52.68,
-          "l": 51.945,
-          "t": 1794546000000,
-          "n": 33015
-        },
         {
           "v": 13787183.667159,
           "vw": 51.7915,
@@ -5374,33 +5034,33 @@
           "l": 49.505,
           "t": 1798423200000,
           "n": 27951
+        },
+        {
+          "v": 6056542.454553,
+          "vw": 49.9098,
+          "o": 49.93,
+          "c": 49.98,
+          "h": 50.075,
+          "l": 49.75,
+          "t": 1798509600000,
+          "n": 33101
         }
       ],
-      "last_close": 49.87,
-      "volume": 6556079.668435,
-      "rvol": 0.57,
-      "day_perf": 0.28,
-      "week_perf": 2.0,
-      "month_perf": -4.37,
-      "year_perf": 8.79,
+      "last_close": 49.98,
+      "volume": 6056542.454553,
+      "rvol": 0.54,
+      "day_perf": 0.22,
+      "week_perf": 1.36,
+      "month_perf": -4.16,
+      "year_perf": 8.39,
       "week52_high": 54.63,
       "week52_low": 45.27,
-      "week52_pos": 49.1,
-      "pct_vs_52h": -8.71
+      "week52_pos": 50.3,
+      "pct_vs_52h": -8.51
     },
     "XLK": {
       "name": "Technology Select Sector SPDR",
       "bars": [
-        {
-          "v": 10023131.218411,
-          "vw": 169.7577,
-          "o": 173.58,
-          "c": 170.28,
-          "h": 173.65,
-          "l": 167.53,
-          "t": 1794546000000,
-          "n": 129030
-        },
         {
           "v": 13171510.292891,
           "vw": 165.5333,
@@ -5690,33 +5350,33 @@
           "l": 165.27,
           "t": 1798423200000,
           "n": 72615
+        },
+        {
+          "v": 6451517.84224,
+          "vw": 166.6028,
+          "o": 166.91,
+          "c": 166.3,
+          "h": 167.71,
+          "l": 165.855,
+          "t": 1798509600000,
+          "n": 74741
         }
       ],
-      "last_close": 167.34,
-      "volume": 6135523.672486,
-      "rvol": 0.52,
-      "day_perf": -0.13,
-      "week_perf": 1.58,
-      "month_perf": 4.49,
-      "year_perf": 14.38,
+      "last_close": 166.3,
+      "volume": 6451517.84224,
+      "rvol": 0.55,
+      "day_perf": -0.62,
+      "week_perf": -0.31,
+      "month_perf": 3.84,
+      "year_perf": 13.49,
       "week52_high": 203.25,
       "week52_low": 126.68,
-      "week52_pos": 53.1,
-      "pct_vs_52h": -17.67
+      "week52_pos": 51.7,
+      "pct_vs_52h": -18.18
     },
     "URA": {
       "name": "Global X Uranium ETF",
       "bars": [
-        {
-          "v": 3840649.44686,
-          "vw": 31.7486,
-          "o": 32.35,
-          "c": 31.84,
-          "h": 32.4378,
-          "l": 31.295,
-          "t": 1794546000000,
-          "n": 29187
-        },
         {
           "v": 3947359.263371,
           "vw": 30.7531,
@@ -6006,33 +5666,33 @@
           "l": 29.995,
           "t": 1798423200000,
           "n": 26984
+        },
+        {
+          "v": 3472302.237322,
+          "vw": 30.3355,
+          "o": 30.5,
+          "c": 30.13,
+          "h": 30.9813,
+          "l": 30,
+          "t": 1798509600000,
+          "n": 29713
         }
       ],
-      "last_close": 30.42,
-      "volume": 3930794.659892,
-      "rvol": 1.0,
-      "day_perf": -0.94,
-      "week_perf": 1.3,
-      "month_perf": 4.29,
-      "year_perf": -34.66,
+      "last_close": 30.13,
+      "volume": 3472302.237322,
+      "rvol": 0.87,
+      "day_perf": -0.95,
+      "week_perf": -1.31,
+      "month_perf": 3.29,
+      "year_perf": -34.33,
       "week52_high": 62.28,
       "week52_low": 25.97,
-      "week52_pos": 12.3,
-      "pct_vs_52h": -51.16
+      "week52_pos": 11.5,
+      "pct_vs_52h": -51.62
     },
     "IGV": {
       "name": "iShares Expanded Tech-Software ETF",
       "bars": [
-        {
-          "v": 9063252.730905,
-          "vw": 100.9756,
-          "o": 102.235,
-          "c": 101.19,
-          "h": 102.435,
-          "l": 99.69,
-          "t": 1794546000000,
-          "n": 78982
-        },
         {
           "v": 6746703.879075,
           "vw": 99.3872,
@@ -6322,121 +5982,131 @@
           "l": 103.15,
           "t": 1798423200000,
           "n": 38754
+        },
+        {
+          "v": 3086964.253705,
+          "vw": 104.5413,
+          "o": 104.77,
+          "c": 104.66,
+          "h": 105.2,
+          "l": 104.02,
+          "t": 1798509600000,
+          "n": 35813
         }
       ],
-      "last_close": 104.21,
-      "volume": 4590936.866781,
-      "rvol": 0.57,
-      "day_perf": -0.63,
-      "week_perf": 0.7,
-      "month_perf": 6.85,
-      "year_perf": -3.71,
+      "last_close": 104.66,
+      "volume": 3086964.253705,
+      "rvol": 0.38,
+      "day_perf": 0.43,
+      "week_perf": 1.04,
+      "month_perf": 7.31,
+      "year_perf": -3.18,
       "week52_high": 113.7,
       "week52_low": 73.93,
-      "week52_pos": 76.1,
-      "pct_vs_52h": -8.35
+      "week52_pos": 77.3,
+      "pct_vs_52h": -7.95
     }
   },
   "news": [
     {
-      "headline": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+      "headline": "Restaurant bankruptcies hit record high in 2026",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
-      "datetime": 1798563372,
-      "summary": "Experts flag four prediction market risks, from unclear settlement rules to thin trading and parlays. Here\u2019s what to look for before you trade.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108578778-1798563075407-Betting_edit_1.png?v=1798563208&w=1920&h=1080"
+      "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "datetime": 1798641776,
+      "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108578868-1798577011766-gettyimages-1085852000-montana-greatfalls8415.jpeg?v=1798577041&w=1920&h=1080"
     },
     {
-      "headline": "Amazon shares are doing something unusual",
+      "headline": "Rescuers end search after suspected intentional blast kills 8 in German flats - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSGh4MExMVGpCZDJQdUY1QWJUek5JRzFEaHl5elJqbmotSm00V0lBejJTcHpXeXhfa1R3aXg0TWRUQmhoUmlWeC1saHdkelpCaEFvbGF0QWNqOXY1cWJFZ1RIdHlCM2FPMFJZMHQ1UDJyUzRwN19DcTdaYWFnVndtbW95ZzRfaVFmSjVESDdxVWg3TzdnYXVLS0Q3eGFhUQ?oc=5",
+      "datetime": 1798641537,
+      "summary": "Rescuers end search after suspected intentional blast kills 8 in German flats\u00a0\u00a0Reuters",
+      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+    },
+    {
+      "headline": "Our top 10 things to watch in the stock market Wednesday",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
-      "datetime": 1798563333,
-      "summary": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108341734-1785334177351-gettyimages-2287498019-AMAZON_EARNS.jpeg?v=1785334197&w=1920&h=1080"
+      "url": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+      "datetime": 1798639864,
+      "summary": "Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108273013-1772567406505-gettyimages-2260892699-dsc08488-edit-4.jpeg?v=1772567435&w=1920&h=1080"
     },
     {
-      "headline": "Nissan to recall more than 196,000 US vehicles over rearview camera glitch, NHTSA says - Reuters",
+      "headline": "Oracle borrowing up to $16 billion to buy OpenAI's Jalape\u00f1o chips, the Information reports - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNm4wUnJiWThVUXlzelNJaUgzUGJBbzZ5NUEzTjB0cHFoR2pHOXNNTmFTYXF3V0wyNEFhcjJqaF8wZzRLZEJSdGRIcld1c05iYUs5MDhvMnZjUWhNYmIxeWdtWGkySlVuNDNTSURyQ3pHQ3lIVE1QdmtpYi10Rk1abU1HdjhtNGI2LVhFVFk0eUNfQk0yWlBZV3M2NjFLdHp6YkhyVFh5VVBoajRQcEstSGZrR1dGR1Y3NHpN?oc=5",
-      "datetime": 1798562266,
-      "summary": "Nissan to recall more than 196,000 US vehicles over rearview camera glitch, NHTSA says\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
+      "datetime": 1798637513,
+      "summary": "Oracle borrowing up to $16 billion to buy OpenAI's Jalape\u00f1o chips, the Information reports\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "German police suspect deliberate blast after deadly building collapse - Reuters",
+      "headline": "Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk?oc=5",
-      "datetime": 1798561445,
-      "summary": "German police suspect deliberate blast after deadly building collapse\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZG92aWVoWXFDZmtMdncxcUxmaWI5NjZaRDVCeUVQS0dtYWozcDRCb2ZsRmhySWdsUzNENWo1ZHA2Z2ZtX3FhX1hLTGFLbTk1Vk5lY1NKSEc0cWFBQl9feU04RlE3Uk9fZ2ZRQ3ZRZ284OXRPWEZra1V2QkF5Qksyc1FobkJyeEhmbnh5bGgyWHhfc1FnZEVySXdtMk9idkFfRE80THV2c0lqMHRCXzFhSHBXLTNIcFM2N2hTc0ktQnp1NGc2OUpEemxYT0o?oc=5",
+      "datetime": 1798636663,
+      "summary": "Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says - Reuters",
+      "headline": "Santos goalkeeper Diogenes found dead after speedboat accident - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE?oc=5",
-      "datetime": 1798560277,
-      "summary": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcGhnUHRKOVg5d1VhOWtnbkFkY2IzWGczR1BSaE5zNzlYdWZydXpJd3l0OE1ncWpEbmFHcnltb0lFZ09yaExEMmRBTUw5TGY1T2JsemhwWGI0dEJlcUhJUFJleWhGVXhVX1VGVFczcWR3elg1ajBCNVdvdnZ4RVBObGVHU19HMVlXVWNOTXVlUFg5d1h6aDlzRlV6QlhQQlN3NnVVLXBXLXhGTjE4WHZOWHJ3?oc=5",
+      "datetime": 1798635542,
+      "summary": "Santos goalkeeper Diogenes found dead after speedboat accident\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "Google says attacker stole code of two Gemini AI models in data breach - Reuters",
+      "headline": "Markets in 2026: Bombs, bonds and bots - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-      "datetime": 1798559899,
-      "summary": "Google says attacker stole code of two Gemini AI models in data breach\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
+      "datetime": 1798634680,
+      "summary": "Markets in 2026: Bombs, bonds and bots\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
+      "headline": "Pope accepts resignation of Spanish cardinal accused of sexual misconduct - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
-      "datetime": 1798559247,
-      "summary": "Trump faces mounting questions over Cuba strikes as US weighs next steps\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPczh2NGhRaURuMThrQzkwWThaTU50Qjc4eGwxR1BZeEotSDFSTUVBLXBIMWZxUlF6ajJzdmRHV2JjY3F6NGVxOFBpZzdZRmJmZ1ZOVS1JRXpvVm9GUmhEc2ZaU3prQkxYVXM1UXlLd1hhSHpiUGthX0FxMjRFb1FKVjQ4OGo2bzkyOFRIdEFpUjJZRXk4cVNaWVh0Yng0UWxubFFfYXdiZHgzclYtWUE?oc=5",
+      "datetime": 1798634224,
+      "summary": "Pope accepts resignation of Spanish cardinal accused of sexual misconduct\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "FAA extends Cuba airspace ban for US airlines after military strikes - Reuters",
+      "headline": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
-      "datetime": 1798557696,
-      "summary": "FAA extends Cuba airspace ban for US airlines after military strikes\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+      "datetime": 1798633830,
+      "summary": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "Is the US attack on Cuba legal? - Reuters",
+      "headline": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
-      "datetime": 1798557606,
-      "summary": "Is the US attack on Cuba legal?\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlppOGdCTFpuRGRIY19MYS1DY0Y5eVRkVWlqYm1RZGlkU1hhbkp6Z3k1WUVLMTQ3WjVMVFA5TGJvdHB0MnRVUnZPT2xpakpJLWdKTm5jbjkydUsxNm9raDdNWFQtRldyN1VOV09wMGhFRU1IbGl4d1JuQlJuU2loTTREWjVuMExrN2VoRkgteVNnZUxVekRzY2JtOUNPWkxhN1FrY2M1UW1jdw?oc=5",
+      "datetime": 1798632823,
+      "summary": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     },
     {
-      "headline": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer held - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2szVU9IMTM2eEx6bVBkQVBPMFFxSjhiaTZHNmR5YVhONjI2UEt0R1ZIaHVjd0xBbHo2REtvZl9JakNEeEV5bEFSSWlPQlBJcFJiRmlZSEhRdTlBcGRaYW5wZmFXZ1FUTm5tRlZuZ1ZUeE9hbEdCMDFQdUxYd1lYNjdkRVpsOU53eUtZRXZsTS1hQlhBTklUREVsdHllYTlOVTRoRXVRdzJwUl9nY3pwdmMtekZkeE90SnNLSGdvTEk?oc=5",
-      "datetime": 1798557468,
-      "summary": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer held\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      "headline": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "datetime": 1798632001,
+      "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108546873-1794259550674-Rubio_Vance.jpg?v=1794260307&w=1920&h=1080"
     },
     {
-      "headline": "EXCLUSIVE: Iran boosts arms and cash to Iraqi militia ally facing government pressure - Reuters",
+      "headline": "PODCAST: Cuba, Israeli intelligence and a holy Chow - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnNtbmRHalZ5RlpoUmNjNlp0VHBBTWVwelJmT2hQcklNTjBvSlhkMF9qdnhKQkRjTkhEVGVhZ2RCY0Y3SkN0VXNfUDNkU1habjZuZ2U3X1dWMngzTHoyVm9ZMzFENjlYdDVfMnlOMWNEQWxUR0xobVZRaXc1d0QzTXpvQUowUjNyMkN5RFpQLUZ1VlNONVFOTTRqVi1oUEhKdWNNd0l0SWZQMDBLeTRQdDhQUnktclBHWFU4dXlR?oc=5",
-      "datetime": 1798556791,
-      "summary": "EXCLUSIVE: Iran boosts arms and cash to Iraqi militia ally facing government pressure\u00a0\u00a0Reuters",
-      "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
-    },
-    {
-      "headline": "China condemns US strike on Cuba but hails steady ties with Washington - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
-      "datetime": 1798556573,
-      "summary": "China condemns US strike on Cuba but hails steady ties with Washington\u00a0\u00a0Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdFlfMjV1MWFzS09CbUFtQnZWT2FxTm1LcW8zN3pBalg2NmpiOVpMOHExNDdYUHZFWHhjbXN2dWZXY2M5TXFjRXdnZlVUSnptdUQtUGZtZEo4NlprNklBUU1tdzdRMkZLU0M2N3FvSGlRSzM0N1I5MVptY2laWEZNVnU2QlVidUU?oc=5",
+      "datetime": 1798631842,
+      "summary": "PODCAST: Cuba, Israeli intelligence and a holy Chow\u00a0\u00a0Reuters",
       "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
     }
   ],
   "sentiment": {
-    "score": 84,
+    "score": 76,
     "label": "Extreme Greed"
   }
 }
